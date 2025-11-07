@@ -1,0 +1,713 @@
+🚀 The Complete FIFA Predictor Site: Full Build Plan
+This plan is divided into four phases. Follow them in order.
+
+Phase 1: Build the Offline ML Engine: Create and train your core prediction model.
+
+Phase 2: Upgrade Data Collection: Add fixture/live score scraping to data_collector.py.
+
+Phase 3: Build the Streamlit App: Write the new app.py with all your requested tabs.
+
+Phase 4: Run Your Application: The final steps to launch your site.
+
+Phase 1: Build the Offline ML Engine
+
+This phase is done once to create your model files. We will create a new folder ml_pipeline to keep this logic separate from your app.
+
+Step 1.1: Create a ml_pipeline Folder
+
+In your FifaDataScraper directory, create a new folder named ml_pipeline.
+
+Step 1.2: Get Historical Match Data (Prerequisite)
+
+Your model needs to learn from past matches.
+
+Download Data: Go to a site like Kaggle and search for "international football results 1990-present".
+
+Prepare CSV: Download a CSV file. You only need these columns: date, home_team, away_team, home_score, away_score.
+
+Critical - Clean Names: The team names in this CSV (e.g., "United States") must exactly match the team names in your fifa26_teams_data.csv file (e.g., "USA"). You must manually edit the CSV to ensure they match.
+
+Save: Save this cleaned file in your exports/ folder as historical_results.csv.
+
+Step 1.3: Create Feature Engineering Script
+
+This script will combine your 100+ team features with the historical results to create a training dataset.
+
+File: ml_pipeline/01_create_training_data.py
+
+Python
+import pandas as pd
+import numpy as np
+import os
+
+print("Starting Phase 1.1: Feature Engineering...")
+
+# --- 1. Load Data ---
+try:
+    # Load your 100+ features for all 48 teams
+    features_df = pd.read_csv('exports/fifa26_teams_data.csv')
+    
+    # Load the historical match outcomes
+    results_df = pd.read_csv('exports/historical_results.csv')
+except FileNotFoundError as e:
+    print(f"Error: {e}.")
+    print("Please make sure 'exports/fifa26_teams_data.csv' and 'exports/historical_results.csv' exist.")
+    exit()
+
+print(f"Loaded {len(features_df)} teams with {len(features_df.columns)} features.")
+print(f"Loaded {len(results_df)} historical matches.")
+
+# --- 2. Prepare Feature Data ---
+# Set 'team' as the index for fast lookup
+if 'team' not in features_df.columns:
+    print("Error: 'team' column not found in fifa26_teams_data.csv. Please check file.")
+    exit()
+features_df = features_df.set_index('team')
+
+# Get only numeric feature columns for the model
+numeric_features_df = features_df.select_dtypes(include=[np.number])
+# Fill any missing numeric data with 0 (or use mean/median)
+numeric_features_df = numeric_features_df.fillna(0)
+print(f"Using {len(numeric_features_df.columns)} numeric features for modeling.")
+
+
+# --- 3. Prepare Results Data (Target Variable) ---
+# Create the target variable 'result' (Home Win, Draw, Away Win)
+def get_result(row):
+    if row['home_score'] > row['away_score']:
+        return 'Home Win'
+    elif row['home_score'] < row['away_score']:
+        return 'Away Win'
+    else:
+        return 'Draw'
+
+results_df['result'] = results_df.apply(get_result, axis=1)
+results_df = results_df.dropna(subset=['home_team', 'away_team', 'result'])
+
+
+# --- 4. Create Training Data by "Differencing" Features ---
+processed_matches = []
+valid_teams = set(numeric_features_df.index)
+model_feature_columns = numeric_features_df.columns
+
+print(f"Processing {len(results_df)} historical matches...")
+for _, row in results_df.iterrows():
+    home_team = row['home_team']
+    away_team = row['away_team']
+
+    # Check if we have stats for both teams in our features file
+    if home_team in valid_teams and away_team in valid_teams:
+        
+        # Get the feature vectors for both teams
+        home_stats = numeric_features_df.loc[home_team]
+        away_stats = numeric_features_df.loc[away_team]
+        
+        # Calculate the "difference" vector (Home Stats - Away Stats)
+        # This is the core of our model
+        stats_diff = (home_stats - away_stats).values
+        
+        # Create a new row for our training data
+        match_features = list(stats_diff)
+        match_features.append(row['result']) # Add the target
+        
+        processed_matches.append(match_features)
+
+# Create the final training DataFrame
+feature_column_names = [f"{col}_diff" for col in model_feature_columns]
+final_columns = feature_column_names + ['result']
+
+train_df = pd.DataFrame(processed_matches, columns=final_columns)
+
+# --- 5. Save the Final Training Data ---
+if not os.path.exists('exports'):
+    os.makedirs('exports')
+
+train_df.to_csv('exports/ml_training_data.csv', index=False)
+print(f"\nSuccessfully created 'exports/ml_training_data.csv' with {len(train_df)} training samples.")
+print(f"Target distribution:\n{train_df['result'].value_counts(normalize=True)}")
+Step 1.4: Create Model Training Script
+
+This script trains, tunes, and saves your model and pre-processing objects.
+
+File: ml_pipeline/02_train_model.py
+
+Python
+import pandas as pd
+from sklearn.model_selection import train_test_split, GridSearchCV
+from sklearn.preprocessing import StandardScaler, LabelEncoder
+from sklearn.metrics import accuracy_score, classification_report
+from xgboost import XGBClassifier
+import joblib
+import os
+import shap
+
+print("Starting Phase 1.2: Model Training...")
+
+# --- 1. Load Training Data ---
+try:
+    data = pd.read_csv('exports/ml_training_data.csv')
+except FileNotFoundError:
+    print("Error: 'exports/ml_training_data.csv' not found.")
+    print("Please run 'ml_pipeline/01_create_training_data.py' first.")
+    exit()
+
+data = data.dropna()
+
+# --- 2. Define Features (X) and Target (y) ---
+X = data.drop('result', axis=1)
+y = data['result']
+feature_names = X.columns.tolist() # Save feature names in correct order
+
+# --- 3. Preprocessing ---
+# Encode the target variable (Home Win, Draw, Away Win)
+le = LabelEncoder()
+y_encoded = le.fit_transform(y)
+
+# Scale the features (CRITICAL: Must save this scaler)
+scaler = StandardScaler()
+X_scaled = scaler.fit_transform(X)
+
+print(f"Features (X) shape: {X_scaled.shape}")
+print(f"Target (y) shape: {y_encoded.shape}")
+
+# --- 4. Train-Test Split ---
+X_train, X_test, y_train, y_test = train_test_split(
+    X_scaled, y_encoded, test_size=0.2, random_state=42, stratify=y_encoded
+)
+
+# --- 5. Model Training & Tuning ---
+print("Running GridSearchCV for XGBClassifier... This may take a few minutes.")
+
+model = XGBClassifier(
+    objective='multi:softmax',
+    num_class=len(le.classes_),
+    eval_metric='mlogloss',
+    use_label_encoder=False,
+    random_state=42
+)
+
+# Parameter grid for tuning
+params = {
+    'n_estimators': [100, 200],
+    'max_depth': [4, 6],
+    'learning_rate': [0.1],
+    'subsample': [0.8]
+}
+
+grid_search = GridSearchCV(
+    estimator=model, param_grid=params, cv=3, 
+    scoring='accuracy', verbose=1, n_jobs=-1
+)
+grid_search.fit(X_train, y_train)
+best_model = grid_search.best_estimator_
+
+print(f"\nBest parameters found: {grid_search.best_params_}")
+
+# --- 6. Model Evaluation ---
+print("\nEvaluating model on test set...")
+y_pred = best_model.predict(X_test)
+accuracy = accuracy_score(y_test, y_pred)
+print(f"Test Set Accuracy: {accuracy:.4f}")
+
+print("\nClassification Report:")
+print(classification_report(y_test, y_pred, target_names=le.classes_))
+
+# --- 7. Create and Save SHAP Explainer (for app) ---
+print("Calculating and saving SHAP explainer...")
+# Use a background dataset for the explainer
+explainer = shap.TreeExplainer(best_model, X_train)
+shap_assets = {
+    'explainer': explainer,
+    'expected_value': explainer.expected_value
+}
+
+# --- 8. Save All Model Assets ---
+print("Saving model and all preprocessing assets...")
+if not os.path.exists('models'):
+    os.makedirs('models')
+
+joblib.dump(best_model, 'models/fifa_predictor_model.pkl')
+joblib.dump(scaler, 'models/feature_scaler.pkl')
+joblib.dump(le, 'models/label_encoder.pkl')
+joblib.dump(feature_names, 'models/model_features.pkl') # Save feature order
+joblib.dump(shap_assets, 'models/shap_assets.pkl')
+
+print("\n--- ML Engine Training Complete ---")
+print("All assets saved to 'models/' directory.")
+Phase 2: Upgrade Data Collection (data_collector.py)
+
+Now we modify your existing data_collector.py file to add the new fixture scraping capability.
+
+Action: Open your data_collector.py file and add this new method inside the FIFA26DataCollector class.
+
+Python
+# --- ADD THIS METHOD INSIDE YOUR FIFA26DataCollector CLASS ---
+
+    def collect_match_fixtures(self):
+        """
+        Scrapes a reliable source for all FIFA 2026 match fixtures,
+        dates, stages, and LIVE/FINAL scores.
+        """
+        print("Collecting match fixtures and results...")
+        
+        # --- YOU MUST REPLACE THIS with your real web scraping logic ---
+        # (e.g., using requests, BeautifulSoup, or an API like Sofascore)
+        #
+        # This mock data is just a placeholder so the app can run.
+        # Your scraper must fetch real data and detect 'status', 'home_score', 'away_score'.
+        
+        mock_fixture_data = {
+            'match_id': [1, 2, 3, 4, 5, 6],
+            'date': pd.to_datetime([
+                '2026-06-11 17:00:00', '2026-06-11 20:00:00',
+                '2026-06-12 14:00:00', '2026-06-12 17:00:00',
+                '2026-06-13 14:00:00', '2026-06-13 17:00:00'
+            ]),
+            'stage': ['Group A', 'Group A', 'Group B', 'Group B', 'Group C', 'Group C'],
+            'home_team': ['Mexico', 'Canada', 'Argentina', 'USA', 'Germany', 'France'],
+            'away_team': ['New Zealand', 'France', 'Chile', 'Ghana', 'Japan', 'Brazil'],
+            'status': ['Finished', 'Live', 'Scheduled', 'Scheduled', 'Scheduled', 'Scheduled'],
+            'home_score': [2, 1, '-', '-', '-', '-'],
+            'away_score': [1, 0, '-', '-', '-', '-'],
+            'venue': ['Estadio Azteca', 'BMO Field', 'Mercedes-Benz Stadium', 'SoFi Stadium', 'Gillette Stadium', 'MetLife Stadium']
+        }
+        df = pd.DataFrame(mock_fixture_data)
+        
+        # --- End of scraping logic ---
+        
+        print(f"Collected {len(df)} match fixtures.")
+        return df
+Phase 3: Build the New Streamlit App (app.py)
+
+This is the final phase. We will completely replace your existing app.py with this new, comprehensive code that includes all your tabs.
+
+Action: Replace the entire contents of your app.py file with the code below.
+
+File: app.py
+
+Python
+import streamlit as st
+import pandas as pd
+import numpy as np
+import time
+import os
+import joblib
+import shap
+from data_collector import FIFA26DataCollector
+from export_handler import ExportHandler
+
+# --- 1. Page Configuration ---
+st.set_page_config(
+    page_title="FIFA 26 World Cup Prediction Site",
+    page_icon="🏆",
+    layout="wide"
+)
+
+# --- 2. Load All ML Model Assets ---
+@st.cache_resource
+def load_model_assets():
+    """Load all ML model assets (model, scaler, encoder, features, shap)"""
+    print("Loading ML model assets...")
+    assets = {}
+    try:
+        assets['model'] = joblib.load('models/fifa_predictor_model.pkl')
+        assets['scaler'] = joblib.load('models/feature_scaler.pkl')
+        assets['encoder'] = joblib.load('models/label_encoder.pkl')
+        assets['features'] = joblib.load('models/model_features.pkl')
+        shap_assets = joblib.load('models/shap_assets.pkl')
+        assets['explainer'] = shap_assets['explainer']
+        assets['shap_expected_value'] = shap_assets['expected_value']
+        print("ML assets loaded successfully.")
+    except FileNotFoundError:
+        print("ML assets not found. Please run the 'ml_pipeline' scripts.")
+        return None
+    return assets
+
+ml_assets = load_model_assets()
+
+
+# --- 3. Helper Functions for Predictions ---
+
+@st.cache_data(ttl=600)
+def prepare_live_stats(_team_stats_df):
+    """Prepares the live scraped team stats for prediction."""
+    team_stats_live = _team_stats_df.set_index('team')
+    # Get only the numeric features the model was trained on
+    model_features = [col.replace('_diff', '') for col in ml_assets['features']]
+    # Ensure all columns exist, fill missing with 0
+    for col in model_features:
+        if col not in team_stats_live:
+            team_stats_live[col] = 0
+            
+    team_stats_live = team_stats_live[model_features]
+    team_stats_live = team_stats_live.apply(pd.to_numeric, errors='coerce').fillna(0)
+    return team_stats_live
+
+def get_prediction(home_team, away_team, team_stats_live, ml_assets):
+    """Predicts a single match's Win/Loss/Draw probabilities."""
+    try:
+        home_stats = team_stats_live.loc[home_team]
+        away_stats = team_stats_live.loc[away_team]
+        
+        stats_diff = home_stats - away_stats
+        
+        # Ensure feature order matches training
+        inference_df = pd.DataFrame([stats_diff.values], columns=ml_assets['features'])
+        
+        scaled_features = ml_assets['scaler'].transform(inference_df)
+        
+        prediction_proba = ml_assets['model'].predict_proba(scaled_features)[0]
+        
+        # Map probabilities to encoder classes (e.g., 0=Away, 1=Draw, 2=Home)
+        prob_map = {klass: prob for klass, prob in zip(ml_assets['encoder'].classes_, prediction_proba)}
+        return prob_map, scaled_features
+
+    except KeyError as e:
+        st.error(f"Error: Team stats not found for {e}. Scrape data first.")
+        return None, None
+    except Exception as e:
+        st.error(f"An error occurred: {e}")
+        return None, None
+
+@st.cache_data(ttl=600)
+def get_all_match_probabilities(_fixtures_df, _team_stats_df, ml_assets):
+    """Calculates probabilities for all 'Scheduled' matches in the fixtures."""
+    print("Calculating all match probabilities...")
+    team_stats_live = prepare_live_stats(_team_stats_df)
+    
+    upcoming_matches = _fixtures_df[_fixtures_df['status'] == 'Scheduled'].copy()
+    
+    if upcoming_matches.empty:
+        return pd.DataFrame(columns=['Date', 'Stage', 'Home Team', 'Home Win %', 'Draw %', 'Away Win %', 'Away Team'])
+
+    results = []
+    for _, match in upcoming_matches.iterrows():
+        home = match['home_team']
+        away = match['away_team']
+        
+        prob_map, _ = get_prediction(home, away, team_stats_live, ml_assets)
+        
+        if prob_map:
+            results.append({
+                'Date': match['date'],
+                'Stage': match['stage'],
+                'Home Team': home,
+                'Home Win %': prob_map.get('Home Win', 0),
+                'Draw %': prob_map.get('Draw', 0),
+                'Away Win %': prob_map.get('Away Win', 0),
+                'Away Team': away
+            })
+            
+    return pd.DataFrame(results)
+
+def simulate_tournament(fixtures_df, team_stats_live, ml_assets):
+    """Simulates one full tournament run."""
+    group_standings = {} # ... logic to track points
+    
+    # 1. Simulate Group Stage
+    group_matches = fixtures_df[fixtures_df['stage'].str.contains('Group')]
+    for _, match in group_matches.iterrows():
+        prob_map, _ = get_prediction(match['home_team'], match['away_team'], team_stats_live, ml_assets)
+        if prob_map:
+            outcomes = list(prob_map.keys())
+            probs = list(prob_map.values())
+            sim_result = np.random.choice(outcomes, p=probs)
+            
+            # ... logic to award points to group_standings
+            pass
+            
+    # 2. Determine Knockout Teams
+    # ... logic to get top 2 from each group
+    
+    # 3. Simulate Knockout Stage
+    knockout_matches = fixtures_df[~fixtures_df['stage'].str.contains('Group')]
+    # ... logic to loop through Round of 32, 16, QF, SF, Final
+    # For knockouts, if result is 'Draw', re-simulate or flip a coin
+    
+    finalist_1 = "Team A" # from sim
+    finalist_2 = "Team B" # from sim
+    winner = "Team A" # from sim
+    
+    return winner, finalist_1, finalist_2
+
+@st.cache_data(ttl=600)
+def run_monte_carlo_simulation(_fixtures_df, _team_stats_df, ml_assets, num_simulations=1000):
+    """Runs the full Monte Carlo simulation N times."""
+    print(f"Running {num_simulations} Monte Carlo simulations...")
+    team_stats_live = prepare_live_stats(_team_stats_df)
+    
+    win_counts = {team: 0 for team in team_stats_live.index}
+    finalist_counts = {team: 0 for team in team_stats_live.index}
+    
+    # This is a simplified loop. The actual simulation logic is complex.
+    # We will use a placeholder for now.
+    
+    # --- Placeholder Logic ---
+    st.warning("Monte Carlo simulation logic is complex and needs to be built. Using placeholder data.")
+    all_teams = list(team_stats_live.index)
+    for team in all_teams:
+        win_counts[team] = np.random.randint(0, num_simulations // 10)
+        finalist_counts[team] = np.random.randint(win_counts[team], num_simulations // 5)
+    # --- End Placeholder ---
+    
+    # --- Real Logic (Conceptual) ---
+    # for i in range(num_simulations):
+    #     winner, finalist_1, finalist_2 = simulate_tournament(
+    #         _fixtures_df.copy(), team_stats_live, ml_assets
+    #     )
+    #     win_counts[winner] += 1
+    #     finalist_counts[finalist_1] += 1
+    #     finalist_counts[finalist_2] += 1
+    # --- End Real Logic ---
+
+    results_df = pd.DataFrame({
+        'Team': team_stats_live.index,
+        'Finalist %': [finalist_counts[team] / num_simulations for team in team_stats_live.index],
+        'Winner %': [win_counts[team] / num_simulations for team in team_stats_live.index]
+    }).sort_values(by='Winner %', ascending=False)
+    
+    return results_df
+
+
+# --- 4. Main Application ---
+def main():
+    st.title("🏆 FIFA 2026 World Cup Prediction Site")
+
+    # --- 4.1. Sidebar for Data Collection ---
+    collector = FIFA26DataCollector()
+    export_handler = ExportHandler(collector)
+    
+    st.sidebar.header("📊 Data Engine")
+    
+    if st.sidebar.button("🔄 Scrape All Live Data", type="primary", use_container_width=True):
+        st.session_state.data = None
+        st.session_state.fixtures = None
+        st.session_state.scraping = True
+    
+    if 'scraping' in st.session_state and st.session_state.scraping:
+        st.subheader("🌐 Collecting Live Data...")
+        progress_bar = st.progress(0, text="Initializing...")
+        
+        # 1. Scrape Team Stats
+        progress_bar.progress(10, text="Scraping all 48 team stats...")
+        df = collector.collect_all_data(lambda team, c, t: progress_bar.progress(10 + int(c/t * 40), text=f"Scraping {team}..."))
+        st.session_state.data = df
+        
+        # 2. Scrape Player Rosters
+        progress_bar.progress(50, text="Scraping all player rosters...")
+        player_rosters = collector.collect_all_player_rosters()
+        st.session_state.player_rosters = player_rosters
+        
+        # 3. Scrape Fixtures & Results
+        progress_bar.progress(75, text="Scraping match fixtures and live results...")
+        fixtures_df = collector.collect_match_fixtures()
+        st.session_state.fixtures = fixtures_df
+        
+        progress_bar.progress(100, text="✅ All data collected!")
+        st.session_state.scraping = False
+        st.success("All live data has been successfully scraped!")
+        time.sleep(2)
+        st.rerun()
+
+    # --- 4.2. Main Content Area (Tabs) ---
+    if 'data' in st.session_state and 'fixtures' in st.session_state:
+        st.sidebar.success(f"✅ Data Loaded: {len(st.session_state.data)} teams")
+        st.sidebar.info(f"✅ Fixtures Loaded: {len(st.session_state.fixtures)} matches")
+        
+        # Define the tabs as requested
+        tabs = st.tabs([
+            "🏠 Tournament Simulation",
+            "🗓️ Schedule & Odds",
+            "🔮 Match Predictor (What-If)",
+            "📅 Fixtures & Results",
+            "📊 Data Explorer",
+            "👥 Player Rosters"
+        ])
+
+        # --- Tab 1: Tournament Simulation (Home Screen) ---
+        with tabs[0]:
+            st.subheader("🏠 Tournament Simulation")
+            st.markdown("Run a Monte Carlo simulation to predict the entire tournament.")
+            
+            num_sims = st.select_slider(
+                "Number of Simulations", 
+                options=[100, 500, 1000, 5000, 10000], 
+                value=1000
+            )
+            
+            if st.button(f"Run {num_sims} Simulations", type="primary", use_container_width=True):
+                if ml_assets is None:
+                    st.error("Model assets not found. Cannot run simulation.")
+                else:
+                    with st.spinner(f"Running {num_sims} full tournament simulations..."):
+                        sim_results_df = run_monte_carlo_simulation(
+                            st.session_state.fixtures,
+                            st.session_state.data,
+                            ml_assets,
+                            num_simulations=num_sims
+                        )
+                        st.session_state.sim_results = sim_results_df
+            
+            if 'sim_results' in st.session_state:
+                st.subheader("🏆 Predicted Tournament Odds")
+                display_df = st.session_state.sim_results
+                display_df['Finalist %'] = display_df['Finalist %'].map("{:.2%}".format)
+                display_df['Winner %'] = display_df['Winner %'].map("{:.2%}".format)
+                st.dataframe(display_df, use_container_width=True, height=600)
+
+        # --- Tab 2: Schedule & Odds ---
+        with tabs[1]:
+            st.subheader("🗓️ Full Schedule with Win Probabilities")
+            st.markdown("This tab automatically calculates the predicted odds for *all* upcoming matches based on the latest scraped data.")
+            
+            if ml_assets is None:
+                st.error("Model assets not loaded. Cannot calculate odds.")
+            else:
+                with st.spinner("Calculating probabilities for all upcoming matches..."):
+                    odds_df = get_all_match_probabilities(
+                        st.session_state.fixtures,
+                        st.session_state.data,
+                        ml_assets
+                    )
+                
+                if odds_df.empty:
+                    st.success("All tournament matches have been played or are live!")
+                else:
+                    odds_df['Home Win %'] = odds_df['Home Win %'].map("{:.1%}".format)
+                    odds_df['Draw %'] = odds_df['Draw %'].map("{:.1%}".format)
+                    odds_df['Away Win %'] = odds_df['Away Win %'].map("{:.1%}".format)
+                    st.dataframe(odds_df.sort_values(by='Date'), use_container_width=True, hide_index=True)
+
+        # --- Tab 3: Match Predictor (What-If) ---
+        with tabs[2]:
+            st.subheader("🔮 Match Predictor (What-If)")
+            st.markdown("Select any two teams to see their hypothetical match probabilities and feature analysis.")
+            
+            if ml_assets is None:
+                st.error("Model assets not loaded. Cannot run predictor.")
+            else:
+                team_list = sorted(st.session_state.data['team'].unique())
+                col1, col2 = st.columns(2)
+                with col1:
+                    home_team = st.selectbox("Select Home Team", team_list, index=0)
+                with col2:
+                    away_team = st.selectbox("Select Away Team", team_list, index=1)
+                
+                if st.button("Predict Hypothetical Match", use_container_width=True):
+                    if home_team == away_team:
+                        st.error("Please select two different teams.")
+                    else:
+                        team_stats_live = prepare_live_stats(st.session_state.data)
+                        prob_map, scaled_features = get_prediction(home_team, away_team, team_stats_live, ml_assets)
+                        
+                        if prob_map:
+                            st.subheader(f"Prediction: {home_team} vs. {away_team}")
+                            prob_df = pd.DataFrame({
+                                'Outcome': prob_map.keys(),
+                                'Probability': prob_map.values()
+                            }).sort_values(by='Probability', ascending=False)
+                            prob_df['Probability'] = prob_df['Probability'].map("{:.1%}".format)
+                            st.dataframe(prob_df, use_container_width=True, hide_index=True)
+
+                            # SHAP Explainability
+                            st.subheader("Why this prediction? (SHAP Analysis)")
+                            with st.spinner("Calculating SHAP values..."):
+                                explainer = ml_assets['explainer']
+                                shap_values = explainer.shap_values(scaled_features)
+                                
+                                # Find the index of the predicted class
+                                predicted_class_name = prob_df.iloc[0]['Outcome']
+                                class_index = np.where(ml_assets['encoder'].classes_ == predicted_class_name)[0][0]
+
+                                st.info(f"Showing features that pushed the prediction towards **{predicted_class_name}**")
+                                st.pyplot(shap.force_plot(
+                                    explainer.expected_value[class_index],
+                                    shap_values[class_index],
+                                    feature_names=ml_assets['features'],
+                                    matplotlib=True
+                                ), use_container_width=True)
+
+        # --- Tab 4: Fixtures & Results ---
+        with tabs[3]:
+            st.subheader("📅 Fixtures & Live Results")
+            st.markdown("The official tournament schedule, with live scores and final results. This data is updated when you click 'Scrape All Live Data'.")
+            
+            fixtures_df = st.session_state.fixtures
+            st.dataframe(
+                fixtures_df.sort_values(by='date'),
+                use_container_width=True,
+                hide_index=True
+            )
+
+        # --- Tab 5: Data Explorer ---
+        with tabs[4]:
+            st.subheader("📊 Data Explorer")
+            st.markdown("Explore the raw 100+ features collected for all 48 teams.")
+            st.dataframe(st.session_state.data, use_container_width=True, height=600)
+
+        # --- Tab 6: Player Rosters ---
+        with tabs[5]:
+            st.subheader("👥 Player Rosters")
+            st.markdown("Detailed player rosters for all 48 teams.")
+            if 'player_rosters' in st.session_state:
+                st.dataframe(st.session_state.player_rosters, use_container_width=True, height=600)
+            else:
+                st.warning("Player roster data not found.")
+                
+    else:
+        # --- 4.3. Initial State (No Data) ---
+        st.info("👋 Welcome to the FIFA 2026 Prediction Site. Click the 'Scrape All Live Data' button in the sidebar to begin.")
+        if ml_assets is None:
+            st.error(
+                "🚨 **Action Required:** Model assets not found.",
+                icon="🤖"
+            )
+            st.warning("The application cannot make predictions until the ML model is trained. Please run the following scripts in your terminal first:\n"
+                     "1. `python ml_pipeline/01_create_training_data.py`\n"
+                     "2. `python ml_pipeline/02_train_model.py`")
+
+
+if __name__ == "__main__":
+    main()
+
+Phase 4: How to Run Your Full Application
+
+Install Libraries: Open the terminal/shell in your project and install the new requirements:
+
+Bash
+pip install xgboost scikit-learn joblib shap
+Get Historical Data: Find and save your cleaned exports/historical_results.csv file as described in Phase 1.2.
+
+Run the ML Pipeline (One Time):
+
+In the terminal, run the feature engineering script:
+
+Bash
+python ml_pipeline/01_create_training_data.py
+After it finishes, run the model training script:
+
+Bash
+python ml_pipeline/02_train_model.py
+You should now have a models/ folder full of .pkl files.
+
+Update data_collector.py:
+
+Add the collect_match_fixtures method from Phase 2 to your data_collector.py file.
+
+Crucially, you must replace the mock data with your real web scraping logic for this to work correctly.
+
+Replace app.py:
+
+Delete everything in your current app.py file.
+
+Copy and paste the entire app.py code from Phase 3 into it.
+
+Run the App:
+
+In your terminal, type:
+
+Bash
+streamlit run app.py
+Your new application will open in your browser, ready to go.
+
+Click the "Scrape All Live Data" button first to load all the data and power the application.

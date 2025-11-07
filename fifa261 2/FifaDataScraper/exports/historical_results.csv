@@ -1,0 +1,5001 @@
+date,home_team,away_team,home_score,away_score
+2018-01-01,Ghana,France,0,2
+2018-01-01,Tunisia,Costa Rica,2,1
+2018-01-02,Mexico,Egypt,1,2
+2018-01-05,Ecuador,Ukraine,0,2
+2018-01-05,Iran,Saudi Arabia,5,1
+2018-01-06,Japan,Poland,2,5
+2018-01-07,Wales,Algeria,1,3
+2018-01-07,Italy,Sweden,4,1
+2018-01-07,Croatia,Denmark,0,1
+2018-01-07,Mali,Colombia,0,2
+2018-01-08,Ecuador,Cameroon,5,3
+2018-01-08,Tunisia,Spain,2,3
+2018-01-08,Poland,Sweden,1,2
+2018-01-08,Switzerland,Ukraine,0,0
+2018-01-11,France,Iraq,2,0
+2018-01-11,Ukraine,Austria,1,3
+2018-01-12,Turkey,Ukraine,0,1
+2018-01-13,Italy,Slovakia,3,1
+2018-01-14,Spain,Colombia,1,2
+2018-01-14,Sweden,Netherlands,1,3
+2018-01-14,Australia,England,0,1
+2018-01-15,Turkey,Algeria,3,1
+2018-01-16,Saudi Arabia,South Korea,2,4
+2018-01-16,Costa Rica,Chile,2,3
+2018-01-16,Algeria,Senegal,1,2
+2018-01-16,USA,Peru,1,1
+2018-01-16,Netherlands,Peru,2,0
+2018-01-17,Senegal,Croatia,2,1
+2018-01-17,Croatia,Peru,5,0
+2018-01-17,Sweden,Ecuador,2,3
+2018-01-18,Uruguay,Japan,0,1
+2018-01-18,Mexico,Algeria,1,0
+2018-01-19,Switzerland,Mexico,1,2
+2018-01-19,USA,Peru,4,0
+2018-01-19,Qatar,Switzerland,1,2
+2018-01-19,Chile,Wales,4,1
+2018-01-19,Turkey,Ghana,3,0
+2018-01-19,Serbia,Mali,1,0
+2018-01-21,Costa Rica,Chile,1,1
+2018-01-22,Mexico,Netherlands,2,2
+2018-01-22,Saudi Arabia,Italy,0,1
+2018-01-23,Italy,South Korea,1,1
+2018-01-23,Iran,Mali,1,3
+2018-01-23,Senegal,Ivory Coast,1,1
+2018-01-23,Costa Rica,England,1,1
+2018-01-23,Japan,Colombia,2,5
+2018-01-25,Mali,Turkey,0,0
+2018-01-25,Peru,Portugal,0,2
+2018-01-25,Netherlands,Argentina,1,2
+2018-01-25,Spain,Argentina,1,0
+2018-01-25,Croatia,Canada,3,2
+2018-01-28,Poland,Norway,3,1
+2018-01-28,Costa Rica,Ecuador,1,1
+2018-01-28,Brazil,Argentina,0,2
+2018-01-28,Ecuador,Algeria,1,1
+2018-01-28,England,Switzerland,0,0
+2018-01-29,USA,Ivory Coast,2,1
+2018-01-29,Costa Rica,Turkey,1,2
+2018-01-30,Saudi Arabia,Portugal,0,3
+2018-01-30,Ecuador,Spain,2,3
+2018-01-30,Morocco,Poland,1,0
+2018-01-31,Argentina,Netherlands,2,0
+2018-01-31,Japan,South Korea,2,2
+2018-01-31,Cameroon,Austria,1,1
+2018-02-02,Morocco,Costa Rica,4,0
+2018-02-02,France,South Korea,4,1
+2018-02-02,Italy,Belgium,0,0
+2018-02-04,Mexico,Morocco,1,2
+2018-02-04,Croatia,Saudi Arabia,1,1
+2018-02-05,Costa Rica,Croatia,0,1
+2018-02-06,Portugal,Netherlands,0,1
+2018-02-07,Norway,Slovakia,2,1
+2018-02-07,France,Morocco,5,2
+2018-02-07,Australia,Colombia,1,3
+2018-02-07,Austria,Wales,0,0
+2018-02-09,Serbia,Germany,2,1
+2018-02-09,Turkey,Italy,1,0
+2018-02-10,Mali,Costa Rica,1,2
+2018-02-10,Switzerland,South Korea,1,1
+2018-02-12,Morocco,Mexico,0,2
+2018-02-12,Sweden,USA,1,1
+2018-02-12,Costa Rica,Switzerland,4,1
+2018-02-12,Peru,Sweden,1,2
+2018-02-13,Austria,Canada,1,2
+2018-02-13,Ghana,Italy,1,0
+2018-02-13,Peru,Germany,0,2
+2018-02-13,Sweden,Serbia,3,2
+2018-02-14,Chile,Ukraine,2,0
+2018-02-14,Chile,Belgium,1,1
+2018-02-15,Italy,Ghana,4,0
+2018-02-15,Ivory Coast,Sweden,1,1
+2018-02-15,Denmark,Morocco,4,1
+2018-02-16,Egypt,Slovakia,2,2
+2018-02-16,Canada,Slovakia,3,0
+2018-02-17,Senegal,Costa Rica,2,2
+2018-02-17,Netherlands,Tunisia,4,0
+2018-02-17,Morocco,Norway,2,2
+2018-02-18,England,Cameroon,3,0
+2018-02-18,Iraq,Argentina,1,1
+2018-02-19,Denmark,Japan,3,2
+2018-02-19,Japan,Nigeria,0,0
+2018-02-19,Morocco,Egypt,0,2
+2018-02-19,Japan,Costa Rica,1,1
+2018-02-20,Canada,Mali,1,1
+2018-02-20,Chile,Turkey,1,1
+2018-02-21,South Korea,England,3,1
+2018-02-21,Croatia,Italy,1,2
+2018-02-22,Switzerland,Serbia,1,1
+2018-02-24,Norway,Chile,3,0
+2018-02-24,Netherlands,Algeria,0,0
+2018-02-24,Tunisia,Italy,0,1
+2018-02-26,Mexico,England,1,1
+2018-02-27,Iraq,Brazil,0,5
+2018-02-27,South Korea,Algeria,4,0
+2018-02-28,Uruguay,Norway,1,1
+2018-02-28,Colombia,Qatar,1,1
+2018-02-28,England,South Korea,3,2
+2018-02-28,Morocco,Mali,3,0
+2018-03-01,Switzerland,Algeria,1,3
+2018-03-01,Qatar,Uruguay,0,5
+2018-03-01,Argentina,Sweden,2,3
+2018-03-01,Nigeria,Costa Rica,1,1
+2018-03-02,Iraq,Chile,2,3
+2018-03-03,Turkey,England,0,1
+2018-03-03,Italy,England,0,2
+2018-03-04,Switzerland,Nigeria,1,0
+2018-03-04,Serbia,Nigeria,1,0
+2018-03-04,Peru,Netherlands,1,4
+2018-03-05,Croatia,Algeria,3,0
+2018-03-06,Turkey,Mexico,2,4
+2018-03-07,Switzerland,USA,4,0
+2018-03-08,USA,Italy,3,1
+2018-03-08,Ghana,Portugal,0,2
+2018-03-09,Austria,Ivory Coast,2,0
+2018-03-09,Norway,Chile,1,2
+2018-03-10,Denmark,Ukraine,3,0
+2018-03-11,Wales,Sweden,1,1
+2018-03-12,Poland,Italy,2,4
+2018-03-12,Morocco,Denmark,2,0
+2018-03-12,Senegal,Italy,2,1
+2018-03-12,Portugal,France,1,3
+2018-03-14,Costa Rica,Spain,0,1
+2018-03-14,Ukraine,Iran,0,1
+2018-03-14,Uruguay,Croatia,0,3
+2018-03-15,Costa Rica,Brazil,1,3
+2018-03-15,Costa Rica,Turkey,0,0
+2018-03-16,Croatia,Cameroon,1,0
+2018-03-18,Sweden,Cameroon,0,2
+2018-03-19,Slovakia,Sweden,1,2
+2018-03-19,Croatia,Slovakia,2,0
+2018-03-22,Poland,Switzerland,2,1
+2018-03-23,Brazil,Austria,2,1
+2018-03-23,Cameroon,Morocco,3,2
+2018-03-23,Japan,Norway,0,2
+2018-03-23,Denmark,Iran,0,0
+2018-03-23,Chile,Brazil,0,2
+2018-03-23,Ivory Coast,Iraq,3,0
+2018-03-23,Iran,Slovakia,2,0
+2018-03-24,Austria,Wales,1,1
+2018-03-25,Wales,Ivory Coast,3,0
+2018-03-25,Ecuador,Croatia,2,4
+2018-03-25,Iraq,Chile,4,4
+2018-03-25,Iraq,Italy,2,3
+2018-03-26,Sweden,Algeria,1,0
+2018-03-26,Spain,Mexico,2,1
+2018-03-27,Senegal,Algeria,5,1
+2018-03-27,Italy,Portugal,1,2
+2018-03-28,Brazil,Ivory Coast,5,1
+2018-03-28,Algeria,Argentina,0,1
+2018-03-28,Uruguay,Austria,1,3
+2018-03-29,England,Mexico,1,0
+2018-03-30,Iraq,Nigeria,1,1
+2018-03-31,Uruguay,Turkey,1,3
+2018-03-31,Ghana,Morocco,2,1
+2018-03-31,Ivory Coast,Iraq,2,0
+2018-04-01,Qatar,Tunisia,1,1
+2018-04-01,Poland,Netherlands,0,1
+2018-04-02,USA,Iraq,1,4
+2018-04-02,Netherlands,Qatar,3,1
+2018-04-03,Turkey,Ecuador,1,0
+2018-04-04,Tunisia,Uruguay,2,4
+2018-04-04,England,Turkey,3,2
+2018-04-05,Saudi Arabia,France,1,5
+2018-04-06,Ivory Coast,Poland,0,3
+2018-04-07,France,Qatar,1,1
+2018-04-07,Italy,Egypt,4,1
+2018-04-08,Canada,Poland,3,5
+2018-04-08,France,Austria,2,0
+2018-04-09,Qatar,Spain,0,5
+2018-04-09,Mexico,Norway,1,2
+2018-04-11,Slovakia,Sweden,2,1
+2018-04-11,Colombia,Turkey,1,0
+2018-04-11,Japan,Tunisia,0,0
+2018-04-12,Algeria,Belgium,1,4
+2018-04-12,Colombia,Switzerland,0,1
+2018-04-12,Qatar,Egypt,1,0
+2018-04-13,Morocco,Germany,2,2
+2018-04-13,Iran,Mexico,2,1
+2018-04-14,Croatia,South Korea,2,1
+2018-04-14,Poland,Mexico,2,1
+2018-04-15,Germany,Mali,2,1
+2018-04-15,Slovakia,Italy,1,4
+2018-04-15,Norway,Chile,2,1
+2018-04-16,Ecuador,USA,0,0
+2018-04-16,Switzerland,Mexico,2,1
+2018-04-16,France,Italy,1,2
+2018-04-17,Slovakia,Switzerland,4,0
+2018-04-17,Mexico,Wales,0,4
+2018-04-18,Switzerland,Portugal,3,1
+2018-04-18,Turkey,Argentina,0,4
+2018-04-18,Serbia,Australia,2,0
+2018-04-19,Portugal,Sweden,5,3
+2018-04-20,Denmark,Cameroon,1,1
+2018-04-20,Tunisia,England,1,2
+2018-04-20,Mali,Turkey,2,4
+2018-04-21,Denmark,Costa Rica,2,3
+2018-04-21,Algeria,South Korea,1,1
+2018-04-21,Spain,Cameroon,3,1
+2018-04-22,Poland,Ukraine,2,1
+2018-04-22,Peru,Qatar,2,1
+2018-04-23,Senegal,Portugal,0,0
+2018-04-23,Iran,Norway,1,1
+2018-04-23,Slovakia,Netherlands,1,2
+2018-04-24,Netherlands,Chile,3,3
+2018-04-24,Algeria,Iraq,0,1
+2018-04-25,Slovakia,Mexico,0,1
+2018-04-25,Colombia,Belgium,2,0
+2018-04-25,Ivory Coast,Algeria,1,3
+2018-04-26,Qatar,Ivory Coast,0,1
+2018-04-27,Turkey,Cameroon,0,1
+2018-04-27,Croatia,Ivory Coast,5,1
+2018-04-27,Iran,Morocco,1,1
+2018-04-28,Austria,Algeria,0,1
+2018-04-28,Morocco,Norway,0,1
+2018-04-29,Portugal,Croatia,5,2
+2018-04-29,USA,Saudi Arabia,5,2
+2018-04-29,Argentina,Iran,4,0
+2018-05-01,Canada,Iran,2,1
+2018-05-01,Australia,Nigeria,1,2
+2018-05-01,Mali,Netherlands,0,4
+2018-05-02,Austria,Chile,3,2
+2018-05-02,Belgium,Norway,3,2
+2018-05-02,Colombia,Slovakia,1,0
+2018-05-03,Egypt,Italy,6,1
+2018-05-03,Chile,Iran,3,0
+2018-05-03,England,Uruguay,2,3
+2018-05-03,Austria,Iran,1,0
+2018-05-04,Ghana,Iran,0,2
+2018-05-04,Brazil,Serbia,2,0
+2018-05-04,Peru,Ivory Coast,2,4
+2018-05-04,Uruguay,Saudi Arabia,1,0
+2018-05-05,Uruguay,Colombia,0,1
+2018-05-05,Colombia,Denmark,1,2
+2018-05-06,France,Senegal,2,1
+2018-05-06,Canada,Poland,1,4
+2018-05-06,Mali,Uruguay,0,0
+2018-05-06,Austria,Qatar,4,2
+2018-05-07,Poland,Tunisia,1,3
+2018-05-09,Switzerland,Serbia,3,0
+2018-05-09,Qatar,Iraq,1,0
+2018-05-10,Chile,France,1,5
+2018-05-10,Japan,Mexico,0,1
+2018-05-10,Australia,Brazil,2,3
+2018-05-10,Germany,Algeria,3,2
+2018-05-12,Senegal,Morocco,1,2
+2018-05-12,Colombia,Mali,1,1
+2018-05-12,Germany,Costa Rica,1,1
+2018-05-13,Brazil,South Korea,3,1
+2018-05-13,Iran,France,0,4
+2018-05-13,Morocco,Peru,2,0
+2018-05-14,Japan,Ecuador,1,0
+2018-05-14,South Korea,Qatar,2,1
+2018-05-15,Poland,Egypt,1,1
+2018-05-16,Australia,Uruguay,2,1
+2018-05-17,Argentina,Qatar,6,1
+2018-05-17,Norway,Sweden,6,2
+2018-05-20,Iran,Italy,2,4
+2018-05-20,Germany,Brazil,1,2
+2018-05-22,Tunisia,Netherlands,2,3
+2018-05-22,Italy,Chile,1,2
+2018-05-22,Iraq,Cameroon,2,1
+2018-05-22,Germany,Sweden,1,1
+2018-05-22,Mali,Wales,0,3
+2018-05-23,Netherlands,Brazil,1,3
+2018-05-24,Qatar,South Korea,1,2
+2018-05-24,Colombia,USA,2,1
+2018-05-25,Iraq,Norway,0,3
+2018-05-26,France,Nigeria,0,1
+2018-05-27,Senegal,Ukraine,1,0
+2018-05-27,Germany,Chile,1,1
+2018-05-28,Mexico,Belgium,0,1
+2018-05-28,Australia,Belgium,0,0
+2018-05-29,Portugal,Senegal,2,0
+2018-05-29,Costa Rica,USA,2,3
+2018-05-29,Costa Rica,Serbia,3,1
+2018-05-30,Canada,Iraq,1,1
+2018-05-31,Colombia,Morocco,1,2
+2018-05-31,Wales,Australia,1,0
+2018-06-01,Netherlands,Croatia,1,1
+2018-06-01,Italy,Canada,1,2
+2018-06-01,Senegal,Australia,3,1
+2018-06-02,Sweden,Serbia,1,2
+2018-06-02,Serbia,Slovakia,6,0
+2018-06-03,Denmark,Portugal,1,3
+2018-06-03,Mexico,England,0,4
+2018-06-04,Japan,Saudi Arabia,0,0
+2018-06-04,Ecuador,Wales,0,3
+2018-06-04,Uruguay,Canada,2,0
+2018-06-05,Switzerland,Spain,1,2
+2018-06-06,Slovakia,Iraq,1,0
+2018-06-07,Qatar,Iraq,3,0
+2018-06-07,Croatia,Cameroon,0,3
+2018-06-08,Iraq,Japan,1,1
+2018-06-08,Argentina,Portugal,0,1
+2018-06-09,Uruguay,Tunisia,2,2
+2018-06-09,Portugal,Iran,2,0
+2018-06-09,Argentina,Croatia,2,0
+2018-06-10,Italy,Austria,1,1
+2018-06-10,Ghana,Costa Rica,0,1
+2018-06-10,Portugal,Brazil,2,1
+2018-06-11,Tunisia,Peru,2,3
+2018-06-11,Netherlands,Austria,1,0
+2018-06-11,Morocco,Germany,3,2
+2018-06-13,Mexico,Qatar,2,1
+2018-06-13,Nigeria,Netherlands,2,2
+2018-06-13,Algeria,South Korea,1,2
+2018-06-14,Australia,Ukraine,1,3
+2018-06-14,Ecuador,Italy,1,1
+2018-06-15,Senegal,Portugal,1,1
+2018-06-15,Germany,Tunisia,1,0
+2018-06-15,Norway,Australia,0,2
+2018-06-16,Colombia,Uruguay,2,0
+2018-06-16,Senegal,Colombia,2,0
+2018-06-16,Senegal,France,0,6
+2018-06-17,Mali,Ghana,1,2
+2018-06-17,Portugal,South Korea,1,0
+2018-06-18,Mexico,England,1,0
+2018-06-20,Netherlands,Ukraine,0,1
+2018-06-20,Sweden,Norway,1,1
+2018-06-20,Nigeria,Algeria,2,1
+2018-06-20,Norway,Croatia,1,6
+2018-06-21,France,Mali,1,1
+2018-06-22,Portugal,Ecuador,4,1
+2018-06-22,Ecuador,Mali,1,0
+2018-06-23,Costa Rica,Wales,0,2
+2018-06-23,Denmark,Mexico,0,4
+2018-06-24,South Korea,Chile,3,0
+2018-06-24,USA,Chile,0,0
+2018-06-24,Denmark,Norway,1,5
+2018-06-24,Turkey,Colombia,1,0
+2018-06-25,Slovakia,Peru,1,1
+2018-06-25,Ghana,Belgium,1,3
+2018-06-25,England,Ukraine,1,1
+2018-06-26,Chile,Netherlands,1,1
+2018-06-26,Brazil,Japan,2,1
+2018-06-26,Ukraine,Poland,1,3
+2018-06-28,France,Ecuador,2,1
+2018-06-28,Turkey,Ecuador,2,1
+2018-06-28,Ivory Coast,Italy,1,2
+2018-06-28,Saudi Arabia,Egypt,5,2
+2018-06-28,Saudi Arabia,Denmark,0,2
+2018-06-29,Morocco,Ghana,1,1
+2018-06-29,Morocco,USA,4,0
+2018-06-29,Ghana,France,0,2
+2018-06-30,Iraq,Mexico,1,2
+2018-07-01,Ghana,Canada,1,0
+2018-07-02,Wales,South Korea,2,1
+2018-07-02,Turkey,Algeria,4,1
+2018-07-02,Chile,Saudi Arabia,6,1
+2018-07-02,Costa Rica,Egypt,1,1
+2018-07-02,Serbia,Qatar,2,3
+2018-07-04,Sweden,Australia,2,0
+2018-07-04,Qatar,Tunisia,1,2
+2018-07-04,Netherlands,Algeria,2,0
+2018-07-05,Turkey,Colombia,4,1
+2018-07-05,Denmark,Chile,3,0
+2018-07-05,Austria,Colombia,1,3
+2018-07-06,Ivory Coast,Serbia,1,3
+2018-07-09,Italy,Nigeria,1,2
+2018-07-10,Mali,Costa Rica,1,4
+2018-07-10,France,Wales,0,1
+2018-07-10,Argentina,Egypt,0,1
+2018-07-11,Iran,Norway,2,1
+2018-07-11,Canada,England,2,2
+2018-07-12,France,Brazil,1,2
+2018-07-12,Cameroon,Netherlands,0,2
+2018-07-13,Germany,Mexico,0,2
+2018-07-13,Croatia,Turkey,1,0
+2018-07-13,Austria,Iran,0,1
+2018-07-14,Iraq,Nigeria,2,1
+2018-07-14,England,Ghana,4,1
+2018-07-15,Brazil,Argentina,3,1
+2018-07-15,Qatar,Denmark,0,6
+2018-07-16,Belgium,Switzerland,4,0
+2018-07-16,England,Poland,2,3
+2018-07-17,Mexico,Nigeria,3,1
+2018-07-18,Ivory Coast,Sweden,1,1
+2018-07-18,Ivory Coast,Brazil,1,1
+2018-07-19,Cameroon,Germany,0,1
+2018-07-21,Germany,England,0,1
+2018-07-21,Australia,Ivory Coast,2,1
+2018-07-21,France,Germany,2,2
+2018-07-21,Croatia,Netherlands,2,2
+2018-07-21,Cameroon,Poland,1,2
+2018-07-23,Peru,Denmark,0,1
+2018-07-23,Qatar,Chile,1,1
+2018-07-23,Uruguay,Switzerland,1,2
+2018-07-24,Argentina,Netherlands,2,0
+2018-07-24,Tunisia,Canada,1,1
+2018-07-24,Saudi Arabia,Ecuador,3,1
+2018-07-24,Denmark,England,1,3
+2018-07-26,Uruguay,South Korea,1,2
+2018-07-26,Poland,Denmark,1,2
+2018-07-26,Iran,Ecuador,0,1
+2018-07-26,Iran,England,1,3
+2018-07-26,Argentina,England,1,0
+2018-07-26,Argentina,Peru,3,1
+2018-07-27,Ukraine,Costa Rica,3,1
+2018-07-27,England,South Korea,1,0
+2018-07-28,Ivory Coast,Denmark,0,0
+2018-07-28,Germany,Costa Rica,0,1
+2018-07-30,Italy,Brazil,2,1
+2018-07-30,Costa Rica,France,1,4
+2018-08-01,Senegal,Mexico,3,3
+2018-08-01,Croatia,Nigeria,1,4
+2018-08-02,Saudi Arabia,Wales,1,4
+2018-08-02,Algeria,Australia,1,2
+2018-08-03,Morocco,Germany,0,3
+2018-08-03,Italy,Poland,0,0
+2018-08-04,Croatia,Norway,1,1
+2018-08-04,Turkey,Morocco,3,4
+2018-08-04,Belgium,Peru,2,1
+2018-08-05,Japan,Chile,1,0
+2018-08-05,Italy,Sweden,2,1
+2018-08-06,Saudi Arabia,South Korea,1,1
+2018-08-06,Nigeria,USA,2,3
+2018-08-07,Cameroon,France,1,4
+2018-08-07,Costa Rica,Qatar,1,2
+2018-08-08,Belgium,USA,1,4
+2018-08-09,Iraq,Denmark,0,4
+2018-08-11,Mexico,Ukraine,2,2
+2018-08-11,Colombia,Ecuador,1,4
+2018-08-11,Ecuador,Costa Rica,6,3
+2018-08-11,Egypt,Senegal,0,1
+2018-08-12,Canada,Chile,1,0
+2018-08-13,Brazil,Ecuador,2,1
+2018-08-13,Iraq,Morocco,1,2
+2018-08-13,Uruguay,Austria,1,0
+2018-08-14,Saudi Arabia,Slovakia,1,4
+2018-08-15,Ivory Coast,Spain,4,0
+2018-08-15,Croatia,Australia,0,1
+2018-08-16,Australia,USA,3,2
+2018-08-16,France,Slovakia,4,0
+2018-08-16,Spain,Mexico,2,0
+2018-08-17,Belgium,Sweden,0,0
+2018-08-17,Canada,Ghana,1,4
+2018-08-17,Ghana,Serbia,1,2
+2018-08-18,Egypt,Austria,0,2
+2018-08-18,USA,Spain,2,0
+2018-08-18,Egypt,Argentina,0,1
+2018-08-18,France,Colombia,2,0
+2018-08-19,England,Norway,4,1
+2018-08-19,Uruguay,Belgium,4,5
+2018-08-19,Argentina,Tunisia,1,1
+2018-08-19,Spain,Croatia,2,1
+2018-08-19,Norway,Iran,1,1
+2018-08-19,Mali,England,1,1
+2018-08-20,Norway,Cameroon,2,1
+2018-08-20,Denmark,Australia,1,1
+2018-08-20,Belgium,South Korea,5,0
+2018-08-21,Mali,Denmark,2,4
+2018-08-21,Peru,Mali,2,1
+2018-08-21,Egypt,Ivory Coast,2,0
+2018-08-21,Chile,Japan,0,0
+2018-08-23,Wales,Egypt,0,1
+2018-08-23,South Korea,Iran,5,0
+2018-08-23,Argentina,Peru,1,0
+2018-08-24,South Korea,Canada,2,0
+2018-08-24,Costa Rica,Denmark,2,2
+2018-08-25,Denmark,Costa Rica,4,1
+2018-08-25,Japan,USA,1,2
+2018-08-25,Ukraine,Canada,0,2
+2018-08-26,Croatia,Sweden,0,3
+2018-08-26,Uruguay,Algeria,3,0
+2018-08-26,Nigeria,Spain,1,2
+2018-08-27,Brazil,Saudi Arabia,2,1
+2018-08-27,Saudi Arabia,Belgium,0,3
+2018-08-27,Austria,Norway,0,5
+2018-08-27,Chile,Nigeria,0,1
+2018-08-28,Algeria,Croatia,1,1
+2018-08-28,Croatia,Argentina,1,1
+2018-08-28,Tunisia,Ivory Coast,3,0
+2018-08-29,Cameroon,Qatar,2,1
+2018-08-29,Germany,Uruguay,0,1
+2018-08-30,Mexico,Germany,1,4
+2018-08-31,Colombia,France,2,2
+2018-08-31,Japan,Chile,1,0
+2018-09-01,Ecuador,Austria,0,1
+2018-09-01,Turkey,Serbia,3,1
+2018-09-02,Ghana,South Korea,2,0
+2018-09-02,Canada,Senegal,2,4
+2018-09-03,Poland,Italy,0,2
+2018-09-04,Spain,Ecuador,1,1
+2018-09-04,Italy,Portugal,1,4
+2018-09-06,Saudi Arabia,Uruguay,2,3
+2018-09-07,Iran,South Korea,1,1
+2018-09-07,Tunisia,Turkey,2,4
+2018-09-07,Costa Rica,Argentina,1,6
+2018-09-08,Wales,England,1,2
+2018-09-09,Ivory Coast,Japan,1,0
+2018-09-09,Belgium,Peru,0,2
+2018-09-09,Costa Rica,Algeria,0,1
+2018-09-10,Japan,Canada,1,1
+2018-09-10,Austria,Tunisia,4,0
+2018-09-12,Egypt,Qatar,1,2
+2018-09-12,Sweden,Poland,2,2
+2018-09-12,Ukraine,Australia,2,0
+2018-09-13,Ecuador,Germany,3,1
+2018-09-13,England,South Korea,2,0
+2018-09-15,Cameroon,Denmark,0,2
+2018-09-15,Poland,Netherlands,2,1
+2018-09-16,Denmark,USA,1,3
+2018-09-16,Mexico,Iraq,3,1
+2018-09-16,Norway,South Korea,2,1
+2018-09-16,Nigeria,Uruguay,3,1
+2018-09-16,Spain,Iraq,2,1
+2018-09-17,Japan,Chile,4,1
+2018-09-17,Iraq,Mali,0,2
+2018-09-18,Spain,Peru,2,0
+2018-09-19,Ecuador,Austria,2,1
+2018-09-19,Peru,South Korea,0,0
+2018-09-20,Mexico,Morocco,0,1
+2018-09-20,France,Costa Rica,4,1
+2018-09-20,Turkey,France,2,4
+2018-09-21,Tunisia,Brazil,2,2
+2018-09-22,Ecuador,Peru,1,3
+2018-09-23,Nigeria,South Korea,2,2
+2018-09-24,Poland,Norway,1,0
+2018-09-25,Egypt,Cameroon,0,0
+2018-09-25,Germany,Portugal,3,3
+2018-09-25,Denmark,Turkey,2,1
+2018-09-25,Iraq,Australia,0,0
+2018-09-26,Argentina,Portugal,2,0
+2018-09-26,Nigeria,Morocco,2,1
+2018-09-26,Egypt,Wales,2,1
+2018-09-27,Ivory Coast,Senegal,1,1
+2018-09-28,Saudi Arabia,Norway,1,1
+2018-09-28,Austria,Mali,4,1
+2018-09-28,Spain,Sweden,2,2
+2018-09-30,Italy,Sweden,2,2
+2018-09-30,Wales,Qatar,0,0
+2018-10-01,Ecuador,Germany,2,1
+2018-10-01,Morocco,Belgium,0,0
+2018-10-01,Egypt,Costa Rica,3,4
+2018-10-02,Ivory Coast,Sweden,1,3
+2018-10-02,Colombia,Norway,1,0
+2018-10-02,Brazil,Costa Rica,3,1
+2018-10-03,USA,Costa Rica,2,1
+2018-10-04,Australia,Croatia,1,2
+2018-10-05,Wales,Turkey,2,3
+2018-10-05,France,Costa Rica,5,0
+2018-10-06,Algeria,Slovakia,1,1
+2018-10-07,Morocco,Germany,2,4
+2018-10-09,Peru,Netherlands,1,0
+2018-10-10,Chile,Wales,4,0
+2018-10-11,Netherlands,Qatar,2,1
+2018-10-12,Nigeria,Senegal,3,2
+2018-10-12,Mexico,Ivory Coast,1,3
+2018-10-12,Canada,Turkey,0,1
+2018-10-12,Peru,Poland,0,1
+2018-10-13,Australia,Nigeria,1,1
+2018-10-13,Cameroon,Costa Rica,0,1
+2018-10-14,Sweden,Saudi Arabia,3,0
+2018-10-14,Ghana,Mexico,0,1
+2018-10-15,Germany,Portugal,3,1
+2018-10-15,Mexico,Ghana,3,2
+2018-10-16,Peru,Saudi Arabia,2,1
+2018-10-17,Australia,Germany,2,3
+2018-10-17,Ivory Coast,USA,0,3
+2018-10-17,Germany,Argentina,2,2
+2018-10-19,Saudi Arabia,Peru,2,1
+2018-10-19,Colombia,Nigeria,0,1
+2018-10-20,Saudi Arabia,Slovakia,0,0
+2018-10-20,Ecuador,Canada,0,1
+2018-10-21,Mali,Poland,1,5
+2018-10-22,Saudi Arabia,Algeria,2,2
+2018-10-22,Norway,Italy,0,2
+2018-10-22,Sweden,Germany,0,5
+2018-10-22,Mali,Peru,1,2
+2018-10-23,Mali,Netherlands,1,1
+2018-10-23,Canada,Brazil,0,4
+2018-10-24,Chile,Germany,0,2
+2018-10-24,Chile,Algeria,2,1
+2018-10-24,Turkey,Australia,2,1
+2018-10-25,USA,Senegal,1,0
+2018-10-26,Turkey,Poland,2,3
+2018-10-26,Belgium,England,1,1
+2018-10-26,Poland,Colombia,2,1
+2018-10-26,Uruguay,Ivory Coast,0,0
+2018-10-28,Ghana,Morocco,2,4
+2018-10-29,South Korea,Poland,0,1
+2018-10-29,Switzerland,Saudi Arabia,0,1
+2018-10-30,USA,Poland,1,3
+2018-10-30,Ukraine,South Korea,3,3
+2018-10-30,Japan,Sweden,2,3
+2018-10-31,Australia,Croatia,1,3
+2018-11-01,Tunisia,Croatia,0,4
+2018-11-01,Tunisia,Ecuador,3,2
+2018-11-02,Morocco,Colombia,1,4
+2018-11-03,Ghana,Spain,0,2
+2018-11-03,Norway,Algeria,4,1
+2018-11-04,Morocco,Cameroon,3,2
+2018-11-04,Nigeria,Belgium,1,3
+2018-11-04,Norway,Chile,1,5
+2018-11-05,Netherlands,Portugal,3,0
+2018-11-05,Serbia,Australia,1,1
+2018-11-05,Nigeria,Iraq,1,0
+2018-11-05,Egypt,Saudi Arabia,0,5
+2018-11-06,Cameroon,Croatia,2,1
+2018-11-06,Wales,Italy,1,1
+2018-11-06,Canada,France,0,2
+2018-11-06,Sweden,Mexico,0,2
+2018-11-06,Morocco,Ecuador,1,1
+2018-11-07,Colombia,Slovakia,1,1
+2018-11-07,Austria,Ecuador,2,2
+2018-11-08,Egypt,Turkey,1,1
+2018-11-08,Ecuador,Portugal,1,3
+2018-11-10,Croatia,Tunisia,5,2
+2018-11-10,South Korea,Tunisia,1,0
+2018-11-10,Serbia,Cameroon,3,0
+2018-11-11,Senegal,Tunisia,2,1
+2018-11-12,Tunisia,Peru,1,1
+2018-11-13,Belgium,France,2,3
+2018-11-14,Mali,Croatia,1,1
+2018-11-14,Canada,Netherlands,1,5
+2018-11-14,Mali,Argentina,0,0
+2018-11-14,Poland,Italy,0,0
+2018-11-15,Uruguay,Ecuador,5,0
+2018-11-15,Argentina,Spain,0,1
+2018-11-16,Ivory Coast,Nigeria,1,2
+2018-11-16,Serbia,Peru,0,0
+2018-11-17,Ghana,Saudi Arabia,1,4
+2018-11-18,Germany,Algeria,3,0
+2018-11-19,Croatia,Senegal,1,4
+2018-11-19,Nigeria,Turkey,1,2
+2018-11-21,Morocco,Wales,0,0
+2018-11-21,Costa Rica,Nigeria,3,1
+2018-11-22,USA,Denmark,2,0
+2018-11-22,Netherlands,Algeria,1,3
+2018-11-23,Canada,Ghana,3,0
+2018-11-24,Canada,Egypt,4,3
+2018-11-24,Mexico,Turkey,6,0
+2018-11-24,Switzerland,Netherlands,1,2
+2018-11-25,Ivory Coast,Peru,1,0
+2018-11-25,Denmark,Argentina,2,1
+2018-11-25,Poland,France,0,1
+2018-11-25,England,Germany,1,1
+2018-11-26,Cameroon,Sweden,0,1
+2018-11-26,Japan,Netherlands,0,1
+2018-11-28,Denmark,Norway,1,3
+2018-11-30,Canada,Ecuador,2,2
+2018-11-30,South Korea,Uruguay,6,3
+2018-11-30,Ghana,France,1,6
+2018-11-30,Algeria,Germany,0,1
+2018-11-30,Ecuador,Italy,1,1
+2018-11-30,Ecuador,Croatia,2,1
+2018-11-30,Sweden,Morocco,3,1
+2018-12-01,Canada,Germany,0,3
+2018-12-01,Croatia,Iran,1,2
+2018-12-01,Saudi Arabia,Peru,3,1
+2018-12-01,Portugal,France,1,3
+2018-12-02,Ghana,Sweden,1,1
+2018-12-02,England,USA,1,1
+2018-12-02,Denmark,Wales,2,2
+2018-12-03,Mali,Denmark,0,2
+2018-12-03,Serbia,Peru,2,2
+2018-12-06,Denmark,Turkey,4,1
+2018-12-06,Cameroon,Iraq,3,0
+2018-12-07,Norway,Chile,1,2
+2018-12-07,Croatia,Japan,2,2
+2018-12-07,Morocco,Norway,1,0
+2018-12-09,Ghana,Denmark,2,3
+2018-12-10,Colombia,Austria,0,0
+2018-12-10,USA,Canada,1,1
+2018-12-11,Iran,Canada,2,2
+2018-12-11,Saudi Arabia,Ivory Coast,1,2
+2018-12-12,South Korea,Wales,1,2
+2018-12-13,Germany,Portugal,1,3
+2018-12-13,Portugal,South Korea,0,1
+2018-12-14,Cameroon,Mali,2,2
+2018-12-14,Mexico,Nigeria,0,3
+2018-12-15,Portugal,Sweden,2,0
+2018-12-15,France,Switzerland,1,0
+2018-12-15,Sweden,Italy,2,1
+2018-12-16,England,Poland,1,0
+2018-12-16,Tunisia,Croatia,0,3
+2018-12-16,Mexico,Australia,0,1
+2018-12-17,Ivory Coast,Netherlands,2,3
+2018-12-17,Egypt,Germany,1,1
+2018-12-17,Chile,Germany,2,2
+2018-12-17,Brazil,Turkey,2,1
+2018-12-17,England,Ecuador,0,0
+2018-12-19,Ecuador,Australia,2,3
+2018-12-19,Nigeria,Saudi Arabia,0,2
+2018-12-19,Australia,Slovakia,3,0
+2018-12-19,Tunisia,Argentina,0,6
+2018-12-20,Colombia,Belgium,1,2
+2018-12-20,Ecuador,Slovakia,2,2
+2018-12-20,Tunisia,Ivory Coast,0,0
+2018-12-23,Italy,Japan,5,1
+2018-12-23,USA,Wales,1,4
+2018-12-23,Chile,Peru,4,1
+2018-12-23,Morocco,Portugal,0,2
+2018-12-24,Brazil,Serbia,1,0
+2018-12-24,Wales,Argentina,2,0
+2018-12-26,Peru,Spain,0,2
+2018-12-26,Portugal,Norway,2,0
+2018-12-26,France,Wales,0,2
+2018-12-26,Italy,France,0,2
+2018-12-26,Senegal,Sweden,0,2
+2018-12-27,Chile,Mexico,1,1
+2018-12-27,Germany,Japan,1,2
+2018-12-28,Italy,Portugal,2,0
+2018-12-28,Mali,England,1,2
+2018-12-30,France,Algeria,2,0
+2018-12-30,Germany,Switzerland,0,1
+2018-12-31,Chile,Canada,2,2
+2018-12-31,Switzerland,Austria,5,1
+2019-01-01,Austria,Ghana,1,1
+2019-01-01,Turkey,Denmark,1,0
+2019-01-02,Turkey,Switzerland,0,4
+2019-01-02,Denmark,Japan,1,0
+2019-01-04,Colombia,Italy,1,3
+2019-01-04,Wales,Portugal,0,1
+2019-01-05,Wales,Poland,0,1
+2019-01-06,Iran,Portugal,1,3
+2019-01-06,Netherlands,Cameroon,3,3
+2019-01-10,Colombia,Costa Rica,2,0
+2019-01-10,USA,Mexico,2,2
+2019-01-10,Belgium,France,2,1
+2019-01-11,Germany,Belgium,4,4
+2019-01-11,Saudi Arabia,Morocco,0,1
+2019-01-11,Slovakia,Peru,0,2
+2019-01-11,USA,Ivory Coast,4,5
+2019-01-11,Italy,Turkey,2,1
+2019-01-12,Turkey,Croatia,1,0
+2019-01-12,Mexico,Poland,1,1
+2019-01-12,Ghana,South Korea,0,0
+2019-01-13,Italy,Senegal,0,0
+2019-01-13,South Korea,Brazil,2,4
+2019-01-14,Spain,Denmark,0,1
+2019-01-14,Poland,Ivory Coast,3,1
+2019-01-15,Serbia,Ghana,6,3
+2019-01-15,Denmark,Morocco,1,2
+2019-01-16,Belgium,Argentina,4,4
+2019-01-16,Portugal,Ivory Coast,1,3
+2019-01-17,England,Costa Rica,3,0
+2019-01-17,Australia,USA,2,0
+2019-01-17,Belgium,Saudi Arabia,1,3
+2019-01-18,Switzerland,Peru,1,1
+2019-01-18,Serbia,Cameroon,5,2
+2019-01-18,Argentina,Italy,2,1
+2019-01-19,Denmark,Spain,0,2
+2019-01-19,Serbia,Tunisia,3,1
+2019-01-19,Slovakia,Mexico,2,2
+2019-01-19,Turkey,Portugal,0,4
+2019-01-20,Australia,Egypt,1,4
+2019-01-22,Slovakia,Morocco,1,3
+2019-01-22,Morocco,Serbia,3,2
+2019-01-23,Qatar,Wales,2,2
+2019-01-23,Nigeria,Turkey,4,1
+2019-01-24,Portugal,Spain,1,2
+2019-01-24,Wales,Tunisia,3,1
+2019-01-25,Iraq,Norway,3,2
+2019-01-25,Iraq,Mali,2,2
+2019-01-26,Ghana,Colombia,0,1
+2019-01-27,Spain,Uruguay,2,1
+2019-01-27,Cameroon,Iran,2,3
+2019-01-28,Italy,Japan,3,1
+2019-01-28,Ecuador,England,0,5
+2019-01-28,Tunisia,Poland,1,1
+2019-01-29,Poland,Colombia,1,0
+2019-01-29,Ukraine,Sweden,2,4
+2019-01-30,Mexico,Tunisia,1,3
+2019-01-31,USA,Netherlands,2,1
+2019-01-31,Brazil,Costa Rica,5,0
+2019-02-01,Peru,Portugal,0,2
+2019-02-02,Tunisia,Japan,2,3
+2019-02-03,Morocco,Italy,1,3
+2019-02-03,Senegal,Morocco,1,4
+2019-02-03,Mexico,Brazil,4,1
+2019-02-04,Portugal,Slovakia,0,1
+2019-02-05,Serbia,Ukraine,1,1
+2019-02-05,Ghana,Argentina,0,3
+2019-02-06,Iraq,England,2,3
+2019-02-07,Iran,Cameroon,1,1
+2019-02-07,Saudi Arabia,Portugal,0,2
+2019-02-07,Costa Rica,Mali,1,1
+2019-02-07,Croatia,USA,3,2
+2019-02-07,Mali,Brazil,4,2
+2019-02-08,Ivory Coast,Belgium,0,3
+2019-02-08,Portugal,Qatar,1,1
+2019-02-08,Turkey,Saudi Arabia,3,0
+2019-02-09,Mali,Ivory Coast,1,2
+2019-02-09,USA,Poland,5,1
+2019-02-09,Turkey,Qatar,1,1
+2019-02-09,Australia,Belgium,4,1
+2019-02-09,Norway,Argentina,0,8
+2019-02-10,Tunisia,Japan,1,2
+2019-02-11,Nigeria,Belgium,2,3
+2019-02-11,Ukraine,Spain,0,1
+2019-02-12,Switzerland,Canada,2,2
+2019-02-13,Peru,Iraq,2,0
+2019-02-13,Nigeria,Costa Rica,2,3
+2019-02-13,Wales,South Korea,0,2
+2019-02-13,Morocco,Croatia,3,0
+2019-02-13,Croatia,Chile,1,1
+2019-02-14,Spain,Senegal,3,2
+2019-02-14,Spain,Austria,1,1
+2019-02-14,Ivory Coast,Tunisia,1,1
+2019-02-15,Germany,Japan,3,0
+2019-02-16,Chile,Qatar,3,2
+2019-02-17,Belgium,Brazil,1,0
+2019-02-17,Costa Rica,France,0,1
+2019-02-18,Senegal,Spain,1,1
+2019-02-19,Turkey,Colombia,1,2
+2019-02-19,South Korea,Ivory Coast,2,1
+2019-02-22,England,Canada,2,1
+2019-02-23,South Korea,Australia,1,0
+2019-02-24,Wales,Germany,1,2
+2019-02-24,England,Canada,1,1
+2019-02-24,Brazil,Croatia,4,2
+2019-02-24,Switzerland,Mali,1,0
+2019-02-25,Portugal,Italy,1,0
+2019-02-25,Germany,Wales,1,1
+2019-02-25,Senegal,Peru,1,0
+2019-02-26,Costa Rica,Denmark,0,5
+2019-02-27,Ukraine,Belgium,3,5
+2019-02-28,Denmark,Turkey,3,2
+2019-03-01,USA,Italy,2,1
+2019-03-01,Mexico,Ivory Coast,5,1
+2019-03-02,Serbia,Egypt,0,2
+2019-03-02,Egypt,Denmark,1,2
+2019-03-02,Mali,Saudi Arabia,1,1
+2019-03-03,Peru,Serbia,1,3
+2019-03-04,Slovakia,Italy,2,4
+2019-03-05,Japan,Senegal,3,4
+2019-03-05,Ecuador,Egypt,2,2
+2019-03-06,Uruguay,Ghana,3,0
+2019-03-07,Iraq,South Korea,1,2
+2019-03-08,Saudi Arabia,England,1,0
+2019-03-08,Iran,Ecuador,3,1
+2019-03-08,France,Saudi Arabia,4,0
+2019-03-09,Italy,Qatar,2,0
+2019-03-09,Italy,England,2,1
+2019-03-09,Ivory Coast,Germany,1,1
+2019-03-10,Canada,Ghana,4,0
+2019-03-10,Colombia,Wales,1,0
+2019-03-10,Cameroon,Uruguay,3,2
+2019-03-10,Argentina,Netherlands,1,1
+2019-03-13,Qatar,Serbia,1,0
+2019-03-13,Austria,Sweden,0,3
+2019-03-14,Serbia,Turkey,0,4
+2019-03-14,Egypt,Argentina,0,3
+2019-03-14,South Korea,Peru,0,3
+2019-03-14,Canada,Morocco,1,2
+2019-03-14,Sweden,Australia,0,4
+2019-03-15,Switzerland,Chile,1,1
+2019-03-16,Japan,Poland,2,1
+2019-03-17,Saudi Arabia,Switzerland,3,2
+2019-03-17,Mali,Argentina,0,2
+2019-03-18,Spain,Brazil,1,1
+2019-03-18,Senegal,Algeria,4,1
+2019-03-18,Wales,Switzerland,5,3
+2019-03-19,Ghana,Brazil,4,2
+2019-03-19,Denmark,Costa Rica,2,2
+2019-03-19,England,Algeria,3,1
+2019-03-20,Netherlands,Argentina,1,0
+2019-03-20,Portugal,Algeria,2,0
+2019-03-21,South Korea,Netherlands,0,3
+2019-03-21,Serbia,Algeria,0,3
+2019-03-21,Croatia,Egypt,2,2
+2019-03-21,Iran,France,3,1
+2019-03-22,Poland,Norway,0,2
+2019-03-22,Sweden,England,0,2
+2019-03-22,France,Brazil,0,1
+2019-03-23,Ivory Coast,Brazil,3,2
+2019-03-23,Iraq,Croatia,1,1
+2019-03-23,Australia,Japan,0,0
+2019-03-23,Saudi Arabia,Nigeria,1,0
+2019-03-23,Mexico,Morocco,2,1
+2019-03-23,Italy,Ecuador,5,1
+2019-03-25,Colombia,Netherlands,0,1
+2019-03-25,Costa Rica,Netherlands,0,1
+2019-03-26,Algeria,Iran,2,1
+2019-03-27,Qatar,Uruguay,2,3
+2019-03-27,USA,Egypt,3,1
+2019-03-28,Iraq,Ivory Coast,1,1
+2019-03-29,Argentina,Croatia,3,4
+2019-03-30,Tunisia,Colombia,1,3
+2019-03-31,Algeria,Nigeria,3,1
+2019-04-01,Sweden,Denmark,0,4
+2019-04-01,Switzerland,Sweden,0,0
+2019-04-01,Ukraine,Germany,0,1
+2019-04-02,Senegal,Germany,1,2
+2019-04-02,Switzerland,Wales,0,1
+2019-04-02,Austria,Senegal,0,3
+2019-04-02,Slovakia,Japan,0,2
+2019-04-02,Algeria,Japan,3,4
+2019-04-03,Mali,Uruguay,0,4
+2019-04-03,Wales,Belgium,1,4
+2019-04-03,Senegal,Mali,2,0
+2019-04-04,Italy,Morocco,2,1
+2019-04-04,Nigeria,Australia,2,0
+2019-04-04,Turkey,USA,5,1
+2019-04-05,Argentina,Ghana,2,0
+2019-04-07,Ecuador,Norway,2,2
+2019-04-07,Poland,Iran,4,0
+2019-04-07,Chile,France,3,6
+2019-04-07,Norway,Colombia,0,3
+2019-04-08,Algeria,France,0,3
+2019-04-09,Qatar,Spain,0,2
+2019-04-10,Peru,Ivory Coast,4,1
+2019-04-10,Tunisia,France,0,1
+2019-04-10,Germany,Ghana,3,2
+2019-04-11,Australia,Denmark,1,3
+2019-04-11,Cameroon,Morocco,1,4
+2019-04-12,Chile,Sweden,1,3
+2019-04-12,Mali,Tunisia,1,1
+2019-04-12,Iraq,Belgium,1,2
+2019-04-12,Canada,England,2,1
+2019-04-12,Iraq,Ivory Coast,4,2
+2019-04-13,South Korea,Iraq,1,1
+2019-04-14,Ivory Coast,Senegal,1,2
+2019-04-14,Algeria,Sweden,2,2
+2019-04-15,Nigeria,Senegal,1,2
+2019-04-15,Netherlands,Ukraine,1,0
+2019-04-16,Spain,Turkey,1,3
+2019-04-16,France,England,0,2
+2019-04-16,Wales,South Korea,2,2
+2019-04-17,Canada,France,2,1
+2019-04-17,Croatia,Colombia,0,2
+2019-04-18,Mali,Norway,1,2
+2019-04-18,Canada,Poland,3,1
+2019-04-18,Qatar,Sweden,0,3
+2019-04-19,Ivory Coast,Switzerland,2,1
+2019-04-19,Uruguay,Egypt,1,2
+2019-04-19,Ivory Coast,Senegal,0,2
+2019-04-19,Australia,Morocco,3,0
+2019-04-20,Qatar,Ukraine,1,1
+2019-04-20,Nigeria,Switzerland,4,1
+2019-04-21,USA,Uruguay,2,2
+2019-04-21,Germany,Japan,4,1
+2019-04-21,Germany,Algeria,0,1
+2019-04-21,Iran,Canada,4,1
+2019-04-21,Saudi Arabia,Iran,3,1
+2019-04-21,Belgium,Nigeria,2,0
+2019-04-22,Algeria,South Korea,3,0
+2019-04-22,USA,Serbia,2,2
+2019-04-23,France,Canada,1,1
+2019-04-24,Austria,Chile,0,0
+2019-04-24,Sweden,Spain,2,0
+2019-04-24,Saudi Arabia,Ghana,1,4
+2019-04-25,Nigeria,Norway,1,1
+2019-04-26,France,Poland,4,1
+2019-04-26,Australia,Wales,0,1
+2019-04-26,Chile,Wales,2,0
+2019-04-26,Italy,Argentina,0,1
+2019-04-28,Belgium,USA,3,0
+2019-04-28,Switzerland,Morocco,0,1
+2019-04-30,Canada,Peru,4,2
+2019-05-01,Brazil,Switzerland,1,0
+2019-05-02,Costa Rica,Ghana,1,1
+2019-05-03,Qatar,Japan,2,0
+2019-05-03,Denmark,USA,1,2
+2019-05-04,Portugal,Cameroon,1,1
+2019-05-05,Argentina,Wales,1,1
+2019-05-05,Ecuador,Ivory Coast,2,1
+2019-05-05,Argentina,Serbia,2,0
+2019-05-06,Denmark,Chile,3,0
+2019-05-06,Poland,Cameroon,2,1
+2019-05-07,Egypt,Iran,1,1
+2019-05-08,Cameroon,Peru,3,1
+2019-05-09,Portugal,Croatia,3,3
+2019-05-09,Spain,England,5,1
+2019-05-09,USA,Italy,0,3
+2019-05-10,Denmark,South Korea,1,1
+2019-05-10,Belgium,Croatia,2,2
+2019-05-10,Slovakia,Uruguay,1,3
+2019-05-12,Iran,Argentina,2,3
+2019-05-12,Chile,Nigeria,1,2
+2019-05-12,USA,Costa Rica,3,1
+2019-05-12,Ukraine,Japan,1,0
+2019-05-13,Austria,Nigeria,3,2
+2019-05-14,Ivory Coast,Ecuador,1,0
+2019-05-14,Norway,Morocco,0,1
+2019-05-14,Mexico,Switzerland,2,2
+2019-05-15,Senegal,Japan,1,1
+2019-05-15,Ukraine,Chile,2,1
+2019-05-16,Poland,Chile,2,0
+2019-05-17,Germany,France,3,2
+2019-05-17,England,Qatar,0,1
+2019-05-17,Canada,Colombia,4,3
+2019-05-18,Qatar,Norway,1,0
+2019-05-19,Germany,Ivory Coast,2,0
+2019-05-19,Colombia,Norway,2,0
+2019-05-20,Algeria,Tunisia,1,4
+2019-05-21,Uruguay,Costa Rica,4,0
+2019-05-21,Croatia,Ukraine,3,0
+2019-05-22,Norway,Saudi Arabia,1,0
+2019-05-23,Algeria,Ukraine,1,2
+2019-05-23,Sweden,Denmark,1,1
+2019-05-23,Mali,Portugal,1,6
+2019-05-23,Turkey,Uruguay,2,1
+2019-05-24,Germany,Egypt,4,1
+2019-05-25,Germany,Slovakia,4,1
+2019-05-25,Algeria,South Korea,0,3
+2019-05-26,Belgium,Argentina,1,2
+2019-05-26,USA,Germany,0,0
+2019-05-27,Switzerland,Portugal,0,0
+2019-05-27,France,USA,1,1
+2019-05-28,Canada,Saudi Arabia,2,0
+2019-05-28,South Korea,Spain,1,2
+2019-05-29,Ivory Coast,Chile,3,3
+2019-05-29,Australia,Turkey,1,2
+2019-05-30,Switzerland,Qatar,6,1
+2019-05-31,Australia,Croatia,2,2
+2019-06-01,Egypt,France,1,4
+2019-06-01,Austria,Germany,1,0
+2019-06-02,Wales,South Korea,1,1
+2019-06-05,Morocco,France,1,2
+2019-06-05,Senegal,Austria,1,1
+2019-06-05,USA,Japan,2,0
+2019-06-06,Nigeria,Portugal,1,1
+2019-06-06,USA,Japan,1,0
+2019-06-07,Switzerland,Denmark,3,4
+2019-06-07,Colombia,Senegal,1,3
+2019-06-07,Spain,Belgium,1,2
+2019-06-08,Ukraine,Portugal,0,1
+2019-06-08,Serbia,Japan,0,0
+2019-06-09,Sweden,Mexico,2,1
+2019-06-09,Belgium,Nigeria,1,0
+2019-06-10,Netherlands,England,1,1
+2019-06-10,Slovakia,South Korea,2,2
+2019-06-11,Austria,Spain,1,1
+2019-06-11,Japan,Portugal,1,3
+2019-06-11,Morocco,France,2,1
+2019-06-12,Portugal,Iran,1,0
+2019-06-13,Ivory Coast,Netherlands,2,2
+2019-06-13,Ivory Coast,Turkey,1,2
+2019-06-14,Ecuador,Iran,3,2
+2019-06-14,Portugal,France,2,2
+2019-06-17,Japan,Tunisia,1,1
+2019-06-18,Ivory Coast,Spain,0,2
+2019-06-19,Colombia,South Korea,4,1
+2019-06-19,Peru,USA,2,2
+2019-06-19,Portugal,Iraq,1,2
+2019-06-20,Austria,Germany,0,1
+2019-06-21,Austria,Morocco,1,0
+2019-06-21,Turkey,Saudi Arabia,5,1
+2019-06-22,Croatia,Ukraine,1,1
+2019-06-23,Serbia,Austria,4,0
+2019-06-24,Mali,Costa Rica,1,1
+2019-06-25,France,Egypt,3,4
+2019-06-26,Nigeria,Australia,3,3
+2019-06-26,England,Denmark,3,2
+2019-06-27,Slovakia,Norway,1,2
+2019-06-27,Switzerland,Ukraine,0,1
+2019-06-27,Croatia,Austria,0,1
+2019-06-29,Denmark,Morocco,1,0
+2019-06-29,Switzerland,Poland,1,1
+2019-06-29,Nigeria,South Korea,1,2
+2019-06-29,Australia,Ecuador,0,1
+2019-06-30,Uruguay,Mexico,2,0
+2019-07-01,Mali,Slovakia,2,1
+2019-07-02,Turkey,Chile,1,1
+2019-07-02,Iraq,Ghana,1,3
+2019-07-03,Portugal,Norway,2,1
+2019-07-03,Slovakia,Egypt,0,1
+2019-07-04,Turkey,Costa Rica,5,1
+2019-07-05,Croatia,Iraq,3,1
+2019-07-05,Uruguay,Ivory Coast,5,1
+2019-07-05,Costa Rica,Sweden,2,4
+2019-07-07,Mali,Ukraine,1,3
+2019-07-07,Brazil,Tunisia,3,0
+2019-07-07,Wales,Chile,1,1
+2019-07-08,Sweden,Peru,1,1
+2019-07-08,Iran,Canada,2,1
+2019-07-08,Wales,Ghana,1,0
+2019-07-09,France,Serbia,1,1
+2019-07-10,Denmark,Norway,0,1
+2019-07-10,Nigeria,Brazil,0,2
+2019-07-11,Spain,Uruguay,1,0
+2019-07-11,Costa Rica,Ghana,0,1
+2019-07-11,Turkey,Nigeria,3,3
+2019-07-13,Mali,Qatar,0,0
+2019-07-13,England,Japan,2,1
+2019-07-13,Nigeria,Mexico,2,1
+2019-07-13,Denmark,Uruguay,2,2
+2019-07-14,Switzerland,South Korea,0,2
+2019-07-14,Qatar,Cameroon,0,3
+2019-07-14,Netherlands,Ivory Coast,0,1
+2019-07-14,Egypt,Ghana,3,0
+2019-07-14,Brazil,Senegal,0,0
+2019-07-14,Senegal,Belgium,1,6
+2019-07-15,Uruguay,USA,1,2
+2019-07-15,Ivory Coast,Netherlands,3,1
+2019-07-15,Costa Rica,Canada,1,3
+2019-07-15,Ecuador,England,2,3
+2019-07-17,Netherlands,Nigeria,1,2
+2019-07-17,Australia,Norway,0,4
+2019-07-18,Ecuador,Algeria,2,2
+2019-07-18,Chile,Mexico,0,1
+2019-07-19,Belgium,Netherlands,3,2
+2019-07-19,Morocco,Egypt,2,2
+2019-07-19,Iraq,Senegal,0,3
+2019-07-19,France,Morocco,1,1
+2019-07-20,Switzerland,Poland,3,2
+2019-07-20,Costa Rica,Croatia,1,2
+2019-07-20,Argentina,Netherlands,1,0
+2019-07-20,Croatia,Costa Rica,2,1
+2019-07-20,Turkey,Iran,4,1
+2019-07-22,Cameroon,Portugal,1,4
+2019-07-24,England,Serbia,1,0
+2019-07-25,France,Ukraine,0,1
+2019-07-25,Iraq,Croatia,1,2
+2019-07-25,Costa Rica,Colombia,1,0
+2019-07-28,Algeria,Sweden,0,2
+2019-07-28,Croatia,Uruguay,2,2
+2019-07-29,Ghana,Norway,3,3
+2019-07-30,Algeria,England,0,3
+2019-07-30,Croatia,Austria,1,1
+2019-07-31,Denmark,Wales,0,1
+2019-07-31,Croatia,Argentina,2,0
+2019-08-02,Wales,Tunisia,3,5
+2019-08-02,Ecuador,Slovakia,3,2
+2019-08-02,Iran,Nigeria,0,1
+2019-08-02,Australia,Uruguay,4,1
+2019-08-02,Iraq,Ukraine,0,4
+2019-08-04,South Korea,Iraq,2,1
+2019-08-05,Uruguay,Nigeria,2,0
+2019-08-05,Qatar,Algeria,0,5
+2019-08-05,Ukraine,Croatia,0,1
+2019-08-06,Uruguay,Belgium,0,2
+2019-08-06,USA,Croatia,2,1
+2019-08-06,Nigeria,Morocco,1,0
+2019-08-06,Croatia,Serbia,5,3
+2019-08-07,France,Ukraine,2,0
+2019-08-07,Qatar,Senegal,3,3
+2019-08-07,Iran,Cameroon,4,2
+2019-08-08,Denmark,Mexico,3,2
+2019-08-08,Ghana,Mali,0,2
+2019-08-08,Austria,Slovakia,3,4
+2019-08-09,Tunisia,Algeria,1,2
+2019-08-09,Egypt,Netherlands,2,1
+2019-08-09,Belgium,Canada,1,0
+2019-08-09,Nigeria,Austria,1,0
+2019-08-10,Peru,Sweden,1,2
+2019-08-10,Turkey,Mexico,1,1
+2019-08-11,Mexico,Algeria,0,2
+2019-08-11,Uruguay,Ghana,0,3
+2019-08-11,Mali,Algeria,1,0
+2019-08-13,Nigeria,Denmark,5,2
+2019-08-13,Morocco,Saudi Arabia,3,1
+2019-08-13,Sweden,Saudi Arabia,3,0
+2019-08-13,Wales,Saudi Arabia,1,0
+2019-08-14,Poland,Egypt,1,2
+2019-08-15,Algeria,Chile,0,0
+2019-08-15,Iraq,Ecuador,1,3
+2019-08-15,Cameroon,South Korea,1,3
+2019-08-15,Mali,Portugal,0,1
+2019-08-16,Saudi Arabia,Colombia,2,2
+2019-08-16,Brazil,Morocco,0,3
+2019-08-16,Mali,Egypt,1,2
+2019-08-17,Austria,Norway,1,1
+2019-08-17,USA,South Korea,0,2
+2019-08-17,Japan,Wales,2,4
+2019-08-17,Australia,Iran,0,2
+2019-08-18,Croatia,England,2,0
+2019-08-18,Croatia,Austria,1,3
+2019-08-18,Wales,Morocco,1,6
+2019-08-18,Nigeria,Mexico,1,2
+2019-08-18,Poland,Australia,1,1
+2019-08-19,Austria,Germany,0,2
+2019-08-19,Peru,Chile,2,1
+2019-08-19,Brazil,Iran,3,0
+2019-08-20,Tunisia,Chile,1,1
+2019-08-20,Ivory Coast,Costa Rica,3,2
+2019-08-20,France,Brazil,2,1
+2019-08-21,France,Mexico,0,1
+2019-08-21,Netherlands,Belgium,1,3
+2019-08-22,Netherlands,England,0,2
+2019-08-22,Serbia,Mexico,2,3
+2019-08-23,Saudi Arabia,Iraq,5,3
+2019-08-23,Switzerland,Poland,2,3
+2019-08-23,Canada,England,0,1
+2019-08-24,South Korea,Turkey,1,3
+2019-08-24,Costa Rica,Poland,4,2
+2019-08-25,Wales,Brazil,0,1
+2019-08-25,Saudi Arabia,Cameroon,1,1
+2019-08-26,Mali,Austria,1,1
+2019-08-26,Portugal,Saudi Arabia,4,0
+2019-08-26,Portugal,Ecuador,2,3
+2019-08-27,Japan,Morocco,2,1
+2019-08-27,Nigeria,France,0,4
+2019-08-27,Morocco,Australia,2,2
+2019-08-27,Cameroon,Japan,2,2
+2019-08-29,Ivory Coast,South Korea,0,2
+2019-08-29,Austria,Canada,0,1
+2019-08-29,Australia,Mexico,0,2
+2019-08-30,Japan,Slovakia,7,0
+2019-08-30,Wales,USA,2,2
+2019-08-31,France,Brazil,2,0
+2019-08-31,Switzerland,Costa Rica,1,2
+2019-08-31,Sweden,Germany,1,3
+2019-09-01,Switzerland,Poland,3,1
+2019-09-02,Argentina,Italy,0,2
+2019-09-03,Germany,Brazil,1,2
+2019-09-04,Ecuador,Belgium,1,2
+2019-09-04,Croatia,Poland,2,3
+2019-09-04,Mali,Australia,0,2
+2019-09-04,Norway,USA,0,3
+2019-09-04,Ivory Coast,Poland,2,2
+2019-09-05,Tunisia,Colombia,1,1
+2019-09-05,Portugal,Italy,2,3
+2019-09-05,Ukraine,Canada,2,0
+2019-09-06,Denmark,Wales,2,1
+2019-09-06,Sweden,Spain,2,2
+2019-09-07,Netherlands,Tunisia,2,3
+2019-09-07,Japan,Peru,2,1
+2019-09-07,Colombia,Netherlands,1,1
+2019-09-08,Spain,Iraq,3,0
+2019-09-09,South Korea,Poland,3,3
+2019-09-09,Morocco,Australia,0,4
+2019-09-10,Peru,Italy,3,3
+2019-09-10,Mali,Italy,1,1
+2019-09-11,Portugal,Qatar,0,1
+2019-09-11,Morocco,Ghana,3,1
+2019-09-12,Italy,Iran,4,2
+2019-09-12,Brazil,Iran,2,0
+2019-09-12,Spain,Serbia,5,1
+2019-09-13,France,Poland,2,1
+2019-09-13,Austria,Iran,3,2
+2019-09-13,Spain,Tunisia,2,1
+2019-09-15,Peru,Spain,1,2
+2019-09-15,Turkey,Netherlands,1,2
+2019-09-16,USA,Wales,2,3
+2019-09-16,Ecuador,Slovakia,2,2
+2019-09-16,Austria,Croatia,1,2
+2019-09-16,Iraq,Colombia,0,1
+2019-09-16,Croatia,Wales,3,2
+2019-09-16,Nigeria,Uruguay,1,6
+2019-09-17,Costa Rica,USA,3,0
+2019-09-18,Saudi Arabia,Croatia,0,4
+2019-09-19,Sweden,Spain,1,2
+2019-09-19,Belgium,Brazil,2,4
+2019-09-20,Peru,Ukraine,0,1
+2019-09-20,USA,Iran,1,3
+2019-09-21,Sweden,Japan,2,1
+2019-09-21,Belgium,Australia,1,0
+2019-09-21,Italy,Cameroon,4,0
+2019-09-22,Portugal,Croatia,4,1
+2019-09-22,Sweden,Costa Rica,1,3
+2019-09-23,Algeria,Italy,4,1
+2019-09-24,Ghana,Algeria,2,2
+2019-09-24,Spain,Peru,3,1
+2019-09-25,Mali,Belgium,1,3
+2019-09-25,Iraq,Denmark,0,5
+2019-09-26,Tunisia,Morocco,2,0
+2019-09-26,France,Costa Rica,2,0
+2019-09-28,Argentina,Italy,1,3
+2019-09-29,Turkey,Colombia,1,1
+2019-09-29,Tunisia,South Korea,2,0
+2019-09-29,Iraq,Ghana,0,1
+2019-09-30,Saudi Arabia,Qatar,4,0
+2019-09-30,Netherlands,Morocco,3,2
+2019-09-30,Belgium,Poland,3,1
+2019-09-30,Nigeria,Poland,5,0
+2019-10-01,Peru,Ukraine,1,1
+2019-10-01,Mali,Ukraine,3,2
+2019-10-01,Spain,Turkey,1,0
+2019-10-02,Iraq,Japan,1,2
+2019-10-02,Uruguay,Chile,1,1
+2019-10-03,Japan,Mali,3,2
+2019-10-03,Serbia,Ivory Coast,1,5
+2019-10-04,Nigeria,Ghana,1,1
+2019-10-05,Iraq,Costa Rica,2,0
+2019-10-05,Saudi Arabia,Argentina,0,2
+2019-10-06,Iran,Saudi Arabia,2,1
+2019-10-06,Colombia,Mexico,4,0
+2019-10-07,Sweden,Colombia,1,3
+2019-10-08,Costa Rica,Argentina,2,1
+2019-10-08,England,Saudi Arabia,1,0
+2019-10-09,Italy,Qatar,0,1
+2019-10-09,France,Algeria,0,0
+2019-10-10,Turkey,Sweden,0,2
+2019-10-10,Norway,Germany,0,1
+2019-10-11,USA,Norway,2,3
+2019-10-11,Croatia,Senegal,2,0
+2019-10-12,Chile,Iraq,2,1
+2019-10-12,Peru,Denmark,4,3
+2019-10-13,England,Belgium,2,1
+2019-10-14,Ivory Coast,Peru,1,1
+2019-10-14,Ukraine,USA,0,0
+2019-10-14,Sweden,Netherlands,2,0
+2019-10-15,Colombia,Sweden,1,1
+2019-10-16,Sweden,Iraq,1,4
+2019-10-16,Norway,Wales,0,4
+2019-10-16,Colombia,Denmark,0,3
+2019-10-16,Egypt,Sweden,0,2
+2019-10-16,Germany,Colombia,1,0
+2019-10-17,Turkey,Cameroon,0,0
+2019-10-18,Turkey,Denmark,1,4
+2019-10-18,South Korea,Canada,1,1
+2019-10-19,Austria,Ghana,3,0
+2019-10-19,Ukraine,Austria,2,3
+2019-10-19,Mexico,Uruguay,2,1
+2019-10-19,Nigeria,Mexico,2,1
+2019-10-19,Spain,Ukraine,0,1
+2019-10-20,Turkey,South Korea,3,2
+2019-10-20,Denmark,Senegal,1,2
+2019-10-21,Wales,Norway,1,1
+2019-10-21,Morocco,Slovakia,5,1
+2019-10-23,Brazil,Belgium,2,6
+2019-10-24,Ecuador,Netherlands,1,2
+2019-10-24,Morocco,Cameroon,1,1
+2019-10-24,Japan,Denmark,1,1
+2019-10-24,Morocco,Poland,3,1
+2019-10-24,Mexico,Cameroon,2,1
+2019-10-25,Italy,Costa Rica,2,0
+2019-10-26,Senegal,South Korea,2,2
+2019-10-27,Canada,Tunisia,3,1
+2019-10-27,Japan,Poland,1,2
+2019-10-28,Peru,Ukraine,1,0
+2019-10-28,Australia,Norway,4,1
+2019-10-29,Brazil,Cameroon,1,0
+2019-10-30,Cameroon,Uruguay,1,2
+2019-10-31,Australia,Spain,1,0
+2019-10-31,Belgium,Switzerland,1,1
+2019-11-01,Brazil,Netherlands,1,3
+2019-11-02,Italy,Nigeria,3,2
+2019-11-03,Switzerland,Senegal,4,1
+2019-11-05,Brazil,Colombia,2,1
+2019-11-05,Iran,Wales,0,0
+2019-11-06,Ivory Coast,Germany,0,2
+2019-11-06,Cameroon,Mali,1,2
+2019-11-06,Peru,Germany,1,2
+2019-11-07,Ecuador,Denmark,0,2
+2019-11-07,Portugal,Sweden,2,1
+2019-11-08,Wales,Serbia,1,1
+2019-11-09,Argentina,Morocco,1,1
+2019-11-10,Brazil,South Korea,1,0
+2019-11-12,Switzerland,Saudi Arabia,2,2
+2019-11-12,Croatia,Costa Rica,0,1
+2019-11-13,Italy,Croatia,1,1
+2019-11-13,Ivory Coast,England,0,0
+2019-11-14,Sweden,Senegal,2,5
+2019-11-14,Wales,Denmark,0,3
+2019-11-14,Morocco,USA,4,2
+2019-11-15,Wales,Argentina,0,1
+2019-11-15,Senegal,Iraq,0,0
+2019-11-16,Tunisia,Australia,0,2
+2019-11-16,Senegal,Cameroon,2,1
+2019-11-16,Iraq,Egypt,0,2
+2019-11-16,Iraq,Costa Rica,0,3
+2019-11-18,Spain,Brazil,0,0
+2019-11-20,Norway,Ecuador,1,2
+2019-11-20,Ivory Coast,Chile,4,1
+2019-11-20,Ukraine,Netherlands,2,2
+2019-11-21,Senegal,Japan,2,1
+2019-11-21,Norway,Cameroon,0,2
+2019-11-22,Ukraine,Iraq,1,1
+2019-11-22,Mexico,Nigeria,1,1
+2019-11-23,Nigeria,Canada,1,2
+2019-11-23,Peru,Wales,0,1
+2019-11-24,Argentina,Qatar,1,0
+2019-11-24,Mali,Austria,3,1
+2019-11-25,Cameroon,Poland,1,2
+2019-11-25,USA,Switzerland,4,1
+2019-11-25,England,Cameroon,2,1
+2019-11-27,Slovakia,Norway,2,1
+2019-11-27,Switzerland,Mali,5,0
+2019-11-28,Qatar,Colombia,1,4
+2019-11-28,Brazil,Mexico,2,1
+2019-11-29,South Korea,Mali,2,1
+2019-11-29,Denmark,Ivory Coast,4,1
+2019-11-30,Netherlands,Canada,2,2
+2019-12-01,Iraq,Canada,1,2
+2019-12-02,Qatar,Norway,0,2
+2019-12-02,Croatia,Ghana,3,2
+2019-12-03,Cameroon,Iraq,3,0
+2019-12-03,Spain,Turkey,4,1
+2019-12-03,Saudi Arabia,USA,1,1
+2019-12-04,Wales,Iraq,1,1
+2019-12-04,USA,Cameroon,2,3
+2019-12-04,England,Egypt,4,0
+2019-12-05,Japan,Morocco,2,2
+2019-12-06,Austria,Sweden,4,1
+2019-12-06,Mali,Australia,1,2
+2019-12-07,Ecuador,Australia,1,3
+2019-12-08,Uruguay,Mali,4,0
+2019-12-09,Algeria,Chile,1,0
+2019-12-11,Peru,Germany,0,2
+2019-12-12,Wales,Cameroon,3,1
+2019-12-12,Switzerland,Argentina,1,3
+2019-12-13,Slovakia,Wales,1,1
+2019-12-13,Canada,Norway,1,3
+2019-12-13,Belgium,Poland,2,0
+2019-12-15,Ghana,Uruguay,2,1
+2019-12-16,Slovakia,Iraq,3,2
+2019-12-16,Algeria,Iran,1,1
+2019-12-16,Austria,Croatia,0,1
+2019-12-16,Egypt,Serbia,3,2
+2019-12-17,Colombia,Ivory Coast,5,1
+2019-12-17,Senegal,Italy,1,3
+2019-12-18,France,Wales,3,0
+2019-12-19,Tunisia,Brazil,1,3
+2019-12-20,Serbia,Nigeria,3,3
+2019-12-20,Mali,Turkey,0,2
+2019-12-21,USA,Uruguay,2,1
+2019-12-21,Qatar,Tunisia,3,0
+2019-12-21,Brazil,Poland,1,1
+2019-12-21,Saudi Arabia,Chile,1,2
+2019-12-21,Slovakia,Switzerland,0,5
+2019-12-21,Germany,Denmark,4,0
+2019-12-21,Portugal,Ukraine,2,3
+2019-12-22,Senegal,Austria,1,3
+2019-12-22,Croatia,Morocco,3,0
+2019-12-23,Japan,Egypt,3,0
+2019-12-26,Portugal,Colombia,2,2
+2019-12-28,Croatia,Serbia,0,2
+2019-12-28,Qatar,Wales,3,1
+2019-12-28,Canada,Chile,3,4
+2019-12-28,Mexico,Algeria,1,1
+2019-12-29,Germany,Poland,1,1
+2019-12-30,Germany,Egypt,2,3
+2019-12-30,Ivory Coast,Poland,1,0
+2019-12-30,Canada,Colombia,1,1
+2019-12-31,Austria,Australia,1,1
+2019-12-31,Mexico,Austria,4,4
+2019-12-31,Serbia,England,0,2
+2020-01-01,Croatia,Mali,2,0
+2020-01-01,Serbia,Slovakia,1,2
+2020-01-02,Canada,South Korea,0,2
+2020-01-03,Spain,Italy,3,1
+2020-01-05,Japan,Costa Rica,3,1
+2020-01-05,Chile,Croatia,0,2
+2020-01-07,Ivory Coast,Argentina,1,1
+2020-01-07,Cameroon,Italy,1,0
+2020-01-08,Chile,Slovakia,3,2
+2020-01-08,Brazil,Italy,3,1
+2020-01-09,Norway,Colombia,2,1
+2020-01-09,Senegal,Netherlands,0,2
+2020-01-09,Iraq,Belgium,1,2
+2020-01-10,Mali,Chile,2,0
+2020-01-10,Slovakia,Turkey,4,3
+2020-01-11,Iraq,Qatar,1,2
+2020-01-12,Austria,Senegal,1,1
+2020-01-12,Ecuador,Denmark,0,2
+2020-01-12,England,Qatar,3,1
+2020-01-12,Mali,Saudi Arabia,2,2
+2020-01-13,Nigeria,Japan,1,2
+2020-01-13,Norway,Iraq,0,1
+2020-01-14,Morocco,Portugal,0,0
+2020-01-14,Canada,Belgium,2,4
+2020-01-14,USA,Iran,0,3
+2020-01-14,Wales,Japan,3,1
+2020-01-15,Argentina,Poland,2,2
+2020-01-15,Peru,Poland,3,0
+2020-01-16,England,Australia,2,0
+2020-01-17,Brazil,Argentina,3,1
+2020-01-17,Mexico,Wales,3,0
+2020-01-19,Qatar,Algeria,3,4
+2020-01-19,Denmark,France,1,2
+2020-01-20,South Korea,Sweden,3,3
+2020-01-20,Algeria,Mali,3,2
+2020-01-20,Australia,Brazil,1,5
+2020-01-21,Switzerland,Turkey,0,1
+2020-01-22,Germany,Iraq,0,1
+2020-01-22,Ivory Coast,Chile,3,2
+2020-01-23,Chile,South Korea,2,1
+2020-01-23,Colombia,Argentina,0,4
+2020-01-23,Netherlands,South Korea,2,4
+2020-01-23,Spain,Wales,5,1
+2020-01-24,Tunisia,Mexico,2,3
+2020-01-24,Argentina,Peru,5,0
+2020-01-25,Denmark,France,0,4
+2020-01-28,Australia,Wales,0,3
+2020-01-29,Serbia,Croatia,1,0
+2020-01-29,Egypt,Australia,0,5
+2020-01-31,Morocco,Ivory Coast,0,0
+2020-02-01,Iraq,Ecuador,2,2
+2020-02-01,USA,Iran,1,1
+2020-02-01,Mexico,Poland,1,4
+2020-02-02,Qatar,Chile,1,0
+2020-02-02,Sweden,England,2,1
+2020-02-03,Colombia,Ukraine,4,0
+2020-02-03,Uruguay,Belgium,1,2
+2020-02-03,Sweden,Iran,1,0
+2020-02-04,Slovakia,Mali,2,1
+2020-02-04,Croatia,Ivory Coast,2,1
+2020-02-04,Poland,Iraq,3,0
+2020-02-04,France,Costa Rica,3,0
+2020-02-05,Qatar,Poland,0,1
+2020-02-05,France,Germany,1,1
+2020-02-06,Canada,USA,1,1
+2020-02-07,Ghana,Japan,1,2
+2020-02-07,Tunisia,Poland,2,1
+2020-02-07,Costa Rica,Morocco,0,2
+2020-02-08,Iraq,Poland,0,0
+2020-02-08,Japan,Iran,0,1
+2020-02-09,Ivory Coast,Switzerland,1,0
+2020-02-09,Poland,Ghana,4,0
+2020-02-09,Japan,Austria,2,2
+2020-02-10,Austria,Egypt,0,0
+2020-02-12,Cameroon,USA,0,2
+2020-02-13,Norway,Switzerland,1,2
+2020-02-15,Tunisia,Austria,3,2
+2020-02-16,Brazil,Mexico,4,1
+2020-02-16,Mali,Austria,5,0
+2020-02-18,Ukraine,Morocco,3,1
+2020-02-19,Ivory Coast,Switzerland,3,5
+2020-02-19,France,Wales,5,1
+2020-02-19,Canada,Belgium,1,1
+2020-02-19,England,Canada,2,1
+2020-02-20,Colombia,Cameroon,0,3
+2020-02-20,Ecuador,Costa Rica,1,2
+2020-02-21,Morocco,Sweden,2,0
+2020-02-22,Portugal,Nigeria,1,0
+2020-02-22,Spain,USA,1,0
+2020-02-22,South Korea,England,0,0
+2020-02-22,Cameroon,Nigeria,1,0
+2020-02-23,Switzerland,Chile,1,3
+2020-02-23,Wales,Slovakia,1,2
+2020-02-23,Belgium,Costa Rica,2,3
+2020-02-23,Slovakia,Belgium,2,3
+2020-02-23,Australia,Serbia,0,2
+2020-02-24,Uruguay,Australia,2,0
+2020-02-24,Belgium,Egypt,3,2
+2020-02-25,Austria,Wales,1,5
+2020-02-25,Portugal,Uruguay,2,1
+2020-02-26,France,Chile,4,1
+2020-02-27,Brazil,Belgium,3,1
+2020-02-27,Iraq,Netherlands,1,3
+2020-02-29,Croatia,Belgium,0,2
+2020-03-01,Peru,Denmark,2,3
+2020-03-01,Sweden,Egypt,2,2
+2020-03-01,Denmark,France,0,2
+2020-03-03,Ukraine,France,1,1
+2020-03-03,Costa Rica,Ivory Coast,1,2
+2020-03-04,Sweden,Iraq,3,0
+2020-03-04,Iran,Switzerland,2,2
+2020-03-05,Iraq,Uruguay,0,1
+2020-03-07,Australia,Argentina,0,1
+2020-03-08,Ghana,USA,2,2
+2020-03-08,Wales,Denmark,0,3
+2020-03-09,South Korea,Japan,1,1
+2020-03-09,Germany,Uruguay,3,3
+2020-03-09,Brazil,Cameroon,1,0
+2020-03-09,Switzerland,Italy,0,0
+2020-03-10,USA,Serbia,1,1
+2020-03-10,Nigeria,Algeria,2,4
+2020-03-10,Poland,Portugal,0,0
+2020-03-11,Mali,Morocco,1,1
+2020-03-11,Iran,Iraq,2,3
+2020-03-11,Poland,Slovakia,2,1
+2020-03-11,Chile,Iran,0,3
+2020-03-12,Australia,Austria,2,1
+2020-03-12,Netherlands,Ukraine,2,3
+2020-03-12,Sweden,Morocco,2,3
+2020-03-12,Belgium,USA,0,0
+2020-03-12,Peru,England,1,1
+2020-03-14,Serbia,Colombia,0,2
+2020-03-14,USA,Switzerland,2,0
+2020-03-15,South Korea,Ukraine,4,3
+2020-03-15,Saudi Arabia,Norway,2,1
+2020-03-16,Portugal,USA,0,1
+2020-03-16,Poland,South Korea,1,3
+2020-03-16,Argentina,Ecuador,3,1
+2020-03-17,Senegal,Qatar,2,0
+2020-03-17,Poland,Saudi Arabia,6,1
+2020-03-17,Brazil,Denmark,2,1
+2020-03-19,Iran,Mexico,0,0
+2020-03-20,Algeria,Nigeria,2,1
+2020-03-21,Spain,Ghana,3,0
+2020-03-21,Algeria,Ukraine,3,1
+2020-03-21,Poland,Saudi Arabia,1,3
+2020-03-22,Peru,Spain,1,3
+2020-03-22,South Korea,Austria,0,2
+2020-03-22,Mali,Iran,3,5
+2020-03-22,Italy,Argentina,1,0
+2020-03-23,Cameroon,Belgium,0,2
+2020-03-23,Ivory Coast,Cameroon,2,0
+2020-03-24,Colombia,Croatia,2,1
+2020-03-24,Qatar,Ukraine,2,1
+2020-03-24,Norway,Slovakia,2,0
+2020-03-25,Saudi Arabia,Japan,2,2
+2020-03-26,Serbia,Brazil,0,0
+2020-03-27,Turkey,Qatar,4,0
+2020-03-27,Cameroon,Poland,1,4
+2020-03-28,Germany,Ghana,4,1
+2020-03-28,Morocco,Ukraine,1,2
+2020-03-28,Qatar,Ecuador,1,3
+2020-03-28,Senegal,Serbia,0,1
+2020-03-29,Ghana,Spain,1,1
+2020-03-29,Egypt,England,2,5
+2020-03-30,Switzerland,Mexico,0,2
+2020-03-30,Senegal,Wales,1,1
+2020-03-30,Serbia,Italy,1,2
+2020-03-30,USA,Serbia,1,1
+2020-03-30,Cameroon,Poland,1,1
+2020-03-31,Morocco,Germany,0,2
+2020-04-01,South Korea,Senegal,0,0
+2020-04-02,Costa Rica,Spain,0,2
+2020-04-04,Senegal,Croatia,2,0
+2020-04-04,Croatia,Saudi Arabia,2,0
+2020-04-05,Belgium,Norway,3,0
+2020-04-06,Brazil,Netherlands,0,0
+2020-04-06,Brazil,Egypt,2,1
+2020-04-07,Costa Rica,Denmark,1,0
+2020-04-07,Norway,Ivory Coast,0,1
+2020-04-07,Nigeria,Germany,2,1
+2020-04-07,Slovakia,Algeria,1,2
+2020-04-07,Iran,Japan,1,1
+2020-04-07,Poland,Mali,5,3
+2020-04-08,Qatar,Mali,3,1
+2020-04-08,France,Mali,2,1
+2020-04-09,Argentina,Australia,4,2
+2020-04-09,Costa Rica,Peru,0,0
+2020-04-09,Chile,Croatia,2,1
+2020-04-09,Austria,Slovakia,3,3
+2020-04-10,Brazil,Saudi Arabia,4,1
+2020-04-10,Uruguay,Chile,2,1
+2020-04-10,Ecuador,Wales,1,1
+2020-04-11,Italy,Morocco,2,1
+2020-04-11,Egypt,Ecuador,1,2
+2020-04-12,Argentina,England,0,2
+2020-04-13,England,Argentina,0,1
+2020-04-13,Switzerland,Argentina,1,1
+2020-04-14,Slovakia,Algeria,3,2
+2020-04-14,Italy,Qatar,2,0
+2020-04-14,Germany,Ghana,2,0
+2020-04-14,Mexico,Tunisia,3,4
+2020-04-15,Brazil,France,3,0
+2020-04-15,Ecuador,Poland,1,2
+2020-04-15,Germany,Algeria,2,0
+2020-04-16,Slovakia,Belgium,0,1
+2020-04-17,Cameroon,Turkey,1,1
+2020-04-17,Australia,Ivory Coast,1,2
+2020-04-17,France,Algeria,2,1
+2020-04-18,Canada,Germany,0,1
+2020-04-18,Netherlands,Mexico,0,0
+2020-04-18,Nigeria,Japan,0,2
+2020-04-18,Ivory Coast,Japan,2,1
+2020-04-18,Peru,Saudi Arabia,2,1
+2020-04-18,Wales,Slovakia,1,1
+2020-04-19,Morocco,Australia,2,1
+2020-04-19,Mexico,Wales,2,1
+2020-04-19,Norway,Ivory Coast,2,0
+2020-04-19,USA,Chile,0,2
+2020-04-20,Ukraine,Tunisia,1,2
+2020-04-20,Argentina,Wales,5,0
+2020-04-20,USA,Chile,1,1
+2020-04-20,Denmark,Portugal,2,0
+2020-04-21,England,USA,2,0
+2020-04-22,Turkey,France,1,2
+2020-04-23,Mali,Canada,2,2
+2020-04-24,Canada,Nigeria,1,0
+2020-04-26,Germany,Egypt,2,0
+2020-04-26,Cameroon,France,1,4
+2020-04-27,Denmark,Wales,2,2
+2020-04-27,Uruguay,England,2,3
+2020-04-29,Peru,Nigeria,1,2
+2020-04-29,Egypt,Peru,1,1
+2020-04-29,Canada,Morocco,2,1
+2020-04-29,Austria,Colombia,4,1
+2020-04-30,Switzerland,Ecuador,2,1
+2020-04-30,Senegal,Argentina,1,2
+2020-05-01,Ghana,Iraq,0,1
+2020-05-01,Croatia,Norway,2,0
+2020-05-01,Qatar,Egypt,0,4
+2020-05-01,France,Egypt,2,1
+2020-05-01,Netherlands,Saudi Arabia,1,3
+2020-05-02,Peru,Belgium,1,2
+2020-05-02,Senegal,Turkey,2,0
+2020-05-04,Serbia,Croatia,3,4
+2020-05-04,Switzerland,Germany,2,1
+2020-05-05,Ivory Coast,Canada,1,2
+2020-05-05,Nigeria,Algeria,1,2
+2020-05-05,USA,Austria,1,2
+2020-05-05,England,Canada,3,2
+2020-05-07,Uruguay,England,0,1
+2020-05-07,Costa Rica,France,1,3
+2020-05-08,Norway,Portugal,2,1
+2020-05-09,Australia,Italy,0,3
+2020-05-10,Italy,Belgium,1,0
+2020-05-10,Turkey,Australia,2,1
+2020-05-10,Serbia,Qatar,4,6
+2020-05-11,Portugal,Egypt,0,1
+2020-05-12,Spain,Wales,6,0
+2020-05-14,South Korea,Norway,4,1
+2020-05-15,USA,Spain,1,2
+2020-05-15,Mexico,Uruguay,1,1
+2020-05-15,Ghana,Mali,2,1
+2020-05-15,Denmark,Australia,3,1
+2020-05-16,England,Algeria,2,2
+2020-05-17,Mexico,Ghana,1,1
+2020-05-18,Canada,Germany,1,3
+2020-05-18,Sweden,Nigeria,4,2
+2020-05-19,USA,Senegal,2,4
+2020-05-19,Japan,USA,1,1
+2020-05-19,Portugal,Brazil,3,1
+2020-05-20,USA,Canada,3,2
+2020-05-20,Canada,Argentina,1,6
+2020-05-20,Belgium,Austria,5,1
+2020-05-21,Ukraine,England,1,3
+2020-05-21,Canada,Nigeria,0,1
+2020-05-21,Ghana,South Korea,1,0
+2020-05-22,Brazil,Belgium,4,1
+2020-05-23,Iran,Uruguay,3,1
+2020-05-23,Spain,Mali,4,1
+2020-05-23,Denmark,Portugal,2,1
+2020-05-24,Italy,Spain,2,2
+2020-05-24,Serbia,Mexico,1,1
+2020-05-25,Chile,USA,0,1
+2020-05-25,Japan,Ecuador,1,2
+2020-05-25,Spain,Egypt,0,2
+2020-05-25,France,Italy,3,2
+2020-05-26,South Korea,Tunisia,3,1
+2020-05-26,Costa Rica,Belgium,0,3
+2020-05-27,Norway,Algeria,2,2
+2020-05-27,Norway,Brazil,0,3
+2020-05-28,England,Croatia,2,1
+2020-05-29,Austria,Denmark,1,1
+2020-05-30,Peru,Tunisia,2,0
+2020-05-31,Switzerland,Senegal,0,3
+2020-05-31,Senegal,Canada,1,1
+2020-06-01,France,Australia,4,0
+2020-06-01,Turkey,Peru,2,0
+2020-06-01,Uruguay,Belgium,2,2
+2020-06-01,Poland,Denmark,1,0
+2020-06-03,Nigeria,Brazil,0,1
+2020-06-04,Germany,Iran,3,0
+2020-06-04,Algeria,Qatar,4,1
+2020-06-04,England,Serbia,2,1
+2020-06-05,South Korea,Turkey,2,3
+2020-06-05,Cameroon,Croatia,3,1
+2020-06-06,Ghana,Japan,4,5
+2020-06-06,Algeria,Colombia,1,2
+2020-06-06,Wales,Ghana,2,2
+2020-06-07,Sweden,Turkey,1,1
+2020-06-08,Netherlands,Slovakia,2,0
+2020-06-08,Poland,USA,3,3
+2020-06-09,Turkey,Croatia,2,2
+2020-06-10,Morocco,Iran,2,1
+2020-06-10,Algeria,Norway,1,0
+2020-06-10,Iraq,Algeria,3,1
+2020-06-10,Nigeria,France,0,2
+2020-06-12,Egypt,South Korea,1,4
+2020-06-13,Norway,Chile,2,3
+2020-06-14,Italy,Morocco,2,1
+2020-06-14,Peru,Poland,3,2
+2020-06-16,Italy,Mexico,3,1
+2020-06-16,Morocco,Germany,1,3
+2020-06-17,Morocco,Germany,2,3
+2020-06-17,Chile,Sweden,0,0
+2020-06-18,Slovakia,Ukraine,1,1
+2020-06-18,Belgium,Argentina,0,1
+2020-06-19,Turkey,Slovakia,5,1
+2020-06-20,Spain,Chile,1,0
+2020-06-20,Belgium,Denmark,1,2
+2020-06-21,Algeria,Portugal,2,1
+2020-06-21,Algeria,Ivory Coast,1,0
+2020-06-21,Slovakia,Morocco,2,0
+2020-06-22,Wales,England,0,2
+2020-06-22,Chile,Spain,2,1
+2020-06-22,Ecuador,Nigeria,2,0
+2020-06-23,Belgium,Austria,3,0
+2020-06-23,Serbia,Ecuador,4,1
+2020-06-23,England,France,0,2
+2020-06-23,Morocco,Colombia,3,0
+2020-06-24,Serbia,Mexico,3,4
+2020-06-24,Senegal,England,2,4
+2020-06-25,Austria,Ukraine,0,1
+2020-06-26,Norway,Ghana,1,6
+2020-06-26,Austria,Australia,1,2
+2020-06-27,Sweden,Norway,2,1
+2020-06-27,Uruguay,Ukraine,1,1
+2020-06-28,Portugal,Spain,2,2
+2020-06-28,Cameroon,Australia,4,2
+2020-06-29,Peru,Turkey,2,2
+2020-06-29,Norway,Senegal,0,6
+2020-06-30,Belgium,Croatia,2,0
+2020-06-30,Saudi Arabia,Denmark,1,1
+2020-06-30,England,Switzerland,4,2
+2020-06-30,Ukraine,Iraq,2,2
+2020-07-01,Portugal,Colombia,2,1
+2020-07-01,Switzerland,USA,0,1
+2020-07-02,Portugal,Iran,2,1
+2020-07-02,Cameroon,Turkey,2,2
+2020-07-02,Iraq,Portugal,1,4
+2020-07-02,Japan,Mexico,3,1
+2020-07-02,Mexico,Uruguay,0,2
+2020-07-02,Belgium,Ukraine,3,1
+2020-07-03,Morocco,Sweden,2,2
+2020-07-03,Portugal,Italy,1,1
+2020-07-03,Iran,Norway,2,2
+2020-07-04,Iraq,South Korea,2,3
+2020-07-04,Ecuador,Belgium,0,2
+2020-07-04,Norway,Portugal,2,0
+2020-07-05,Chile,Iraq,2,1
+2020-07-05,Turkey,Peru,0,1
+2020-07-07,Argentina,South Korea,1,0
+2020-07-07,South Korea,Qatar,3,1
+2020-07-07,Denmark,Iran,2,0
+2020-07-08,England,Croatia,1,1
+2020-07-08,Italy,Costa Rica,2,2
+2020-07-08,Portugal,Saudi Arabia,4,0
+2020-07-09,England,Egypt,4,2
+2020-07-09,Colombia,Canada,2,0
+2020-07-10,Norway,Slovakia,2,2
+2020-07-11,Uruguay,Peru,2,1
+2020-07-11,South Korea,Iraq,0,0
+2020-07-11,Denmark,Iraq,0,2
+2020-07-11,Mexico,England,0,1
+2020-07-12,Italy,Sweden,3,0
+2020-07-13,Uruguay,Japan,0,1
+2020-07-13,Belgium,Algeria,1,0
+2020-07-14,Netherlands,Canada,3,1
+2020-07-15,Canada,Mali,5,1
+2020-07-16,Iraq,Brazil,0,0
+2020-07-18,Norway,Iraq,3,0
+2020-07-18,Sweden,Japan,1,2
+2020-07-18,Poland,Portugal,2,2
+2020-07-18,Egypt,Ecuador,0,0
+2020-07-18,Saudi Arabia,Wales,6,1
+2020-07-19,Japan,Uruguay,3,3
+2020-07-19,Croatia,Belgium,0,1
+2020-07-20,Iraq,Egypt,0,1
+2020-07-22,Ukraine,Chile,3,1
+2020-07-23,Sweden,Denmark,2,0
+2020-07-24,Switzerland,Japan,1,1
+2020-07-24,Croatia,Norway,2,2
+2020-07-24,South Korea,Serbia,5,2
+2020-07-25,Peru,Colombia,0,3
+2020-07-25,Nigeria,Tunisia,0,1
+2020-07-26,Senegal,Netherlands,1,3
+2020-07-26,Iran,England,0,2
+2020-07-27,England,Portugal,1,1
+2020-07-27,Tunisia,Ecuador,2,3
+2020-07-27,Peru,Cameroon,7,2
+2020-07-28,Japan,Qatar,2,2
+2020-07-28,USA,Wales,1,0
+2020-07-28,Poland,Ecuador,1,1
+2020-07-29,Serbia,Norway,1,3
+2020-07-30,Wales,Germany,1,8
+2020-07-30,Italy,Norway,2,0
+2020-07-30,Iraq,Serbia,2,2
+2020-07-31,Morocco,Egypt,1,1
+2020-07-31,South Korea,Germany,0,1
+2020-08-01,Algeria,Mexico,4,0
+2020-08-01,Switzerland,Argentina,0,3
+2020-08-02,Wales,Mexico,3,1
+2020-08-02,Belgium,Iran,4,2
+2020-08-03,Germany,Morocco,4,1
+2020-08-03,Netherlands,Ghana,2,0
+2020-08-03,Saudi Arabia,England,1,2
+2020-08-04,France,Tunisia,3,1
+2020-08-05,Mexico,Mali,4,0
+2020-08-05,Switzerland,Saudi Arabia,3,1
+2020-08-08,Japan,Wales,1,0
+2020-08-09,Algeria,Germany,0,1
+2020-08-10,Poland,Switzerland,1,1
+2020-08-10,England,Uruguay,1,2
+2020-08-11,Uruguay,Italy,1,0
+2020-08-11,Sweden,Italy,0,0
+2020-08-12,Serbia,Ecuador,1,0
+2020-08-12,Algeria,Iraq,5,0
+2020-08-12,Peru,Norway,2,0
+2020-08-13,England,Morocco,2,2
+2020-08-14,Turkey,Serbia,1,1
+2020-08-14,Turkey,Australia,3,0
+2020-08-14,Norway,Serbia,2,2
+2020-08-14,Wales,Costa Rica,2,2
+2020-08-14,Mali,Switzerland,0,3
+2020-08-15,Qatar,Nigeria,2,4
+2020-08-16,Denmark,Canada,1,2
+2020-08-16,Switzerland,Peru,1,1
+2020-08-17,Senegal,Austria,2,3
+2020-08-17,Germany,Mexico,2,3
+2020-08-18,Sweden,Denmark,5,2
+2020-08-19,Cameroon,Turkey,1,3
+2020-08-19,Qatar,Ukraine,0,4
+2020-08-20,Argentina,England,3,1
+2020-08-21,Netherlands,Belgium,1,0
+2020-08-21,Brazil,Tunisia,0,0
+2020-08-21,Germany,Iraq,2,1
+2020-08-22,Uruguay,Australia,1,1
+2020-08-22,Saudi Arabia,Mexico,2,0
+2020-08-23,Croatia,Ivory Coast,5,3
+2020-08-23,Portugal,Iraq,2,3
+2020-08-23,Qatar,Saudi Arabia,1,1
+2020-08-24,Canada,Switzerland,0,2
+2020-08-24,Austria,Netherlands,1,2
+2020-08-24,Egypt,Algeria,1,3
+2020-08-24,Germany,Australia,0,0
+2020-08-25,Denmark,Argentina,0,0
+2020-08-26,Australia,Senegal,1,2
+2020-08-26,Wales,Portugal,2,2
+2020-08-26,Iraq,Qatar,0,0
+2020-08-26,Costa Rica,Italy,0,1
+2020-08-26,Morocco,France,2,0
+2020-08-27,Ukraine,Peru,1,3
+2020-08-27,Switzerland,Peru,3,0
+2020-08-28,Sweden,Wales,2,2
+2020-08-28,Iran,Brazil,0,3
+2020-08-28,Switzerland,Slovakia,2,0
+2020-08-29,Ukraine,Japan,2,4
+2020-08-29,Chile,Colombia,1,1
+2020-08-30,Turkey,Colombia,4,1
+2020-08-30,Colombia,Spain,2,3
+2020-08-30,Spain,Wales,2,0
+2020-08-30,Ivory Coast,Costa Rica,2,4
+2020-08-30,Denmark,England,2,2
+2020-08-30,England,France,4,4
+2020-08-31,Argentina,England,0,2
+2020-08-31,France,Wales,1,2
+2020-08-31,Costa Rica,Japan,1,2
+2020-09-01,Peru,France,0,5
+2020-09-01,Algeria,Wales,1,2
+2020-09-01,Norway,Ivory Coast,3,1
+2020-09-02,Iran,Japan,2,1
+2020-09-03,Ivory Coast,Ghana,4,1
+2020-09-03,Norway,Denmark,1,1
+2020-09-03,Italy,Ghana,4,2
+2020-09-04,Japan,Morocco,1,1
+2020-09-04,USA,Ecuador,2,1
+2020-09-04,Colombia,Ukraine,0,2
+2020-09-05,Chile,Mali,3,0
+2020-09-05,France,Mexico,2,0
+2020-09-05,England,Iran,2,0
+2020-09-06,France,South Korea,1,1
+2020-09-06,Sweden,Colombia,1,2
+2020-09-06,Italy,Nigeria,4,1
+2020-09-06,Brazil,Wales,7,0
+2020-09-07,Spain,Egypt,0,0
+2020-09-07,Ivory Coast,Iraq,1,1
+2020-09-08,Sweden,Serbia,2,1
+2020-09-08,Austria,Norway,2,2
+2020-09-08,Norway,Belgium,0,3
+2020-09-09,Switzerland,Italy,0,0
+2020-09-10,Norway,Saudi Arabia,2,4
+2020-09-10,Wales,Italy,2,1
+2020-09-10,Switzerland,Slovakia,0,2
+2020-09-11,France,Canada,0,1
+2020-09-11,Egypt,Chile,1,1
+2020-09-12,Japan,South Korea,0,0
+2020-09-12,Argentina,Qatar,2,1
+2020-09-13,Iraq,Portugal,3,1
+2020-09-13,Senegal,Nigeria,1,2
+2020-09-13,USA,Netherlands,2,2
+2020-09-14,Mexico,Iraq,1,3
+2020-09-14,Iran,Wales,0,1
+2020-09-14,Egypt,Ghana,1,0
+2020-09-14,Ghana,Spain,1,1
+2020-09-14,Brazil,Austria,3,1
+2020-09-14,Mali,Portugal,1,0
+2020-09-15,Mexico,Ecuador,3,0
+2020-09-15,Chile,Ecuador,1,1
+2020-09-15,Costa Rica,Saudi Arabia,2,1
+2020-09-16,Portugal,Cameroon,4,1
+2020-09-16,Iran,Canada,0,2
+2020-09-16,Denmark,Germany,1,0
+2020-09-16,Netherlands,Brazil,2,5
+2020-09-16,Uruguay,Turkey,3,2
+2020-09-16,Costa Rica,South Korea,1,1
+2020-09-16,South Korea,Mexico,2,0
+2020-09-17,South Korea,USA,2,1
+2020-09-17,Iran,Slovakia,1,1
+2020-09-18,Cameroon,Wales,3,2
+2020-09-18,Canada,Brazil,1,1
+2020-09-19,Iran,England,0,3
+2020-09-19,Mali,Germany,2,1
+2020-09-19,Australia,Portugal,0,1
+2020-09-20,Tunisia,Ivory Coast,2,2
+2020-09-20,Serbia,France,1,2
+2020-09-20,Mexico,Tunisia,2,1
+2020-09-21,Slovakia,Egypt,1,2
+2020-09-22,Chile,Peru,3,0
+2020-09-22,Spain,Australia,1,1
+2020-09-22,Mexico,USA,1,0
+2020-09-23,Colombia,Netherlands,2,2
+2020-09-24,Austria,Sweden,0,2
+2020-09-24,Italy,Ghana,1,1
+2020-09-24,Portugal,Austria,1,1
+2020-09-24,Uruguay,Serbia,4,0
+2020-09-25,Australia,Croatia,0,2
+2020-09-25,Serbia,Mali,1,2
+2020-09-25,Netherlands,Peru,1,1
+2020-09-25,Iraq,Spain,3,4
+2020-09-26,Ivory Coast,Austria,1,1
+2020-09-28,Tunisia,Canada,3,2
+2020-09-30,Tunisia,Qatar,3,4
+2020-09-30,Cameroon,Poland,2,1
+2020-09-30,Portugal,Nigeria,1,2
+2020-09-30,Sweden,Denmark,2,3
+2020-10-01,USA,Argentina,4,1
+2020-10-02,Iraq,Norway,0,1
+2020-10-02,Iraq,Chile,0,2
+2020-10-02,England,Australia,1,0
+2020-10-03,Brazil,Costa Rica,5,1
+2020-10-03,Morocco,Chile,1,2
+2020-10-04,Ecuador,South Korea,0,2
+2020-10-05,Colombia,Turkey,0,0
+2020-10-06,Chile,Ecuador,0,4
+2020-10-06,South Korea,Croatia,1,1
+2020-10-07,Cameroon,Italy,2,3
+2020-10-08,Croatia,Costa Rica,3,0
+2020-10-08,Sweden,Mexico,2,2
+2020-10-09,Japan,Costa Rica,4,1
+2020-10-09,Ukraine,England,5,1
+2020-10-09,Norway,England,1,1
+2020-10-09,Mali,Morocco,2,1
+2020-10-09,Nigeria,Tunisia,0,1
+2020-10-09,USA,Cameroon,2,2
+2020-10-10,Austria,Sweden,2,1
+2020-10-10,Mexico,Nigeria,0,3
+2020-10-10,Colombia,Ukraine,2,1
+2020-10-11,Saudi Arabia,Nigeria,2,1
+2020-10-11,Nigeria,Ukraine,1,0
+2020-10-12,Tunisia,England,0,1
+2020-10-12,Egypt,Japan,1,1
+2020-10-13,Ecuador,Ivory Coast,1,2
+2020-10-14,Argentina,Costa Rica,4,0
+2020-10-14,Peru,Italy,1,3
+2020-10-14,Colombia,Croatia,0,4
+2020-10-16,Austria,Switzerland,1,4
+2020-10-17,Slovakia,Turkey,0,1
+2020-10-19,Saudi Arabia,Canada,0,0
+2020-10-20,Mexico,Costa Rica,0,2
+2020-10-21,Egypt,Croatia,0,1
+2020-10-22,Portugal,Uruguay,2,0
+2020-10-23,Ecuador,Senegal,1,1
+2020-10-23,South Korea,Canada,3,1
+2020-10-24,Poland,Ecuador,1,2
+2020-10-24,Italy,Ecuador,3,0
+2020-10-25,Ecuador,Senegal,1,0
+2020-10-25,Mexico,France,1,3
+2020-10-25,Ecuador,Costa Rica,4,0
+2020-10-25,Ghana,Egypt,3,2
+2020-10-26,Switzerland,Sweden,2,1
+2020-10-27,Egypt,Mexico,1,2
+2020-10-27,Qatar,Morocco,1,2
+2020-10-27,Qatar,Ukraine,1,3
+2020-10-27,France,Egypt,2,2
+2020-10-28,Belgium,Argentina,0,0
+2020-10-28,Costa Rica,Qatar,3,2
+2020-10-28,Cameroon,Sweden,1,4
+2020-10-29,Norway,Senegal,2,0
+2020-10-29,Ivory Coast,Croatia,2,3
+2020-10-29,Uruguay,Canada,2,0
+2020-10-30,Portugal,Brazil,0,1
+2020-10-31,Argentina,USA,3,0
+2020-10-31,Costa Rica,Ivory Coast,1,3
+2020-11-01,Poland,Spain,1,0
+2020-11-02,Sweden,Peru,4,0
+2020-11-02,Wales,Mali,1,2
+2020-11-02,Netherlands,Mali,3,1
+2020-11-02,England,Algeria,2,1
+2020-11-03,Uruguay,Iraq,2,0
+2020-11-03,Morocco,Iraq,1,2
+2020-11-04,Italy,Ukraine,1,0
+2020-11-04,Mexico,Italy,0,0
+2020-11-04,Costa Rica,Norway,1,2
+2020-11-05,Ghana,Belgium,0,4
+2020-11-05,Mexico,Chile,5,1
+2020-11-05,Algeria,Japan,3,3
+2020-11-07,South Korea,Turkey,3,0
+2020-11-07,Morocco,Croatia,2,0
+2020-11-07,Sweden,Mexico,1,0
+2020-11-07,Tunisia,Germany,1,1
+2020-11-07,Portugal,Slovakia,3,0
+2020-11-08,Uruguay,USA,2,3
+2020-11-09,Italy,Costa Rica,2,2
+2020-11-09,Denmark,Croatia,5,2
+2020-11-09,Slovakia,Ukraine,2,1
+2020-11-09,Mexico,Ivory Coast,1,2
+2020-11-10,Denmark,Ivory Coast,2,1
+2020-11-10,Serbia,Wales,3,3
+2020-11-11,Norway,Wales,1,2
+2020-11-11,Senegal,Mexico,1,0
+2020-11-11,Netherlands,Japan,1,0
+2020-11-12,Brazil,Switzerland,0,1
+2020-11-12,France,Ghana,3,0
+2020-11-14,Mali,Poland,1,3
+2020-11-14,Netherlands,France,0,1
+2020-11-14,South Korea,Mexico,0,2
+2020-11-14,Japan,Argentina,2,3
+2020-11-14,Egypt,Norway,1,3
+2020-11-14,Sweden,Peru,1,0
+2020-11-15,Iraq,Austria,0,2
+2020-11-16,Nigeria,Slovakia,2,2
+2020-11-16,France,Croatia,2,0
+2020-11-16,Slovakia,Poland,0,2
+2020-11-17,Norway,Ukraine,1,0
+2020-11-17,Colombia,Algeria,2,0
+2020-11-18,Morocco,Germany,1,3
+2020-11-18,Ukraine,Colombia,5,1
+2020-11-18,Serbia,Ivory Coast,2,0
+2020-11-19,Switzerland,South Korea,1,1
+2020-11-19,Australia,Costa Rica,1,2
+2020-11-19,Ecuador,Portugal,0,2
+2020-11-20,Iran,Iraq,1,0
+2020-11-20,Denmark,Switzerland,2,2
+2020-11-21,Nigeria,Ivory Coast,1,1
+2020-11-23,Tunisia,Costa Rica,1,2
+2020-11-24,Sweden,Belgium,1,3
+2020-11-24,Slovakia,South Korea,0,1
+2020-11-24,Ghana,Japan,1,3
+2020-11-25,Italy,Germany,1,2
+2020-11-26,Costa Rica,Germany,1,2
+2020-11-26,Ecuador,Portugal,1,0
+2020-11-26,Slovakia,Tunisia,6,1
+2020-11-26,Cameroon,Uruguay,1,5
+2020-11-27,Argentina,Ivory Coast,2,1
+2020-11-29,Mali,Netherlands,1,1
+2020-11-30,Argentina,Serbia,0,1
+2020-11-30,Portugal,Australia,4,2
+2020-11-30,Iraq,Saudi Arabia,3,3
+2020-12-01,Norway,Nigeria,1,1
+2020-12-01,Germany,Poland,1,1
+2020-12-01,France,Japan,4,2
+2020-12-01,USA,Sweden,1,2
+2020-12-01,Mali,Peru,2,6
+2020-12-02,Algeria,Denmark,0,1
+2020-12-03,Colombia,Austria,4,0
+2020-12-05,Costa Rica,Netherlands,3,0
+2020-12-06,Spain,Colombia,3,3
+2020-12-06,Mali,Sweden,3,1
+2020-12-08,Tunisia,Ukraine,1,2
+2020-12-08,Germany,Qatar,4,1
+2020-12-09,USA,Nigeria,5,1
+2020-12-09,Costa Rica,Belgium,0,3
+2020-12-10,Cameroon,France,1,1
+2020-12-10,Saudi Arabia,Ivory Coast,2,6
+2020-12-10,Slovakia,Ivory Coast,0,2
+2020-12-10,Costa Rica,Ghana,1,1
+2020-12-11,Austria,USA,0,2
+2020-12-11,Cameroon,Mexico,2,3
+2020-12-11,Poland,Italy,2,1
+2020-12-11,Peru,Denmark,0,0
+2020-12-12,Japan,Wales,3,1
+2020-12-12,Tunisia,France,0,1
+2020-12-12,Italy,Norway,3,3
+2020-12-12,Switzerland,Iraq,4,0
+2020-12-13,Egypt,Wales,2,2
+2020-12-15,Spain,France,0,3
+2020-12-16,Iraq,France,0,3
+2020-12-16,Ukraine,Costa Rica,3,1
+2020-12-16,England,Canada,2,1
+2020-12-17,Chile,South Korea,3,3
+2020-12-17,Ukraine,France,3,2
+2020-12-17,USA,Wales,0,0
+2020-12-17,Uruguay,Sweden,2,0
+2020-12-18,Mexico,Tunisia,4,3
+2020-12-18,Belgium,Cameroon,2,0
+2020-12-18,Netherlands,Japan,1,1
+2020-12-19,Poland,Portugal,0,6
+2020-12-19,Mali,Ecuador,1,0
+2020-12-20,South Korea,Mexico,0,1
+2020-12-20,Spain,Switzerland,1,2
+2020-12-20,Norway,Portugal,0,1
+2020-12-20,Iran,Spain,1,1
+2020-12-22,Italy,Nigeria,3,0
+2020-12-22,Austria,Belgium,2,1
+2020-12-22,Saudi Arabia,Algeria,1,4
+2020-12-23,Algeria,Belgium,1,1
+2020-12-24,Egypt,Norway,2,2
+2020-12-24,Serbia,Colombia,2,2
+2020-12-25,Mexico,Norway,1,1
+2020-12-25,Slovakia,Belgium,1,0
+2020-12-28,Portugal,Netherlands,3,2
+2020-12-28,South Korea,Croatia,1,2
+2020-12-30,Egypt,Ghana,2,1
+2020-12-30,Ghana,South Korea,0,2
+2020-12-31,Senegal,Nigeria,0,1
+2021-01-01,Turkey,Uruguay,0,4
+2021-01-01,Iraq,Mexico,2,1
+2021-01-02,Brazil,Argentina,1,0
+2021-01-02,Qatar,South Korea,1,5
+2021-01-02,Wales,Mexico,3,1
+2021-01-03,Egypt,Ukraine,1,2
+2021-01-03,Cameroon,Austria,0,1
+2021-01-06,Iraq,South Korea,1,2
+2021-01-06,Germany,Turkey,5,3
+2021-01-06,Ivory Coast,Mali,1,3
+2021-01-08,Argentina,Saudi Arabia,3,0
+2021-01-09,Argentina,Turkey,7,1
+2021-01-09,Senegal,Netherlands,1,2
+2021-01-09,Norway,Poland,2,5
+2021-01-10,Nigeria,Norway,2,1
+2021-01-10,Peru,Iraq,2,0
+2021-01-10,Peru,Iran,0,1
+2021-01-10,Ukraine,Nigeria,3,1
+2021-01-10,Poland,Iran,2,2
+2021-01-11,Australia,Poland,1,0
+2021-01-11,Peru,Serbia,1,2
+2021-01-12,Costa Rica,Iran,5,1
+2021-01-12,Netherlands,Japan,3,0
+2021-01-13,Senegal,Norway,2,2
+2021-01-13,Austria,England,0,2
+2021-01-14,Brazil,Austria,2,1
+2021-01-14,Iraq,Spain,1,2
+2021-01-15,Colombia,Italy,2,1
+2021-01-15,Ukraine,Egypt,3,1
+2021-01-16,Turkey,Uruguay,2,1
+2021-01-17,Italy,Chile,5,0
+2021-01-18,Turkey,South Korea,0,1
+2021-01-18,Peru,Germany,0,3
+2021-01-19,Turkey,Japan,2,0
+2021-01-20,Argentina,Mexico,4,0
+2021-01-21,USA,Denmark,1,0
+2021-01-21,Mali,Nigeria,0,3
+2021-01-21,Costa Rica,Qatar,1,3
+2021-01-22,Austria,Portugal,0,4
+2021-01-22,Australia,South Korea,1,1
+2021-01-23,Ivory Coast,France,0,6
+2021-01-23,Portugal,Egypt,2,0
+2021-01-24,Ecuador,Peru,1,2
+2021-01-24,Argentina,France,3,4
+2021-01-24,Egypt,Denmark,0,1
+2021-01-26,Slovakia,England,1,5
+2021-01-27,Ghana,Brazil,1,3
+2021-01-27,Italy,Japan,2,1
+2021-01-27,South Korea,Colombia,0,1
+2021-01-27,Egypt,Japan,1,1
+2021-01-28,Austria,Wales,0,2
+2021-01-29,Australia,Senegal,2,1
+2021-01-29,Belgium,Denmark,0,1
+2021-01-29,Chile,Algeria,0,3
+2021-01-31,Iran,Norway,1,1
+2021-01-31,Ivory Coast,Uruguay,0,3
+2021-01-31,Qatar,Brazil,0,0
+2021-02-01,Uruguay,Mali,2,1
+2021-02-01,Qatar,England,1,3
+2021-02-01,Algeria,Argentina,0,4
+2021-02-01,England,Senegal,2,0
+2021-02-02,Peru,Norway,2,0
+2021-02-02,Ecuador,Norway,3,2
+2021-02-02,France,Egypt,5,0
+2021-02-02,Austria,Poland,1,0
+2021-02-02,Sweden,Ivory Coast,1,1
+2021-02-03,Brazil,Denmark,2,0
+2021-02-03,South Korea,Italy,0,0
+2021-02-03,Colombia,Ivory Coast,2,1
+2021-02-04,Denmark,Chile,3,1
+2021-02-05,Algeria,Uruguay,2,0
+2021-02-05,Belgium,Poland,1,1
+2021-02-06,Iraq,Peru,0,2
+2021-02-06,Italy,Norway,1,0
+2021-02-07,England,Peru,4,0
+2021-02-07,Poland,Iraq,1,0
+2021-02-07,Switzerland,Costa Rica,2,2
+2021-02-07,Canada,Mali,0,0
+2021-02-08,Japan,Iraq,4,1
+2021-02-09,Nigeria,South Korea,3,3
+2021-02-10,Ecuador,Netherlands,0,3
+2021-02-10,Chile,Ukraine,3,2
+2021-02-10,Egypt,Italy,0,1
+2021-02-10,England,Serbia,1,1
+2021-02-10,Italy,Mexico,5,1
+2021-02-10,France,Nigeria,2,0
+2021-02-11,Spain,Costa Rica,2,1
+2021-02-11,Peru,USA,0,2
+2021-02-11,Iraq,Canada,2,1
+2021-02-11,Ecuador,Denmark,1,2
+2021-02-11,Belgium,Senegal,1,3
+2021-02-11,Costa Rica,Spain,1,0
+2021-02-12,Slovakia,Argentina,1,5
+2021-02-13,Saudi Arabia,Italy,0,3
+2021-02-14,Netherlands,Saudi Arabia,4,0
+2021-02-15,Austria,Spain,2,2
+2021-02-15,Tunisia,Turkey,1,3
+2021-02-15,Ecuador,Peru,2,0
+2021-02-18,Egypt,Colombia,3,1
+2021-02-18,USA,Serbia,3,2
+2021-02-18,Turkey,Wales,2,1
+2021-02-19,Algeria,USA,2,3
+2021-02-19,Mexico,Tunisia,1,1
+2021-02-20,Sweden,Italy,0,1
+2021-02-20,Slovakia,Poland,2,1
+2021-02-21,Switzerland,Germany,0,1
+2021-02-21,Mali,USA,1,2
+2021-02-22,Mexico,Algeria,2,1
+2021-02-23,Senegal,Serbia,4,1
+2021-02-23,Mali,Belgium,2,3
+2021-02-25,Netherlands,Italy,1,2
+2021-02-25,Ecuador,Peru,1,1
+2021-02-25,Senegal,Poland,1,1
+2021-02-27,Spain,South Korea,4,0
+2021-02-27,Algeria,Spain,2,1
+2021-02-27,Australia,Turkey,2,4
+2021-03-01,Iran,Poland,2,1
+2021-03-02,Croatia,Argentina,1,2
+2021-03-03,Tunisia,Croatia,1,0
+2021-03-03,Chile,Australia,1,2
+2021-03-04,Slovakia,Ukraine,3,1
+2021-03-05,Japan,Iran,5,1
+2021-03-05,Denmark,USA,3,3
+2021-03-05,Canada,Iran,3,1
+2021-03-06,Algeria,Italy,0,1
+2021-03-06,Italy,Argentina,1,1
+2021-03-06,Chile,Italy,2,3
+2021-03-07,Senegal,Tunisia,0,2
+2021-03-07,Chile,USA,3,0
+2021-03-07,Peru,Senegal,0,1
+2021-03-08,Slovakia,Cameroon,0,2
+2021-03-08,Ecuador,Italy,1,1
+2021-03-09,USA,Croatia,1,2
+2021-03-09,Qatar,Brazil,0,2
+2021-03-11,Switzerland,Mali,5,0
+2021-03-12,England,Serbia,0,2
+2021-03-12,Saudi Arabia,Qatar,2,1
+2021-03-13,South Korea,Chile,3,2
+2021-03-13,England,Portugal,3,0
+2021-03-13,Saudi Arabia,Mexico,1,2
+2021-03-13,Qatar,Mexico,2,4
+2021-03-13,Costa Rica,Netherlands,1,2
+2021-03-14,Norway,Brazil,2,3
+2021-03-15,Ukraine,Ghana,0,3
+2021-03-15,Australia,Ivory Coast,2,0
+2021-03-15,Tunisia,Italy,0,2
+2021-03-15,Mali,Croatia,1,2
+2021-03-15,Tunisia,Australia,1,3
+2021-03-16,Switzerland,Brazil,0,3
+2021-03-17,Cameroon,Mexico,2,2
+2021-03-18,South Korea,Norway,0,1
+2021-03-18,Canada,USA,1,1
+2021-03-19,Cameroon,USA,1,0
+2021-03-19,Ivory Coast,Nigeria,2,1
+2021-03-19,Egypt,Tunisia,0,1
+2021-03-20,France,Wales,1,0
+2021-03-21,Austria,Brazil,0,1
+2021-03-22,Sweden,Canada,2,2
+2021-03-23,Iran,Tunisia,1,1
+2021-03-23,Colombia,Norway,2,1
+2021-03-24,Switzerland,Peru,3,3
+2021-03-24,Japan,Ecuador,5,0
+2021-03-27,Slovakia,Ukraine,1,1
+2021-03-27,Slovakia,Ivory Coast,1,2
+2021-03-28,Norway,Austria,1,3
+2021-03-29,Saudi Arabia,Germany,1,0
+2021-03-29,Canada,Serbia,3,1
+2021-03-30,Slovakia,Cameroon,1,0
+2021-03-30,Tunisia,Ecuador,2,0
+2021-03-31,Denmark,Slovakia,7,1
+2021-03-31,Denmark,Argentina,2,3
+2021-04-01,Tunisia,Argentina,0,4
+2021-04-01,Belgium,Sweden,1,0
+2021-04-02,Norway,Cameroon,2,2
+2021-04-02,Spain,Egypt,2,0
+2021-04-02,Argentina,Peru,1,0
+2021-04-03,Australia,Portugal,0,2
+2021-04-03,South Korea,Portugal,1,3
+2021-04-05,South Korea,Mexico,0,1
+2021-04-05,Switzerland,Chile,2,2
+2021-04-05,Peru,England,0,0
+2021-04-06,Argentina,Germany,2,2
+2021-04-06,Germany,Switzerland,0,1
+2021-04-06,Costa Rica,Portugal,0,2
+2021-04-06,France,Saudi Arabia,2,0
+2021-04-07,England,Canada,3,0
+2021-04-07,Qatar,Argentina,0,4
+2021-04-08,Japan,Tunisia,1,2
+2021-04-08,Poland,Austria,1,2
+2021-04-08,England,Norway,2,1
+2021-04-09,South Korea,Canada,1,3
+2021-04-09,Japan,Iraq,1,1
+2021-04-10,Croatia,Brazil,3,2
+2021-04-10,England,Croatia,3,4
+2021-04-10,Wales,France,0,4
+2021-04-11,Netherlands,Tunisia,3,0
+2021-04-11,Serbia,England,0,2
+2021-04-12,Norway,Croatia,4,2
+2021-04-13,Germany,Argentina,4,0
+2021-04-13,England,Australia,4,2
+2021-04-14,Wales,Argentina,1,4
+2021-04-14,Italy,Sweden,3,1
+2021-04-14,Portugal,Brazil,1,1
+2021-04-15,Japan,Tunisia,3,6
+2021-04-16,Netherlands,Portugal,1,1
+2021-04-16,Peru,Netherlands,2,4
+2021-04-16,Peru,Uruguay,2,2
+2021-04-17,Colombia,Saudi Arabia,2,0
+2021-04-17,Egypt,Turkey,1,0
+2021-04-18,Sweden,Serbia,1,2
+2021-04-18,Australia,Belgium,0,3
+2021-04-18,Argentina,Mali,1,0
+2021-04-19,Cameroon,England,0,3
+2021-04-20,Wales,Serbia,1,0
+2021-04-20,Mexico,Austria,1,1
+2021-04-20,Morocco,Netherlands,1,3
+2021-04-20,Norway,Spain,1,2
+2021-04-20,Ukraine,Mali,1,2
+2021-04-20,Egypt,Slovakia,4,1
+2021-04-21,Australia,Croatia,0,4
+2021-04-21,Algeria,Belgium,0,0
+2021-04-21,Turkey,Algeria,4,2
+2021-04-22,Japan,South Korea,1,1
+2021-04-22,Qatar,Iraq,3,1
+2021-04-25,Wales,Japan,2,2
+2021-04-25,Uruguay,Colombia,2,5
+2021-04-25,Brazil,France,0,2
+2021-04-25,Austria,Mali,0,1
+2021-04-25,Italy,Costa Rica,3,2
+2021-04-25,Algeria,Croatia,1,2
+2021-04-25,Algeria,Iraq,1,1
+2021-04-26,Iran,USA,3,5
+2021-04-27,Algeria,Saudi Arabia,2,0
+2021-04-27,Norway,Iran,4,2
+2021-04-28,Poland,Mexico,2,6
+2021-04-28,Algeria,Uruguay,3,1
+2021-04-29,Serbia,Colombia,3,3
+2021-04-29,Uruguay,Croatia,0,1
+2021-04-29,Costa Rica,Argentina,2,0
+2021-04-30,Japan,Germany,1,0
+2021-05-01,Italy,Costa Rica,2,1
+2021-05-01,Nigeria,Qatar,3,2
+2021-05-01,Ecuador,Australia,2,1
+2021-05-01,Croatia,Iraq,4,1
+2021-05-02,Slovakia,Croatia,4,2
+2021-05-03,Portugal,Netherlands,2,1
+2021-05-05,Germany,England,1,3
+2021-05-05,Senegal,Slovakia,0,1
+2021-05-06,Costa Rica,Iran,3,2
+2021-05-06,Ghana,Mali,2,1
+2021-05-07,Morocco,Switzerland,1,3
+2021-05-07,Qatar,Ghana,1,3
+2021-05-07,Netherlands,Iran,1,0
+2021-05-08,Colombia,Sweden,1,1
+2021-05-08,Mexico,Belgium,0,1
+2021-05-09,Cameroon,France,0,0
+2021-05-09,Costa Rica,Cameroon,3,2
+2021-05-09,Turkey,USA,4,2
+2021-05-10,Cameroon,Peru,2,3
+2021-05-10,Nigeria,Sweden,1,2
+2021-05-11,Poland,Nigeria,1,3
+2021-05-11,England,Tunisia,2,0
+2021-05-12,Australia,Norway,0,4
+2021-05-12,Iran,Mexico,1,2
+2021-05-12,Iraq,Brazil,0,4
+2021-05-13,Portugal,Qatar,1,4
+2021-05-14,Saudi Arabia,England,1,2
+2021-05-14,Uruguay,Portugal,3,2
+2021-05-15,Norway,Croatia,1,3
+2021-05-16,Saudi Arabia,Portugal,3,2
+2021-05-17,Ghana,Netherlands,2,2
+2021-05-18,Austria,Portugal,1,2
+2021-05-18,Iraq,Algeria,0,2
+2021-05-18,England,Uruguay,2,3
+2021-05-18,Colombia,Peru,2,0
+2021-05-18,Slovakia,Tunisia,1,1
+2021-05-20,Iraq,Denmark,2,4
+2021-05-20,Denmark,Portugal,1,3
+2021-05-20,Senegal,Netherlands,1,2
+2021-05-22,Morocco,Argentina,0,2
+2021-05-22,Nigeria,Ukraine,4,1
+2021-05-22,Serbia,Ukraine,3,2
+2021-05-23,Argentina,Algeria,1,1
+2021-05-24,Croatia,Saudi Arabia,2,0
+2021-05-24,Cameroon,Germany,1,4
+2021-05-25,Cameroon,Belgium,0,0
+2021-05-26,Chile,Costa Rica,0,1
+2021-05-26,Belgium,Sweden,2,1
+2021-05-26,Senegal,England,1,2
+2021-05-27,Croatia,Australia,0,2
+2021-05-27,Turkey,Slovakia,0,1
+2021-05-28,Nigeria,Morocco,0,0
+2021-05-28,France,England,0,3
+2021-05-28,USA,Saudi Arabia,2,2
+2021-05-28,Egypt,Australia,1,3
+2021-05-28,Australia,Iran,1,2
+2021-05-28,Algeria,Qatar,1,2
+2021-05-29,Tunisia,South Korea,1,4
+2021-05-29,Morocco,Switzerland,3,2
+2021-05-29,Mexico,Morocco,0,1
+2021-05-29,Saudi Arabia,Brazil,0,3
+2021-05-29,Ukraine,Peru,4,1
+2021-05-30,USA,Iraq,2,0
+2021-05-30,Qatar,Mali,2,2
+2021-05-31,Senegal,Ukraine,3,1
+2021-06-02,France,Italy,0,1
+2021-06-02,USA,Sweden,4,1
+2021-06-02,Peru,Serbia,1,3
+2021-06-02,Denmark,Mali,1,4
+2021-06-03,Nigeria,Belgium,1,3
+2021-06-04,France,Slovakia,0,0
+2021-06-05,Nigeria,Austria,2,0
+2021-06-05,Mali,Slovakia,2,3
+2021-06-05,Norway,Algeria,1,1
+2021-06-05,Sweden,Serbia,1,2
+2021-06-06,South Korea,Ghana,2,1
+2021-06-06,Canada,Mali,2,1
+2021-06-06,Wales,Slovakia,2,0
+2021-06-06,Slovakia,Uruguay,1,2
+2021-06-06,Iran,Germany,0,1
+2021-06-07,Portugal,Mali,2,1
+2021-06-07,Belgium,Netherlands,1,1
+2021-06-07,England,Qatar,4,2
+2021-06-09,Argentina,Ivory Coast,1,0
+2021-06-09,England,Uruguay,6,1
+2021-06-09,Mali,Croatia,0,1
+2021-06-09,Ivory Coast,Ecuador,0,1
+2021-06-10,Belgium,Argentina,0,0
+2021-06-10,Tunisia,Uruguay,2,3
+2021-06-11,Denmark,Mali,4,0
+2021-06-13,Uruguay,Ghana,2,1
+2021-06-14,Egypt,Sweden,2,2
+2021-06-14,Ukraine,Italy,2,1
+2021-06-14,Portugal,Tunisia,2,1
+2021-06-14,Nigeria,Iran,0,1
+2021-06-15,England,Belgium,2,2
+2021-06-15,Iraq,Morocco,0,4
+2021-06-15,Mali,Austria,1,2
+2021-06-16,Costa Rica,South Korea,4,1
+2021-06-16,Iraq,Morocco,0,3
+2021-06-17,Brazil,Poland,2,1
+2021-06-17,Brazil,Mali,1,2
+2021-06-17,Germany,Brazil,0,4
+2021-06-19,Japan,Costa Rica,1,0
+2021-06-19,Croatia,England,1,2
+2021-06-20,Serbia,Egypt,2,2
+2021-06-20,Costa Rica,France,0,0
+2021-06-21,Slovakia,Qatar,1,1
+2021-06-21,Croatia,Iran,1,1
+2021-06-21,Peru,Netherlands,0,4
+2021-06-22,Belgium,England,0,3
+2021-06-22,Ghana,Argentina,2,2
+2021-06-24,Australia,Turkey,1,2
+2021-06-25,England,Egypt,1,0
+2021-06-25,Belgium,Japan,3,0
+2021-06-25,Belgium,Netherlands,1,3
+2021-06-26,Senegal,Poland,3,0
+2021-06-26,Qatar,Costa Rica,2,2
+2021-06-28,Mexico,Norway,0,1
+2021-06-28,Turkey,Spain,0,1
+2021-06-29,Morocco,Austria,0,1
+2021-06-29,Qatar,Senegal,1,0
+2021-06-30,Denmark,Ecuador,4,1
+2021-06-30,Italy,Nigeria,1,1
+2021-07-01,Croatia,Canada,0,1
+2021-07-01,Canada,Chile,0,1
+2021-07-02,Italy,Colombia,2,2
+2021-07-02,Croatia,Japan,0,1
+2021-07-02,Italy,Ecuador,1,1
+2021-07-03,France,Turkey,1,2
+2021-07-04,Chile,Tunisia,1,1
+2021-07-04,Turkey,Iraq,5,1
+2021-07-04,Iran,Ivory Coast,5,2
+2021-07-05,Germany,Colombia,4,2
+2021-07-05,Peru,Ecuador,2,0
+2021-07-06,Sweden,Portugal,2,2
+2021-07-06,Algeria,Canada,0,3
+2021-07-06,Argentina,Morocco,0,0
+2021-07-07,Germany,Ivory Coast,4,2
+2021-07-08,Slovakia,Serbia,1,2
+2021-07-08,Wales,Iraq,2,2
+2021-07-08,Italy,Brazil,4,1
+2021-07-09,Turkey,Egypt,0,1
+2021-07-10,Austria,Mexico,3,3
+2021-07-10,South Korea,Brazil,2,1
+2021-07-11,Slovakia,Peru,0,1
+2021-07-11,Peru,Ukraine,3,3
+2021-07-12,France,South Korea,2,1
+2021-07-12,Chile,Mexico,1,2
+2021-07-12,Argentina,Costa Rica,3,0
+2021-07-13,Mexico,Senegal,0,4
+2021-07-13,Colombia,Egypt,2,1
+2021-07-14,Uruguay,Austria,1,3
+2021-07-15,Canada,Cameroon,1,1
+2021-07-16,Australia,Netherlands,2,1
+2021-07-17,Morocco,Chile,1,2
+2021-07-18,Tunisia,Nigeria,2,0
+2021-07-19,Serbia,Australia,1,1
+2021-07-19,Peru,Ukraine,2,2
+2021-07-20,Canada,Belgium,1,1
+2021-07-20,Austria,Italy,0,3
+2021-07-21,Ivory Coast,Mexico,2,0
+2021-07-21,Croatia,Morocco,5,3
+2021-07-22,Algeria,Ukraine,2,0
+2021-07-23,Poland,Algeria,3,4
+2021-07-24,Turkey,Austria,1,2
+2021-07-24,Italy,Austria,4,2
+2021-07-24,Austria,Japan,2,2
+2021-07-25,Wales,Tunisia,4,1
+2021-07-25,Saudi Arabia,Ecuador,1,4
+2021-07-27,Portugal,Slovakia,0,1
+2021-07-28,Senegal,Denmark,0,3
+2021-07-29,Tunisia,Wales,0,2
+2021-07-29,Mali,Italy,1,1
+2021-07-30,Chile,France,2,0
+2021-07-31,Iraq,Italy,0,0
+2021-07-31,Slovakia,Ecuador,4,3
+2021-07-31,Austria,Costa Rica,0,1
+2021-07-31,Austria,Ecuador,1,3
+2021-08-01,Costa Rica,Austria,0,2
+2021-08-01,Canada,Senegal,1,3
+2021-08-01,Wales,Morocco,4,1
+2021-08-01,Senegal,Peru,3,0
+2021-08-02,Japan,Wales,0,0
+2021-08-03,Saudi Arabia,France,0,3
+2021-08-04,Peru,Senegal,3,0
+2021-08-04,Iraq,Saudi Arabia,1,1
+2021-08-04,Egypt,Italy,2,2
+2021-08-04,Netherlands,Iraq,1,1
+2021-08-05,Canada,Iran,1,0
+2021-08-05,Slovakia,Nigeria,3,1
+2021-08-06,Netherlands,Denmark,3,0
+2021-08-08,Sweden,Cameroon,2,2
+2021-08-08,Australia,Germany,0,1
+2021-08-09,Japan,Wales,3,0
+2021-08-09,South Korea,Japan,5,0
+2021-08-10,Costa Rica,Canada,2,2
+2021-08-10,Morocco,Peru,1,2
+2021-08-10,Poland,USA,1,3
+2021-08-10,Austria,Ivory Coast,0,0
+2021-08-10,Iraq,Denmark,1,0
+2021-08-12,Iran,Peru,2,1
+2021-08-12,Austria,Belgium,0,3
+2021-08-12,Egypt,Cameroon,3,2
+2021-08-12,Saudi Arabia,Japan,1,1
+2021-08-12,Uruguay,Canada,1,1
+2021-08-13,Italy,Netherlands,1,1
+2021-08-13,Canada,Nigeria,0,3
+2021-08-15,Iraq,Netherlands,1,3
+2021-08-15,Cameroon,France,0,2
+2021-08-16,Turkey,Mexico,2,2
+2021-08-16,Ukraine,Croatia,0,0
+2021-08-16,Peru,Nigeria,1,0
+2021-08-16,Saudi Arabia,Mexico,0,6
+2021-08-16,Egypt,Norway,3,2
+2021-08-17,Portugal,Mexico,3,3
+2021-08-18,Austria,Norway,0,1
+2021-08-18,Mali,Belgium,0,2
+2021-08-18,Canada,Belgium,2,1
+2021-08-19,Senegal,Switzerland,2,2
+2021-08-19,Costa Rica,Canada,4,0
+2021-08-20,Senegal,Italy,1,1
+2021-08-20,France,Sweden,5,0
+2021-08-20,Japan,Ghana,2,1
+2021-08-20,Mexico,Morocco,1,2
+2021-08-21,Wales,Spain,0,2
+2021-08-22,Chile,Tunisia,2,2
+2021-08-22,Canada,Algeria,2,4
+2021-08-22,France,Iraq,2,0
+2021-08-24,Egypt,Denmark,0,1
+2021-08-25,Austria,Chile,1,3
+2021-08-25,Algeria,Switzerland,1,0
+2021-08-27,Ecuador,Chile,0,2
+2021-08-28,Colombia,Turkey,2,1
+2021-08-29,Tunisia,Iran,0,3
+2021-08-29,Belgium,Denmark,0,1
+2021-08-30,Argentina,Tunisia,4,1
+2021-08-30,Slovakia,Japan,1,3
+2021-08-31,Croatia,Belgium,0,1
+2021-09-01,Peru,Ecuador,1,1
+2021-09-01,Wales,Brazil,2,2
+2021-09-03,Brazil,Mali,7,0
+2021-09-04,Cameroon,Algeria,0,3
+2021-09-04,Canada,South Korea,3,1
+2021-09-06,USA,Saudi Arabia,1,2
+2021-09-06,Colombia,Algeria,0,0
+2021-09-06,France,Japan,4,1
+2021-09-06,Poland,Uruguay,1,0
+2021-09-06,Portugal,Qatar,3,0
+2021-09-07,Ivory Coast,Switzerland,4,4
+2021-09-07,Portugal,Sweden,1,1
+2021-09-07,Belgium,Germany,1,0
+2021-09-08,Netherlands,Spain,4,0
+2021-09-08,Senegal,Turkey,2,3
+2021-09-09,Italy,Nigeria,3,2
+2021-09-09,Argentina,Brazil,1,2
+2021-09-09,Colombia,Spain,4,1
+2021-09-09,Italy,Colombia,1,1
+2021-09-10,Austria,Australia,1,2
+2021-09-10,Argentina,Costa Rica,2,0
+2021-09-11,Spain,Norway,3,0
+2021-09-12,Slovakia,Ghana,3,2
+2021-09-12,Colombia,Japan,2,0
+2021-09-12,Belgium,Wales,6,1
+2021-09-13,Belgium,Slovakia,3,0
+2021-09-13,South Korea,Iran,0,1
+2021-09-14,Japan,Senegal,1,0
+2021-09-14,Iran,Ecuador,0,1
+2021-09-14,Argentina,Croatia,5,3
+2021-09-14,Brazil,Turkey,4,1
+2021-09-15,Sweden,South Korea,1,2
+2021-09-16,Spain,Slovakia,2,1
+2021-09-16,Belgium,Argentina,1,1
+2021-09-18,Ukraine,Switzerland,2,1
+2021-09-18,Italy,Argentina,2,1
+2021-09-18,Portugal,Austria,2,0
+2021-09-18,Iraq,Tunisia,0,1
+2021-09-19,Colombia,Tunisia,3,1
+2021-09-19,Sweden,Switzerland,1,3
+2021-09-19,Ghana,Ukraine,0,1
+2021-09-20,Italy,Denmark,0,0
+2021-09-20,Algeria,Iraq,0,3
+2021-09-20,Saudi Arabia,Poland,1,0
+2021-09-21,Ecuador,Belgium,2,1
+2021-09-21,France,Saudi Arabia,3,1
+2021-09-21,Cameroon,Iraq,3,1
+2021-09-22,Senegal,Morocco,0,1
+2021-09-22,Serbia,Iran,1,1
+2021-09-23,Japan,Saudi Arabia,0,0
+2021-09-23,Portugal,Iran,1,1
+2021-09-24,Australia,Spain,1,1
+2021-09-24,Slovakia,Italy,1,3
+2021-09-24,Slovakia,Spain,1,5
+2021-09-25,Costa Rica,Sweden,2,4
+2021-09-26,Brazil,Australia,1,1
+2021-09-27,Tunisia,Ghana,1,1
+2021-09-28,Poland,Slovakia,2,1
+2021-09-28,Iraq,South Korea,3,1
+2021-09-28,Sweden,Ecuador,2,0
+2021-09-29,Ukraine,Netherlands,1,0
+2021-09-30,Tunisia,Slovakia,1,3
+2021-09-30,Cameroon,Uruguay,1,0
+2021-09-30,South Korea,Iraq,1,0
+2021-10-01,Colombia,Cameroon,1,0
+2021-10-01,Turkey,Slovakia,4,1
+2021-10-02,Qatar,Norway,3,4
+2021-10-02,Austria,England,1,3
+2021-10-03,Canada,Algeria,1,1
+2021-10-03,Serbia,Germany,0,5
+2021-10-04,Italy,Wales,3,1
+2021-10-05,France,USA,3,0
+2021-10-06,Austria,Saudi Arabia,2,0
+2021-10-06,Ecuador,Uruguay,1,2
+2021-10-07,Sweden,Mali,2,0
+2021-10-08,Denmark,England,0,3
+2021-10-10,Mali,Sweden,3,4
+2021-10-10,Colombia,Costa Rica,4,1
+2021-10-13,Portugal,Egypt,2,3
+2021-10-13,Austria,Cameroon,4,2
+2021-10-14,Portugal,Netherlands,3,1
+2021-10-15,Iran,Tunisia,1,1
+2021-10-15,Poland,Japan,1,3
+2021-10-15,Colombia,Norway,1,2
+2021-10-15,Slovakia,England,0,1
+2021-10-18,Poland,Colombia,2,1
+2021-10-18,Argentina,Sweden,6,0
+2021-10-19,Iraq,Ivory Coast,4,1
+2021-10-19,Germany,Colombia,2,0
+2021-10-20,Denmark,Mali,2,1
+2021-10-22,Spain,Senegal,1,1
+2021-10-23,Nigeria,Portugal,1,1
+2021-10-23,Spain,Turkey,1,1
+2021-10-24,Tunisia,Portugal,1,4
+2021-10-24,Cameroon,France,2,3
+2021-10-24,Chile,Peru,1,1
+2021-10-24,Iraq,Cameroon,4,2
+2021-10-25,Belgium,Chile,4,1
+2021-10-25,Slovakia,Peru,1,1
+2021-10-26,Portugal,Nigeria,1,1
+2021-10-26,Belgium,USA,2,2
+2021-10-27,Canada,Mali,2,2
+2021-10-27,Egypt,Italy,2,1
+2021-10-27,Nigeria,Italy,1,4
+2021-10-27,Ivory Coast,Norway,4,2
+2021-10-27,Poland,Netherlands,1,0
+2021-10-27,Ivory Coast,Iraq,2,0
+2021-10-29,Croatia,Mali,1,0
+2021-10-29,Senegal,England,5,1
+2021-10-30,Serbia,South Korea,3,3
+2021-10-30,Morocco,Austria,0,1
+2021-10-31,Germany,Morocco,6,0
+2021-10-31,Argentina,Saudi Arabia,1,0
+2021-11-01,Colombia,Nigeria,1,3
+2021-11-01,Serbia,Argentina,1,2
+2021-11-02,Serbia,Nigeria,1,4
+2021-11-02,Spain,Nigeria,3,1
+2021-11-04,Wales,Poland,0,2
+2021-11-04,Costa Rica,Senegal,2,0
+2021-11-04,Belgium,Germany,1,2
+2021-11-04,USA,Argentina,0,4
+2021-11-05,Spain,Cameroon,5,1
+2021-11-07,Cameroon,France,1,0
+2021-11-07,Turkey,Ghana,3,1
+2021-11-07,Costa Rica,Algeria,1,1
+2021-11-08,Qatar,Austria,1,1
+2021-11-08,Uruguay,Senegal,2,1
+2021-11-08,Slovakia,Canada,2,2
+2021-11-09,Germany,Iraq,1,1
+2021-11-09,Sweden,South Korea,2,0
+2021-11-10,Egypt,Chile,0,0
+2021-11-10,Iraq,Turkey,1,1
+2021-11-11,Iraq,Switzerland,2,1
+2021-11-12,USA,Serbia,1,0
+2021-11-12,Norway,Mali,1,1
+2021-11-12,Saudi Arabia,Qatar,2,2
+2021-11-12,Senegal,Ghana,4,0
+2021-11-13,Australia,USA,2,1
+2021-11-13,Peru,Iran,5,1
+2021-11-14,Iran,Iraq,1,0
+2021-11-14,Poland,Ivory Coast,0,1
+2021-11-14,Norway,USA,1,3
+2021-11-14,Japan,Poland,0,7
+2021-11-16,Brazil,Senegal,2,1
+2021-11-16,Norway,Colombia,2,0
+2021-11-16,Poland,Uruguay,3,1
+2021-11-16,Austria,Italy,2,5
+2021-11-17,Spain,Poland,1,0
+2021-11-17,Australia,Poland,1,6
+2021-11-17,Nigeria,Peru,1,1
+2021-11-17,Algeria,Poland,2,3
+2021-11-18,Iraq,Belgium,2,2
+2021-11-20,Serbia,Algeria,2,5
+2021-11-20,Switzerland,Germany,2,1
+2021-11-21,Italy,Serbia,3,0
+2021-11-23,Colombia,Tunisia,1,0
+2021-11-24,Wales,Colombia,1,4
+2021-11-24,Austria,Turkey,0,2
+2021-11-24,South Korea,Norway,3,1
+2021-11-25,Norway,Peru,1,3
+2021-11-26,France,Peru,3,0
+2021-11-26,Chile,Mexico,1,2
+2021-11-27,Serbia,Tunisia,2,1
+2021-11-28,France,Brazil,0,2
+2021-11-28,Sweden,Switzerland,4,0
+2021-11-30,Iraq,Colombia,0,2
+2021-11-30,Mexico,Wales,1,2
+2021-11-30,Mexico,Ukraine,2,0
+2021-12-01,England,Mali,0,3
+2021-12-02,Canada,Ukraine,3,1
+2021-12-02,Portugal,Ghana,4,2
+2021-12-04,Morocco,Australia,1,3
+2021-12-05,Peru,Algeria,1,2
+2021-12-05,Switzerland,England,4,1
+2021-12-05,Egypt,Australia,1,3
+2021-12-05,Denmark,Ukraine,0,1
+2021-12-05,Argentina,Canada,1,1
+2021-12-05,Egypt,Netherlands,0,1
+2021-12-06,Wales,Denmark,0,1
+2021-12-08,Wales,Brazil,0,1
+2021-12-08,Italy,Morocco,0,0
+2021-12-08,Serbia,Turkey,0,2
+2021-12-09,Spain,Iran,3,2
+2021-12-09,Wales,Denmark,0,0
+2021-12-09,Senegal,Netherlands,1,0
+2021-12-09,Belgium,Nigeria,0,0
+2021-12-10,Egypt,Brazil,1,0
+2021-12-10,Mali,Chile,1,2
+2021-12-10,Costa Rica,Germany,0,4
+2021-12-13,Saudi Arabia,Cameroon,2,2
+2021-12-14,Germany,Portugal,2,0
+2021-12-14,Costa Rica,Iraq,4,3
+2021-12-16,Sweden,Colombia,2,2
+2021-12-18,Cameroon,Colombia,0,1
+2021-12-18,South Korea,Wales,1,3
+2021-12-18,Spain,Ivory Coast,0,0
+2021-12-21,Australia,Norway,2,1
+2021-12-22,Morocco,Iraq,4,0
+2021-12-22,Austria,Cameroon,0,2
+2021-12-22,Mali,Croatia,2,3
+2021-12-22,Slovakia,South Korea,1,2
+2021-12-23,Morocco,Uruguay,4,2
+2021-12-23,Ghana,Iran,1,0
+2021-12-23,Portugal,Norway,1,1
+2021-12-23,Cameroon,Norway,0,2
+2021-12-24,Saudi Arabia,France,0,2
+2021-12-25,Switzerland,Netherlands,1,5
+2021-12-26,Switzerland,Serbia,0,2
+2021-12-26,Japan,Germany,2,2
+2021-12-27,Qatar,England,1,2
+2021-12-27,Argentina,England,1,1
+2021-12-29,France,Argentina,1,1
+2021-12-29,Ghana,France,0,2
+2021-12-29,Algeria,Japan,1,0
+2021-12-31,Denmark,Tunisia,1,2
+2021-12-31,South Korea,Uruguay,0,1
+2021-12-31,Senegal,Ecuador,2,0
+2022-01-02,Nigeria,Ivory Coast,2,1
+2022-01-02,Egypt,Ukraine,2,2
+2022-01-02,Australia,South Korea,4,2
+2022-01-02,Uruguay,Argentina,0,2
+2022-01-02,Senegal,Peru,1,2
+2022-01-02,Wales,Japan,2,5
+2022-01-03,Egypt,Senegal,1,3
+2022-01-03,Iraq,Mexico,1,1
+2022-01-04,Croatia,Canada,1,1
+2022-01-04,Qatar,Ghana,2,1
+2022-01-05,Slovakia,Belgium,3,2
+2022-01-05,Senegal,Egypt,3,1
+2022-01-05,Chile,Mali,3,0
+2022-01-05,Tunisia,Morocco,2,1
+2022-01-06,Ghana,Nigeria,0,4
+2022-01-06,Japan,France,0,5
+2022-01-06,Qatar,Italy,1,1
+2022-01-06,Denmark,Serbia,3,3
+2022-01-06,Qatar,Uruguay,1,2
+2022-01-07,Ghana,Iran,3,1
+2022-01-07,Canada,Wales,1,4
+2022-01-08,Saudi Arabia,Ghana,2,1
+2022-01-09,Norway,Nigeria,2,2
+2022-01-09,Ecuador,Brazil,1,2
+2022-01-10,Mali,South Korea,2,2
+2022-01-11,Egypt,Slovakia,1,2
+2022-01-11,Japan,Iraq,2,0
+2022-01-11,Belgium,Netherlands,2,1
+2022-01-12,Mali,Switzerland,1,3
+2022-01-12,Chile,Austria,0,1
+2022-01-12,South Korea,Chile,3,1
+2022-01-12,Saudi Arabia,Sweden,0,2
+2022-01-12,Cameroon,Ghana,2,2
+2022-01-13,Netherlands,Ivory Coast,3,2
+2022-01-14,Ukraine,Ecuador,2,0
+2022-01-14,Argentina,Ukraine,1,0
+2022-01-15,Italy,USA,1,0
+2022-01-15,Croatia,Spain,2,0
+2022-01-15,Slovakia,Sweden,0,0
+2022-01-16,Denmark,Netherlands,4,1
+2022-01-17,Egypt,Portugal,0,0
+2022-01-18,Chile,Japan,0,1
+2022-01-19,England,Spain,0,1
+2022-01-19,Algeria,Australia,0,1
+2022-01-19,Iran,Mali,3,2
+2022-01-21,Denmark,Argentina,2,1
+2022-01-22,Norway,Ecuador,1,2
+2022-01-22,Ghana,Mali,1,2
+2022-01-22,France,Japan,3,1
+2022-01-23,Turkey,Austria,2,1
+2022-01-25,France,Tunisia,4,0
+2022-01-25,Norway,Mali,2,2
+2022-01-25,Tunisia,Sweden,0,1
+2022-01-25,England,Nigeria,3,0
+2022-01-26,Colombia,Nigeria,3,3
+2022-01-26,Morocco,Canada,1,1
+2022-01-26,Switzerland,Sweden,3,2
+2022-01-26,Iran,Ukraine,1,1
+2022-01-26,Switzerland,England,1,4
+2022-01-28,Ecuador,Egypt,3,3
+2022-01-28,Iran,Chile,2,2
+2022-01-29,Norway,Nigeria,1,1
+2022-01-29,Poland,Iraq,0,1
+2022-01-29,Brazil,Algeria,2,0
+2022-01-30,Austria,France,2,6
+2022-01-30,USA,Ghana,3,0
+2022-01-30,Colombia,Mexico,1,1
+2022-01-30,Spain,Japan,2,2
+2022-01-30,Sweden,Australia,1,2
+2022-01-30,Sweden,Morocco,2,1
+2022-01-31,Denmark,Costa Rica,2,2
+2022-02-01,Denmark,South Korea,2,1
+2022-02-02,Netherlands,Germany,0,1
+2022-02-03,Norway,Colombia,1,1
+2022-02-05,Slovakia,Tunisia,2,1
+2022-02-05,Argentina,Ukraine,3,0
+2022-02-06,Qatar,Peru,3,0
+2022-02-06,Peru,Mali,1,1
+2022-02-06,Iran,Germany,1,3
+2022-02-07,Chile,USA,1,4
+2022-02-07,Chile,Mali,2,2
+2022-02-07,Iraq,Qatar,0,1
+2022-02-08,Chile,Austria,1,0
+2022-02-09,Portugal,Austria,3,1
+2022-02-09,Wales,Tunisia,1,0
+2022-02-09,Belgium,Spain,0,2
+2022-02-12,Slovakia,Netherlands,1,4
+2022-02-12,Wales,Ghana,2,0
+2022-02-12,South Korea,Wales,1,1
+2022-02-12,Saudi Arabia,Tunisia,1,3
+2022-02-13,Colombia,Peru,2,1
+2022-02-13,Egypt,Germany,1,3
+2022-02-14,Tunisia,Austria,0,1
+2022-02-14,Canada,England,0,2
+2022-02-14,Ghana,Wales,2,2
+2022-02-14,Brazil,Tunisia,2,1
+2022-02-15,Ivory Coast,France,2,6
+2022-02-15,Saudi Arabia,Qatar,0,2
+2022-02-15,Tunisia,Nigeria,3,0
+2022-02-18,Norway,Mali,3,0
+2022-02-19,Mexico,Uruguay,2,2
+2022-02-19,Slovakia,Brazil,1,1
+2022-02-20,Norway,Mexico,1,1
+2022-02-20,Mexico,Mali,2,1
+2022-02-20,Costa Rica,Croatia,2,1
+2022-02-21,Denmark,Chile,3,0
+2022-02-25,Argentina,Poland,4,1
+2022-02-25,Sweden,Nigeria,1,1
+2022-02-25,England,Belgium,3,1
+2022-02-26,Ecuador,Wales,2,4
+2022-02-26,Morocco,Serbia,0,0
+2022-02-27,Argentina,England,3,1
+2022-02-28,Ghana,Norway,0,1
+2022-03-01,Netherlands,England,2,0
+2022-03-01,USA,Colombia,0,4
+2022-03-02,Canada,Poland,0,0
+2022-03-02,Cameroon,Uruguay,0,3
+2022-03-02,Mali,Croatia,1,4
+2022-03-03,Belgium,Colombia,4,0
+2022-03-03,Denmark,Iran,1,0
+2022-03-03,Poland,Norway,2,1
+2022-03-03,Iran,Wales,4,2
+2022-03-03,Sweden,England,0,7
+2022-03-04,Tunisia,Spain,2,3
+2022-03-04,France,Saudi Arabia,3,1
+2022-03-04,Wales,Turkey,1,1
+2022-03-06,Belgium,France,1,0
+2022-03-06,Argentina,Italy,0,0
+2022-03-06,Iran,Australia,2,5
+2022-03-06,Qatar,Portugal,1,4
+2022-03-07,Canada,USA,1,1
+2022-03-07,Canada,Netherlands,2,5
+2022-03-07,Denmark,Colombia,1,0
+2022-03-07,Uruguay,Mexico,1,0
+2022-03-07,Mexico,Netherlands,1,6
+2022-03-08,Colombia,Ukraine,1,1
+2022-03-09,Mali,Brazil,1,4
+2022-03-09,Senegal,Ukraine,1,0
+2022-03-10,Ecuador,Turkey,1,1
+2022-03-10,Sweden,England,1,2
+2022-03-10,Austria,Croatia,0,1
+2022-03-11,Nigeria,Costa Rica,1,1
+2022-03-12,Canada,Australia,3,3
+2022-03-12,Poland,Portugal,3,1
+2022-03-13,Chile,Saudi Arabia,2,0
+2022-03-13,Canada,Senegal,1,2
+2022-03-13,Australia,Brazil,2,0
+2022-03-14,Cameroon,Ukraine,4,6
+2022-03-14,Ivory Coast,Cameroon,1,2
+2022-03-15,Ivory Coast,Cameroon,1,1
+2022-03-16,South Korea,Ukraine,0,2
+2022-03-18,France,Poland,3,2
+2022-03-18,Portugal,Costa Rica,3,2
+2022-03-18,Iran,Brazil,1,0
+2022-03-18,England,Saudi Arabia,4,1
+2022-03-18,England,Poland,3,1
+2022-03-18,Ghana,Costa Rica,3,1
+2022-03-19,Cameroon,Algeria,4,4
+2022-03-19,Serbia,England,1,2
+2022-03-19,Japan,Qatar,3,1
+2022-03-19,Spain,Morocco,4,2
+2022-03-20,Colombia,Slovakia,1,0
+2022-03-21,Nigeria,Morocco,4,0
+2022-03-23,Nigeria,USA,1,0
+2022-03-25,Colombia,Ivory Coast,2,1
+2022-03-25,Uruguay,Peru,0,1
+2022-03-26,Ghana,Brazil,0,4
+2022-03-26,Saudi Arabia,Argentina,0,0
+2022-03-26,Brazil,Germany,2,0
+2022-03-26,England,Japan,2,2
+2022-03-26,Colombia,Norway,2,2
+2022-03-28,Peru,Denmark,0,2
+2022-03-28,Colombia,Italy,0,0
+2022-03-29,Iraq,Costa Rica,1,1
+2022-03-29,Norway,Italy,0,1
+2022-03-29,Senegal,Uruguay,2,3
+2022-03-29,Saudi Arabia,Uruguay,1,2
+2022-03-30,Ghana,France,0,2
+2022-03-30,Netherlands,Tunisia,1,0
+2022-03-30,Slovakia,Ghana,3,3
+2022-03-30,Nigeria,Algeria,1,1
+2022-03-31,Chile,Poland,3,1
+2022-03-31,Algeria,Qatar,2,0
+2022-04-01,Ghana,Switzerland,1,0
+2022-04-01,Algeria,Portugal,0,3
+2022-04-01,Portugal,Ivory Coast,2,0
+2022-04-02,Mali,Poland,3,2
+2022-04-03,Austria,Cameroon,2,3
+2022-04-03,Poland,Australia,1,1
+2022-04-03,Chile,England,0,3
+2022-04-04,Germany,Colombia,1,2
+2022-04-04,Belgium,Iran,3,1
+2022-04-04,Spain,Argentina,0,4
+2022-04-05,Switzerland,USA,1,5
+2022-04-06,Ghana,Qatar,0,1
+2022-04-06,Argentina,Australia,3,0
+2022-04-07,Australia,Slovakia,2,1
+2022-04-09,USA,Japan,2,2
+2022-04-09,Colombia,Costa Rica,2,1
+2022-04-10,Switzerland,Ghana,1,1
+2022-04-10,England,Mali,7,2
+2022-04-11,Denmark,Portugal,1,3
+2022-04-11,Germany,Norway,0,2
+2022-04-11,Iraq,Poland,0,0
+2022-04-11,Denmark,Norway,3,1
+2022-04-11,Turkey,Mali,0,2
+2022-04-11,Cameroon,Australia,0,1
+2022-04-12,Turkey,Peru,0,0
+2022-04-12,Croatia,Iran,1,1
+2022-04-12,Ivory Coast,Portugal,2,2
+2022-04-13,Japan,Italy,0,6
+2022-04-13,Turkey,Tunisia,2,2
+2022-04-14,Argentina,Algeria,2,0
+2022-04-14,Wales,Austria,0,1
+2022-04-15,France,Japan,1,0
+2022-04-15,England,Senegal,2,0
+2022-04-15,Denmark,Iraq,4,0
+2022-04-15,Sweden,Belgium,1,3
+2022-04-15,Ghana,Uruguay,0,1
+2022-04-16,Germany,Austria,3,1
+2022-04-16,Turkey,Iraq,4,2
+2022-04-16,Ivory Coast,Senegal,1,3
+2022-04-17,Spain,Poland,2,1
+2022-04-17,Norway,Switzerland,0,2
+2022-04-18,Iraq,Tunisia,4,3
+2022-04-18,Qatar,Serbia,2,2
+2022-04-19,Belgium,Senegal,3,1
+2022-04-20,Qatar,Switzerland,1,1
+2022-04-20,Germany,Italy,2,5
+2022-04-21,Austria,Nigeria,3,0
+2022-04-21,Serbia,Japan,1,2
+2022-04-21,Belgium,Nigeria,0,2
+2022-04-22,Netherlands,Ukraine,1,1
+2022-04-22,Senegal,Canada,5,1
+2022-04-22,Cameroon,Switzerland,0,1
+2022-04-22,Belgium,Portugal,1,1
+2022-04-22,Italy,South Korea,2,0
+2022-04-23,Ecuador,Chile,1,0
+2022-04-23,Algeria,Iran,2,1
+2022-04-23,France,Ghana,1,1
+2022-04-23,Ukraine,Denmark,2,1
+2022-04-24,Ecuador,Qatar,1,2
+2022-04-26,Portugal,Ghana,2,0
+2022-04-27,South Korea,Brazil,0,3
+2022-04-28,Poland,Iraq,1,1
+2022-04-29,England,Mexico,1,0
+2022-04-30,Argentina,Mali,4,0
+2022-04-30,Switzerland,Poland,0,1
+2022-05-01,Italy,Saudi Arabia,1,1
+2022-05-01,Costa Rica,Peru,5,3
+2022-05-01,Mexico,Costa Rica,1,1
+2022-05-01,Saudi Arabia,Nigeria,2,2
+2022-05-02,Switzerland,Belgium,2,1
+2022-05-03,Brazil,Saudi Arabia,2,0
+2022-05-03,Netherlands,Egypt,0,1
+2022-05-03,USA,England,0,2
+2022-05-03,France,Argentina,1,1
+2022-05-05,Costa Rica,Mexico,0,2
+2022-05-05,Iran,Uruguay,3,0
+2022-05-05,Ivory Coast,Italy,1,3
+2022-05-08,Morocco,England,2,3
+2022-05-08,Senegal,Poland,0,0
+2022-05-08,Argentina,Poland,2,2
+2022-05-08,Poland,Egypt,2,0
+2022-05-09,Denmark,Iran,2,1
+2022-05-09,Japan,Peru,1,0
+2022-05-10,Germany,Senegal,1,2
+2022-05-10,Poland,Sweden,1,2
+2022-05-10,Peru,Belgium,1,6
+2022-05-10,Ghana,Sweden,0,0
+2022-05-11,Poland,Costa Rica,2,0
+2022-05-12,Costa Rica,Chile,5,0
+2022-05-13,Nigeria,South Korea,2,2
+2022-05-13,Nigeria,Morocco,0,1
+2022-05-13,Wales,Egypt,1,1
+2022-05-14,Iran,Ecuador,3,2
+2022-05-15,Mali,England,0,3
+2022-05-15,Tunisia,Australia,4,2
+2022-05-15,Senegal,France,3,0
+2022-05-15,Poland,Cameroon,1,2
+2022-05-16,Algeria,Canada,2,1
+2022-05-16,Poland,USA,2,2
+2022-05-17,Netherlands,Ghana,4,0
+2022-05-18,Argentina,Sweden,1,1
+2022-05-19,Sweden,Brazil,1,0
+2022-05-19,Denmark,Tunisia,5,0
+2022-05-19,Argentina,Ecuador,4,2
+2022-05-20,Italy,Germany,1,1
+2022-05-21,Tunisia,Ukraine,1,1
+2022-05-21,Iraq,USA,2,1
+2022-05-21,Costa Rica,Brazil,0,3
+2022-05-22,Ivory Coast,Mexico,1,0
+2022-05-22,Chile,Algeria,3,2
+2022-05-23,Tunisia,Ivory Coast,2,1
+2022-05-24,Ghana,Costa Rica,1,2
+2022-05-24,Germany,Turkey,1,0
+2022-05-24,France,Mali,1,0
+2022-05-25,Serbia,Australia,2,3
+2022-05-26,Ivory Coast,Egypt,2,1
+2022-05-26,USA,Spain,0,1
+2022-05-27,Morocco,Poland,2,2
+2022-05-28,Nigeria,Slovakia,2,1
+2022-05-28,Portugal,Germany,2,1
+2022-05-28,Denmark,Turkey,2,2
+2022-05-29,Costa Rica,Netherlands,3,1
+2022-05-29,Mexico,Ecuador,1,5
+2022-05-29,Saudi Arabia,Wales,1,1
+2022-05-30,Iran,Ecuador,4,1
+2022-05-30,South Korea,Japan,0,3
+2022-06-02,South Korea,Cameroon,0,0
+2022-06-02,Ukraine,Poland,2,2
+2022-06-02,Brazil,Croatia,3,1
+2022-06-02,Costa Rica,England,0,4
+2022-06-03,Colombia,Austria,1,1
+2022-06-04,Wales,Egypt,3,2
+2022-06-04,Costa Rica,Ukraine,2,0
+2022-06-06,Uruguay,Belgium,3,1
+2022-06-06,Switzerland,Ukraine,2,1
+2022-06-06,Germany,South Korea,1,1
+2022-06-06,Turkey,Iran,0,4
+2022-06-07,Wales,Mexico,1,3
+2022-06-07,Mexico,Canada,2,1
+2022-06-08,Qatar,Canada,2,0
+2022-06-08,Canada,Iran,1,0
+2022-06-08,Japan,Austria,0,2
+2022-06-09,Iran,Mali,2,3
+2022-06-09,Italy,Wales,3,1
+2022-06-09,Germany,Uruguay,2,0
+2022-06-09,Algeria,Egypt,1,1
+2022-06-09,Peru,Ghana,2,0
+2022-06-10,Iraq,Japan,1,1
+2022-06-10,Brazil,South Korea,6,3
+2022-06-11,Netherlands,South Korea,0,3
+2022-06-11,Saudi Arabia,Wales,1,1
+2022-06-11,Portugal,Switzerland,2,1
+2022-06-12,Cameroon,Netherlands,1,4
+2022-06-13,Sweden,Ukraine,1,2
+2022-06-14,Ukraine,Saudi Arabia,2,2
+2022-06-14,Italy,South Korea,2,0
+2022-06-14,Turkey,Portugal,1,2
+2022-06-15,Ecuador,Ghana,0,2
+2022-06-16,Denmark,Germany,0,3
+2022-06-17,Serbia,Iraq,8,2
+2022-06-17,Mexico,Senegal,4,2
+2022-06-18,Mexico,Senegal,6,3
+2022-06-18,Iraq,Ghana,3,0
+2022-06-18,Saudi Arabia,Ghana,0,1
+2022-06-19,Croatia,Uruguay,1,1
+2022-06-19,Germany,Canada,0,1
+2022-06-20,Norway,Cameroon,5,1
+2022-06-22,South Korea,Tunisia,1,4
+2022-06-22,Senegal,Ghana,3,1
+2022-06-23,Peru,Sweden,0,4
+2022-06-23,Peru,Turkey,0,2
+2022-06-23,Canada,Egypt,1,2
+2022-06-24,Mexico,Costa Rica,2,0
+2022-06-25,Uruguay,Algeria,1,1
+2022-06-25,Mexico,Spain,0,3
+2022-06-25,Canada,Qatar,2,1
+2022-06-26,Spain,Netherlands,1,0
+2022-06-26,Iraq,Chile,0,2
+2022-06-28,Costa Rica,Wales,2,2
+2022-06-28,Morocco,Saudi Arabia,2,0
+2022-06-30,Italy,Argentina,1,2
+2022-07-01,Australia,Iran,1,1
+2022-07-01,Nigeria,Brazil,1,3
+2022-07-01,USA,Netherlands,0,2
+2022-07-02,Sweden,Nigeria,1,3
+2022-07-02,Switzerland,Australia,1,2
+2022-07-02,Mali,Brazil,0,3
+2022-07-02,Wales,Canada,4,2
+2022-07-04,Iran,Poland,0,2
+2022-07-04,Colombia,Brazil,0,2
+2022-07-05,Belgium,Switzerland,3,1
+2022-07-05,Netherlands,Spain,2,2
+2022-07-06,Ecuador,Denmark,0,2
+2022-07-06,Austria,Egypt,2,0
+2022-07-06,Denmark,USA,4,1
+2022-07-06,Iraq,Wales,0,0
+2022-07-06,Netherlands,Senegal,0,1
+2022-07-07,Canada,England,0,1
+2022-07-07,Nigeria,Italy,2,1
+2022-07-07,Saudi Arabia,Japan,2,4
+2022-07-07,Mali,South Korea,2,1
+2022-07-08,Iraq,Belgium,0,1
+2022-07-08,USA,Italy,0,4
+2022-07-08,Switzerland,Algeria,0,1
+2022-07-08,Denmark,Germany,1,2
+2022-07-08,Ivory Coast,Ecuador,1,1
+2022-07-08,Austria,Spain,0,1
+2022-07-09,South Korea,Colombia,0,2
+2022-07-11,Wales,Colombia,0,1
+2022-07-11,Iran,Canada,0,1
+2022-07-11,Saudi Arabia,Belgium,1,2
+2022-07-13,Uruguay,Iraq,3,3
+2022-07-14,England,Argentina,1,3
+2022-07-15,Croatia,Italy,1,1
+2022-07-15,Mali,Slovakia,1,0
+2022-07-16,Mexico,Belgium,0,2
+2022-07-16,Wales,Iraq,0,2
+2022-07-16,Saudi Arabia,France,0,2
+2022-07-18,Mexico,Algeria,3,2
+2022-07-18,Chile,Austria,1,2
+2022-07-18,Croatia,Italy,2,2
+2022-07-18,Japan,Croatia,1,1
+2022-07-19,Iraq,Germany,1,1
+2022-07-22,Argentina,Croatia,1,1
+2022-07-22,Saudi Arabia,England,2,1
+2022-07-23,Algeria,USA,2,2
+2022-07-23,Uruguay,South Korea,0,2
+2022-07-24,Morocco,Colombia,0,1
+2022-07-24,Colombia,Argentina,2,1
+2022-07-25,South Korea,Slovakia,3,3
+2022-07-26,Saudi Arabia,England,0,4
+2022-07-26,Costa Rica,Brazil,0,1
+2022-07-27,Argentina,Iran,3,0
+2022-07-28,Iran,Cameroon,3,0
+2022-07-29,Sweden,Senegal,1,2
+2022-07-30,Argentina,England,2,2
+2022-07-31,Nigeria,Ivory Coast,2,0
+2022-07-31,Ukraine,France,1,3
+2022-07-31,Ecuador,Sweden,1,3
+2022-08-01,Portugal,South Korea,6,2
+2022-08-01,Belgium,Cameroon,1,0
+2022-08-01,Germany,Argentina,5,2
+2022-08-01,France,Qatar,1,0
+2022-08-02,Iran,Senegal,1,2
+2022-08-02,USA,Brazil,1,0
+2022-08-03,Portugal,Tunisia,3,3
+2022-08-03,Austria,Mexico,4,0
+2022-08-03,Serbia,Italy,1,0
+2022-08-03,Senegal,Denmark,1,1
+2022-08-03,Wales,Poland,2,3
+2022-08-04,Sweden,Switzerland,1,0
+2022-08-05,Germany,Cameroon,1,0
+2022-08-05,Iraq,Austria,2,1
+2022-08-05,Mexico,England,1,4
+2022-08-06,Tunisia,Canada,1,4
+2022-08-06,Japan,Ecuador,1,0
+2022-08-06,Norway,Colombia,0,2
+2022-08-07,Serbia,Uruguay,2,1
+2022-08-07,Uruguay,Poland,0,0
+2022-08-08,Colombia,Belgium,1,2
+2022-08-08,Argentina,Costa Rica,4,0
+2022-08-09,Iran,Norway,2,1
+2022-08-10,Netherlands,Australia,1,1
+2022-08-11,Germany,Qatar,4,0
+2022-08-13,Japan,Portugal,1,4
+2022-08-13,Qatar,Denmark,1,3
+2022-08-14,Costa Rica,Serbia,1,0
+2022-08-14,Slovakia,Australia,0,4
+2022-08-14,Poland,Sweden,0,2
+2022-08-14,Chile,Belgium,1,1
+2022-08-14,Argentina,Senegal,3,2
+2022-08-15,Senegal,Turkey,0,0
+2022-08-15,Serbia,Japan,1,2
+2022-08-17,Nigeria,Italy,3,3
+2022-08-18,Ecuador,Croatia,2,3
+2022-08-19,Algeria,Croatia,0,2
+2022-08-19,Italy,Ecuador,4,2
+2022-08-19,Mexico,Morocco,1,0
+2022-08-20,England,Slovakia,3,1
+2022-08-20,Iraq,Chile,3,1
+2022-08-21,Mali,Brazil,1,2
+2022-08-21,Senegal,Italy,0,0
+2022-08-21,Norway,Wales,0,1
+2022-08-22,Turkey,Ecuador,0,2
+2022-08-22,Tunisia,Spain,1,3
+2022-08-24,France,Tunisia,1,2
+2022-08-25,Slovakia,Egypt,0,1
+2022-08-26,Serbia,Canada,3,3
+2022-08-26,Poland,Ukraine,4,0
+2022-08-26,USA,Portugal,4,2
+2022-08-28,Cameroon,Serbia,3,0
+2022-08-29,Canada,Ghana,1,1
+2022-08-29,Peru,Ecuador,2,0
+2022-08-29,Turkey,Mali,6,0
+2022-08-29,Costa Rica,Italy,0,1
+2022-08-29,Wales,Austria,2,2
+2022-08-31,Croatia,Australia,2,2
+2022-08-31,Saudi Arabia,Egypt,3,2
+2022-08-31,Serbia,Egypt,0,4
+2022-08-31,Wales,Costa Rica,4,2
+2022-09-02,Qatar,Saudi Arabia,0,5
+2022-09-03,Spain,Portugal,4,1
+2022-09-03,Slovakia,Denmark,0,1
+2022-09-05,Peru,Nigeria,3,2
+2022-09-05,Croatia,Australia,2,1
+2022-09-06,Algeria,Netherlands,1,3
+2022-09-07,Austria,Turkey,0,0
+2022-09-07,Austria,Saudi Arabia,1,1
+2022-09-08,Ukraine,Nigeria,3,2
+2022-09-08,Chile,Canada,4,2
+2022-09-08,Ghana,Iran,0,3
+2022-09-09,Turkey,Germany,1,3
+2022-09-10,Turkey,Slovakia,1,1
+2022-09-10,Uruguay,Portugal,3,3
+2022-09-11,Switzerland,England,0,1
+2022-09-11,Tunisia,Ghana,3,1
+2022-09-11,Algeria,Croatia,1,1
+2022-09-12,Iran,Costa Rica,2,2
+2022-09-12,Mali,Cameroon,2,1
+2022-09-13,Italy,Mali,1,0
+2022-09-13,Brazil,Iraq,1,1
+2022-09-13,Ivory Coast,Peru,1,1
+2022-09-13,Saudi Arabia,Croatia,2,0
+2022-09-14,Italy,Argentina,1,3
+2022-09-14,Wales,Spain,0,3
+2022-09-15,Slovakia,England,0,3
+2022-09-15,Iraq,England,0,0
+2022-09-16,Poland,Serbia,2,0
+2022-09-16,Serbia,Ghana,1,1
+2022-09-16,Norway,Slovakia,1,3
+2022-09-16,Mexico,Ivory Coast,3,1
+2022-09-17,Slovakia,Iran,1,0
+2022-09-17,Cameroon,USA,3,2
+2022-09-18,South Korea,Ivory Coast,3,1
+2022-09-18,Argentina,Poland,1,0
+2022-09-18,Japan,Ukraine,0,3
+2022-09-19,Croatia,Serbia,3,0
+2022-09-19,Spain,Egypt,3,0
+2022-09-19,USA,Costa Rica,5,2
+2022-09-20,Austria,Argentina,0,1
+2022-09-20,Croatia,Mexico,1,2
+2022-09-20,Ukraine,Uruguay,0,1
+2022-09-21,Iran,Croatia,1,2
+2022-09-21,USA,Ecuador,0,1
+2022-09-22,Nigeria,Ghana,4,0
+2022-09-22,Egypt,Peru,2,0
+2022-09-23,Australia,Canada,1,0
+2022-09-23,Wales,Austria,3,1
+2022-09-24,Tunisia,Croatia,2,1
+2022-09-25,Croatia,Canada,1,2
+2022-09-25,Colombia,Saudi Arabia,1,2
+2022-09-25,Cameroon,Algeria,3,1
+2022-09-26,Cameroon,Norway,1,3
+2022-09-26,Uruguay,Serbia,0,1
+2022-09-26,Netherlands,Ukraine,2,0
+2022-09-26,Spain,Sweden,3,2
+2022-09-26,Senegal,Japan,0,4
+2022-09-28,Qatar,Poland,0,0
+2022-09-28,Australia,Belgium,0,1
+2022-09-28,Tunisia,Spain,0,4
+2022-09-28,France,Australia,4,0
+2022-09-29,Croatia,Mexico,2,2
+2022-09-30,Japan,Costa Rica,3,2
+2022-10-01,Spain,Argentina,0,2
+2022-10-02,Denmark,Italy,1,6
+2022-10-03,Costa Rica,Chile,0,1
+2022-10-03,Egypt,Norway,2,1
+2022-10-04,USA,Saudi Arabia,3,3
+2022-10-04,Colombia,Poland,3,1
+2022-10-05,Brazil,Egypt,1,1
+2022-10-05,Iraq,Mexico,1,3
+2022-10-06,Serbia,Mali,1,0
+2022-10-06,Iran,Wales,2,3
+2022-10-06,Mali,Austria,0,1
+2022-10-08,Wales,England,1,2
+2022-10-08,Italy,Egypt,0,2
+2022-10-08,Tunisia,Serbia,2,0
+2022-10-08,Ghana,Egypt,3,1
+2022-10-09,Cameroon,Sweden,0,2
+2022-10-09,Tunisia,Poland,3,2
+2022-10-10,Ivory Coast,Uruguay,0,1
+2022-10-13,Spain,Sweden,5,0
+2022-10-13,Japan,Netherlands,0,2
+2022-10-14,Austria,Senegal,1,2
+2022-10-15,Spain,Qatar,3,1
+2022-10-15,Austria,Japan,2,2
+2022-10-15,Japan,Sweden,3,2
+2022-10-16,Algeria,Chile,1,3
+2022-10-16,Uruguay,South Korea,3,1
+2022-10-16,Denmark,Morocco,0,1
+2022-10-17,Portugal,Ukraine,2,1
+2022-10-17,Algeria,South Korea,0,0
+2022-10-18,Saudi Arabia,Japan,0,1
+2022-10-18,Morocco,Cameroon,2,0
+2022-10-18,Chile,Colombia,2,0
+2022-10-19,Morocco,Wales,2,4
+2022-10-20,Canada,Norway,1,1
+2022-10-20,England,Netherlands,1,5
+2022-10-20,Cameroon,Germany,3,0
+2022-10-21,Nigeria,Ukraine,1,0
+2022-10-22,Portugal,Senegal,3,2
+2022-10-22,Wales,Costa Rica,0,0
+2022-10-23,Netherlands,Peru,3,0
+2022-10-24,Mexico,Portugal,1,4
+2022-10-24,Denmark,Algeria,1,1
+2022-10-25,South Korea,Iraq,4,0
+2022-10-25,Peru,Qatar,2,4
+2022-10-25,Japan,Turkey,2,0
+2022-10-25,Ivory Coast,Nigeria,2,1
+2022-10-26,South Korea,Cameroon,2,2
+2022-10-26,Netherlands,Argentina,0,1
+2022-10-26,Canada,Nigeria,0,1
+2022-10-26,Argentina,Switzerland,2,1
+2022-10-27,France,Brazil,0,2
+2022-10-27,Germany,Serbia,6,0
+2022-10-28,Iran,Ghana,1,3
+2022-10-29,Denmark,Senegal,3,2
+2022-10-29,Chile,Norway,0,2
+2022-10-29,Mexico,Ukraine,1,1
+2022-11-01,Qatar,Australia,2,1
+2022-11-01,Ukraine,Mexico,2,2
+2022-11-01,Mexico,Serbia,2,2
+2022-11-01,Tunisia,Wales,0,0
+2022-11-03,Australia,Iran,0,1
+2022-11-03,Sweden,Peru,3,4
+2022-11-03,Turkey,Senegal,2,1
+2022-11-03,Netherlands,Senegal,1,0
+2022-11-04,Serbia,Chile,1,0
+2022-11-04,Iran,Ukraine,2,1
+2022-11-06,Denmark,Netherlands,2,1
+2022-11-06,Ghana,Algeria,0,2
+2022-11-07,Egypt,Ivory Coast,3,2
+2022-11-08,Senegal,Switzerland,1,3
+2022-11-08,Austria,Turkey,3,1
+2022-11-08,Nigeria,Ecuador,1,1
+2022-11-09,France,Denmark,4,2
+2022-11-09,Norway,Japan,1,0
+2022-11-10,Slovakia,Japan,1,3
+2022-11-11,Poland,Iran,0,2
+2022-11-11,Netherlands,Mexico,4,0
+2022-11-11,Mexico,Canada,1,0
+2022-11-12,Nigeria,Belgium,2,1
+2022-11-12,France,Spain,3,3
+2022-11-12,Ivory Coast,Norway,0,1
+2022-11-12,USA,Algeria,1,2
+2022-11-12,Spain,Portugal,0,2
+2022-11-12,Tunisia,Argentina,2,2
+2022-11-13,Nigeria,Denmark,2,1
+2022-11-13,Colombia,Italy,0,3
+2022-11-13,Chile,Colombia,1,4
+2022-11-13,Tunisia,South Korea,1,1
+2022-11-13,South Korea,Costa Rica,4,0
+2022-11-13,Ivory Coast,Nigeria,2,0
+2022-11-13,Ivory Coast,Japan,0,3
+2022-11-14,Turkey,England,1,1
+2022-11-15,Uruguay,Nigeria,1,1
+2022-11-15,Iran,Ecuador,0,0
+2022-11-15,Poland,Costa Rica,3,2
+2022-11-16,Mali,Turkey,1,0
+2022-11-17,Croatia,Nigeria,3,3
+2022-11-17,England,Algeria,3,1
+2022-11-20,Slovakia,Colombia,3,4
+2022-11-21,Mali,Germany,0,3
+2022-11-22,England,Costa Rica,3,1
+2022-11-23,Chile,Poland,3,2
+2022-11-23,Egypt,South Korea,2,6
+2022-11-23,Chile,Uruguay,2,1
+2022-11-24,Qatar,Australia,2,3
+2022-11-25,Turkey,Portugal,1,0
+2022-11-25,Portugal,Ecuador,2,0
+2022-11-26,South Korea,Ivory Coast,2,2
+2022-11-26,England,Denmark,5,0
+2022-11-27,Saudi Arabia,Canada,1,2
+2022-11-27,Poland,France,1,3
+2022-11-28,Ecuador,Qatar,2,1
+2022-11-28,England,Egypt,4,4
+2022-11-29,Belgium,Cameroon,4,0
+2022-11-30,Italy,Belgium,2,1
+2022-12-01,Cameroon,Slovakia,0,1
+2022-12-01,Ecuador,Ghana,3,1
+2022-12-03,Switzerland,Norway,3,1
+2022-12-04,Denmark,Mexico,4,1
+2022-12-05,Qatar,Ghana,0,1
+2022-12-05,England,Nigeria,2,2
+2022-12-06,Turkey,Wales,1,1
+2022-12-06,Ivory Coast,Iraq,4,1
+2022-12-07,South Korea,England,4,0
+2022-12-08,Algeria,Iran,1,2
+2022-12-08,Mexico,Switzerland,4,0
+2022-12-09,Mexico,Peru,2,2
+2022-12-11,South Korea,Mexico,1,1
+2022-12-11,Spain,South Korea,1,1
+2022-12-11,Costa Rica,Senegal,5,2
+2022-12-12,Qatar,Morocco,2,0
+2022-12-12,Wales,Saudi Arabia,2,2
+2022-12-12,Argentina,Poland,0,2
+2022-12-12,Iran,Ukraine,4,2
+2022-12-13,Qatar,Poland,0,4
+2022-12-14,Netherlands,Japan,1,1
+2022-12-14,Ivory Coast,Costa Rica,0,1
+2022-12-15,Nigeria,Turkey,1,0
+2022-12-15,Nigeria,Switzerland,3,4
+2022-12-15,Denmark,Colombia,1,2
+2022-12-16,Colombia,Senegal,5,1
+2022-12-16,Argentina,France,0,2
+2022-12-16,Serbia,Mali,1,0
+2022-12-19,Mexico,Slovakia,0,1
+2022-12-19,Spain,France,2,1
+2022-12-19,Ecuador,Peru,3,2
+2022-12-20,Japan,Ukraine,3,0
+2022-12-20,Qatar,Wales,3,2
+2022-12-21,Colombia,Norway,1,0
+2022-12-21,Nigeria,Denmark,1,1
+2022-12-21,Morocco,Canada,0,0
+2022-12-22,Argentina,England,3,3
+2022-12-22,Morocco,Ukraine,2,0
+2022-12-23,Japan,Qatar,3,1
+2022-12-23,Japan,Belgium,0,2
+2022-12-23,Uruguay,Denmark,1,2
+2022-12-24,Uruguay,Algeria,0,0
+2022-12-24,Germany,Peru,5,4
+2022-12-24,Uruguay,USA,3,1
+2022-12-27,Iran,Tunisia,0,0
+2022-12-27,Turkey,Italy,0,1
+2022-12-27,Austria,Poland,2,2
+2022-12-27,Morocco,South Korea,2,4
+2022-12-27,Ivory Coast,Serbia,2,0
+2022-12-29,Denmark,Peru,2,0
+2022-12-29,Ecuador,Egypt,1,2
+2022-12-29,Chile,France,1,2
+2022-12-29,Uruguay,Denmark,2,0
+2022-12-29,Japan,Serbia,2,1
+2022-12-29,Argentina,Ghana,0,0
+2022-12-31,Saudi Arabia,Ghana,3,2
+2022-12-31,Wales,Belgium,1,3
+2023-01-01,Japan,Iraq,3,0
+2023-01-01,Slovakia,Saudi Arabia,0,0
+2023-01-01,Slovakia,Qatar,1,1
+2023-01-02,Spain,Slovakia,1,0
+2023-01-02,Ghana,Slovakia,3,1
+2023-01-02,Tunisia,England,0,2
+2023-01-02,Germany,Costa Rica,2,4
+2023-01-02,Slovakia,Switzerland,1,2
+2023-01-03,Peru,Mexico,2,1
+2023-01-03,Tunisia,Mali,1,2
+2023-01-03,Peru,Senegal,0,2
+2023-01-05,Colombia,Spain,2,2
+2023-01-05,Argentina,Italy,2,2
+2023-01-05,Australia,Algeria,1,1
+2023-01-06,Mali,Switzerland,2,1
+2023-01-06,Netherlands,Ivory Coast,4,0
+2023-01-06,South Korea,Algeria,1,1
+2023-01-06,France,Austria,1,2
+2023-01-08,Chile,Croatia,1,5
+2023-01-08,Germany,Turkey,0,1
+2023-01-08,Poland,Japan,3,3
+2023-01-09,Germany,Costa Rica,3,1
+2023-01-10,Ecuador,Ghana,2,2
+2023-01-10,Saudi Arabia,Algeria,2,1
+2023-01-10,Saudi Arabia,Ukraine,0,2
+2023-01-11,Switzerland,Cameroon,2,1
+2023-01-11,Iraq,Serbia,1,2
+2023-01-13,Algeria,Brazil,1,3
+2023-01-13,Qatar,Nigeria,2,2
+2023-01-13,France,Ecuador,4,0
+2023-01-14,Colombia,Italy,2,0
+2023-01-14,Ecuador,Uruguay,0,2
+2023-01-14,Austria,Iran,4,0
+2023-01-14,Serbia,Chile,0,2
+2023-01-15,Turkey,Egypt,4,1
+2023-01-15,Slovakia,France,0,1
+2023-01-16,Morocco,Poland,1,4
+2023-01-16,Mali,Iraq,0,2
+2023-01-16,Poland,Ivory Coast,1,1
+2023-01-16,Sweden,Denmark,1,2
+2023-01-16,Australia,England,0,3
+2023-01-17,Denmark,Ivory Coast,2,1
+2023-01-18,England,Poland,3,0
+2023-01-18,Brazil,Iran,1,0
+2023-01-18,Ecuador,Netherlands,2,3
+2023-01-19,Mexico,Uruguay,1,2
+2023-01-19,Spain,Ghana,5,0
+2023-01-19,Austria,Norway,0,0
+2023-01-20,Ecuador,Mali,2,1
+2023-01-20,Spain,Saudi Arabia,4,0
+2023-01-21,Senegal,Norway,3,1
+2023-01-21,Algeria,South Korea,1,0
+2023-01-22,Saudi Arabia,Denmark,1,1
+2023-01-22,Slovakia,Ecuador,0,1
+2023-01-23,USA,Brazil,1,2
+2023-01-23,Mali,Croatia,0,1
+2023-01-23,Egypt,Chile,2,0
+2023-01-24,Argentina,Uruguay,1,1
+2023-01-24,Iran,Germany,0,1
+2023-01-24,Egypt,England,2,3
+2023-01-24,Ivory Coast,Nigeria,2,2
+2023-01-25,Uruguay,South Korea,2,2
+2023-01-26,Poland,Chile,2,2
+2023-01-26,South Korea,Qatar,1,0
+2023-01-26,Netherlands,Ecuador,3,0
+2023-01-27,Croatia,Mali,2,0
+2023-01-28,Iraq,Senegal,0,1
+2023-01-28,Portugal,Morocco,1,2
+2023-01-28,Peru,Chile,1,5
+2023-01-28,Wales,Algeria,1,2
+2023-01-29,Switzerland,Wales,2,1
+2023-01-30,Spain,Switzerland,2,1
+2023-01-30,Tunisia,Italy,1,3
+2023-01-31,Ecuador,Morocco,0,3
+2023-01-31,Costa Rica,Austria,0,1
+2023-01-31,France,Peru,4,0
+2023-01-31,Portugal,Iraq,4,1
+2023-02-01,Serbia,England,2,1
+2023-02-02,Chile,England,1,3
+2023-02-03,Portugal,South Korea,2,2
+2023-02-04,Ecuador,Colombia,2,4
+2023-02-04,Algeria,Switzerland,0,1
+2023-02-04,Saudi Arabia,Italy,0,6
+2023-02-05,Italy,Senegal,3,0
+2023-02-05,Peru,Uruguay,1,1
+2023-02-06,Spain,Ivory Coast,5,0
+2023-02-08,Portugal,Japan,1,1
+2023-02-09,Nigeria,USA,1,1
+2023-02-09,Austria,Serbia,3,2
+2023-02-09,Slovakia,Senegal,0,1
+2023-02-11,Peru,Portugal,2,1
+2023-02-11,Switzerland,England,1,6
+2023-02-11,Argentina,Saudi Arabia,2,0
+2023-02-11,Spain,Turkey,1,0
+2023-02-11,Chile,Ecuador,1,1
+2023-02-12,Poland,Colombia,1,1
+2023-02-12,Australia,Qatar,2,0
+2023-02-12,Qatar,Costa Rica,2,1
+2023-02-12,Colombia,Costa Rica,1,0
+2023-02-13,Netherlands,Colombia,2,2
+2023-02-13,Ivory Coast,Nigeria,3,0
+2023-02-13,Canada,Australia,2,3
+2023-02-13,Wales,England,1,4
+2023-02-14,USA,Ecuador,3,1
+2023-02-14,Switzerland,Poland,0,2
+2023-02-15,Portugal,Iraq,3,1
+2023-02-15,Mexico,Brazil,3,1
+2023-02-15,Egypt,Croatia,1,0
+2023-02-17,USA,Ukraine,2,3
+2023-02-17,Uruguay,Ecuador,0,1
+2023-02-18,France,Ghana,3,0
+2023-02-19,Iran,Austria,1,1
+2023-02-19,Japan,Colombia,2,3
+2023-02-20,Argentina,Nigeria,2,0
+2023-02-20,Colombia,Ukraine,0,1
+2023-02-21,Ivory Coast,Croatia,0,4
+2023-02-21,Mexico,Nigeria,0,7
+2023-02-21,Austria,Poland,1,1
+2023-02-22,Brazil,Iran,3,0
+2023-02-22,Australia,Chile,1,0
+2023-02-22,Nigeria,Mexico,1,2
+2023-02-22,Peru,Egypt,2,1
+2023-02-22,Portugal,Argentina,0,3
+2023-02-23,Morocco,Nigeria,4,0
+2023-02-23,Morocco,Croatia,1,1
+2023-02-23,Senegal,Brazil,1,4
+2023-02-24,Saudi Arabia,Chile,1,3
+2023-02-24,Croatia,Nigeria,5,2
+2023-02-25,Croatia,Italy,0,2
+2023-02-26,Japan,Ukraine,0,0
+2023-02-26,Denmark,Ukraine,2,2
+2023-02-27,Uruguay,Nigeria,2,0
+2023-02-27,Belgium,Senegal,3,3
+2023-02-28,South Korea,France,2,4
+2023-02-28,Australia,Ghana,6,0
+2023-02-28,Norway,Ukraine,1,1
+2023-02-28,Belgium,Serbia,0,1
+2023-03-01,Canada,Uruguay,1,4
+2023-03-01,Uruguay,Argentina,0,2
+2023-03-02,Brazil,Germany,4,1
+2023-03-02,Iraq,Slovakia,2,1
+2023-03-03,Australia,England,2,3
+2023-03-03,Wales,Switzerland,5,1
+2023-03-04,Australia,Ivory Coast,1,0
+2023-03-04,Norway,Denmark,1,1
+2023-03-04,Ecuador,Tunisia,2,2
+2023-03-05,Cameroon,Egypt,1,2
+2023-03-05,Mali,Poland,0,2
+2023-03-06,Egypt,Iran,2,1
+2023-03-06,Egypt,Portugal,0,2
+2023-03-06,Denmark,Switzerland,4,4
+2023-03-07,Ecuador,France,1,1
+2023-03-07,Cameroon,Mali,0,0
+2023-03-08,Turkey,Chile,2,0
+2023-03-08,Japan,Mali,1,1
+2023-03-09,Brazil,Algeria,3,1
+2023-03-09,Ukraine,Uruguay,1,1
+2023-03-09,Mali,Colombia,1,5
+2023-03-09,Costa Rica,Canada,1,1
+2023-03-10,Uruguay,Iran,1,1
+2023-03-10,Ivory Coast,Ecuador,2,3
+2023-03-10,Switzerland,Ivory Coast,1,1
+2023-03-12,Sweden,Algeria,1,1
+2023-03-12,Denmark,Senegal,1,4
+2023-03-12,Qatar,Switzerland,3,1
+2023-03-12,Tunisia,Portugal,4,3
+2023-03-13,Austria,Tunisia,2,1
+2023-03-13,Austria,USA,3,1
+2023-03-14,Croatia,Spain,0,2
+2023-03-14,Japan,Croatia,0,1
+2023-03-15,Slovakia,Netherlands,1,1
+2023-03-16,Belgium,Brazil,1,1
+2023-03-17,USA,Chile,2,3
+2023-03-17,Morocco,Italy,0,1
+2023-03-18,Brazil,Belgium,0,1
+2023-03-19,France,Iran,2,1
+2023-03-19,Australia,Belgium,2,2
+2023-03-19,Serbia,Qatar,2,1
+2023-03-19,USA,Iran,1,0
+2023-03-20,Iraq,Slovakia,2,1
+2023-03-22,Italy,Germany,2,0
+2023-03-22,Canada,Qatar,1,1
+2023-03-23,South Korea,Serbia,2,0
+2023-03-24,Italy,Sweden,0,0
+2023-03-24,Brazil,Ivory Coast,3,1
+2023-03-24,Germany,Ivory Coast,3,1
+2023-03-24,Iraq,France,1,2
+2023-03-24,Mexico,Senegal,0,2
+2023-03-24,Senegal,Egypt,3,1
+2023-03-25,Chile,Australia,2,2
+2023-03-25,Iran,Italy,1,2
+2023-03-25,Wales,Slovakia,1,2
+2023-03-25,Norway,Egypt,4,1
+2023-03-25,Canada,Morocco,4,0
+2023-03-26,Argentina,Iraq,2,3
+2023-03-26,Sweden,Senegal,1,2
+2023-03-26,Germany,USA,1,1
+2023-03-26,Chile,Norway,2,1
+2023-03-27,Norway,Ivory Coast,2,2
+2023-03-27,France,Belgium,1,2
+2023-03-27,Colombia,Austria,1,0
+2023-03-27,Australia,Italy,5,1
+2023-03-28,Portugal,Mali,0,1
+2023-03-28,Costa Rica,Spain,2,1
+2023-03-28,Austria,Mexico,4,3
+2023-03-29,Denmark,Germany,5,1
+2023-03-29,Spain,Austria,0,1
+2023-03-29,Qatar,Uruguay,0,2
+2023-03-29,Qatar,Japan,0,1
+2023-03-29,Spain,Saudi Arabia,3,1
+2023-03-29,Japan,Colombia,1,1
+2023-03-30,Canada,Mali,3,1
+2023-03-30,England,Brazil,1,3
+2023-03-30,Ukraine,Canada,0,3
+2023-03-30,Nigeria,Germany,0,2
+2023-03-31,Colombia,Qatar,2,2
+2023-03-31,Portugal,Cameroon,5,1
+2023-04-01,Netherlands,Belgium,2,1
+2023-04-01,Qatar,Chile,0,1
+2023-04-02,Italy,Wales,0,0
+2023-04-02,Mali,Qatar,4,3
+2023-04-02,Serbia,Algeria,3,3
+2023-04-02,Ghana,Wales,1,1
+2023-04-04,Brazil,France,5,1
+2023-04-04,Canada,USA,0,4
+2023-04-05,Argentina,France,0,1
+2023-04-05,Italy,Iran,1,0
+2023-04-06,Switzerland,USA,2,0
+2023-04-06,Croatia,Ecuador,1,2
+2023-04-07,Canada,Ivory Coast,1,2
+2023-04-08,Denmark,Wales,0,0
+2023-04-08,Spain,Peru,8,0
+2023-04-09,Netherlands,Slovakia,0,2
+2023-04-09,Poland,Croatia,0,2
+2023-04-10,Japan,Mexico,3,0
+2023-04-10,Costa Rica,Colombia,2,1
+2023-04-10,Italy,Nigeria,6,1
+2023-04-10,Denmark,Peru,1,1
+2023-04-10,Iran,Colombia,1,4
+2023-04-11,Iran,Uruguay,1,2
+2023-04-12,Brazil,Cameroon,2,1
+2023-04-12,Slovakia,Ghana,0,1
+2023-04-13,Wales,Italy,0,2
+2023-04-13,Mali,Sweden,3,1
+2023-04-13,Mexico,Spain,0,2
+2023-04-14,Australia,Cameroon,1,1
+2023-04-15,Morocco,Serbia,1,2
+2023-04-16,Australia,Argentina,2,6
+2023-04-16,Brazil,Portugal,6,1
+2023-04-17,Morocco,Canada,0,2
+2023-04-17,Colombia,Ghana,1,1
+2023-04-17,Nigeria,USA,1,1
+2023-04-18,Japan,Chile,0,1
+2023-04-18,Costa Rica,Italy,1,5
+2023-04-19,Norway,Morocco,2,2
+2023-04-19,Nigeria,Saudi Arabia,0,2
+2023-04-20,Turkey,Japan,0,0
+2023-04-20,Mexico,Nigeria,0,1
+2023-04-21,Ecuador,USA,4,3
+2023-04-21,Ukraine,Japan,0,2
+2023-04-21,Senegal,Denmark,0,0
+2023-04-21,Belgium,Canada,3,2
+2023-04-22,Brazil,England,0,1
+2023-04-22,France,Brazil,1,2
+2023-04-23,Canada,Colombia,2,1
+2023-04-23,Germany,Iraq,2,0
+2023-04-24,Croatia,Turkey,4,1
+2023-04-24,Austria,Tunisia,0,0
+2023-04-25,Iran,Austria,1,1
+2023-04-27,Spain,Ukraine,2,1
+2023-04-28,Italy,Uruguay,2,3
+2023-04-28,South Korea,Uruguay,1,0
+2023-04-28,Denmark,Senegal,1,2
+2023-04-29,Croatia,Austria,1,0
+2023-04-29,Wales,Morocco,3,1
+2023-04-29,Iraq,Argentina,4,1
+2023-04-30,Poland,Slovakia,1,1
+2023-05-01,Ukraine,Turkey,1,2
+2023-05-01,Cameroon,Saudi Arabia,2,3
+2023-05-01,Croatia,Slovakia,3,2
+2023-05-01,Peru,Iraq,1,0
+2023-05-01,Egypt,Iran,0,0
+2023-05-02,Italy,Mexico,3,1
+2023-05-02,Ukraine,Wales,5,1
+2023-05-02,Norway,France,0,3
+2023-05-03,Portugal,Ukraine,3,1
+2023-05-03,South Korea,Poland,2,0
+2023-05-03,Brazil,Uruguay,0,0
+2023-05-03,Tunisia,Ecuador,0,3
+2023-05-03,Belgium,Chile,2,1
+2023-05-03,Croatia,Qatar,3,0
+2023-05-03,Wales,Austria,1,1
+2023-05-04,Costa Rica,USA,1,0
+2023-05-04,Croatia,Ghana,2,1
+2023-05-04,Mali,Tunisia,1,2
+2023-05-05,Austria,Ivory Coast,0,2
+2023-05-05,Mali,Costa Rica,0,1
+2023-05-05,Belgium,Switzerland,0,2
+2023-05-06,Slovakia,France,1,2
+2023-05-06,Ghana,Wales,2,2
+2023-05-08,Germany,Cameroon,3,2
+2023-05-08,Canada,Brazil,1,1
+2023-05-08,Switzerland,Tunisia,2,0
+2023-05-10,Denmark,Saudi Arabia,5,1
+2023-05-10,Italy,Morocco,3,1
+2023-05-10,Morocco,Japan,0,2
+2023-05-10,South Korea,Mali,2,0
+2023-05-11,Portugal,Turkey,0,2
+2023-05-11,Uruguay,Canada,2,0
+2023-05-11,Costa Rica,USA,1,3
+2023-05-12,Algeria,Ukraine,2,2
+2023-05-12,Ghana,Norway,0,2
+2023-05-12,Cameroon,Costa Rica,0,2
+2023-05-12,Senegal,Canada,1,0
+2023-05-12,England,Serbia,1,3
+2023-05-13,Turkey,Belgium,2,1
+2023-05-13,Croatia,Egypt,0,1
+2023-05-13,Ecuador,France,0,3
+2023-05-14,Germany,Portugal,2,0
+2023-05-14,Croatia,South Korea,4,0
+2023-05-15,Ghana,Italy,1,0
+2023-05-15,Costa Rica,Iran,1,0
+2023-05-17,Mali,Saudi Arabia,1,0
+2023-05-17,Tunisia,Australia,2,3
+2023-05-18,Colombia,Turkey,0,4
+2023-05-18,Nigeria,Senegal,1,4
+2023-05-18,Mali,Ivory Coast,1,2
+2023-05-19,Turkey,Iraq,0,0
+2023-05-20,Peru,Mexico,0,1
+2023-05-20,Belgium,Japan,2,1
+2023-05-20,Denmark,Croatia,2,5
+2023-05-20,Argentina,France,0,0
+2023-05-21,Uruguay,Mali,2,2
+2023-05-23,Denmark,Mali,2,0
+2023-05-23,Algeria,Chile,2,3
+2023-05-23,Egypt,Algeria,1,2
+2023-05-23,Ghana,Canada,2,2
+2023-05-23,Iraq,Wales,2,5
+2023-05-24,Saudi Arabia,Mexico,0,2
+2023-05-24,Denmark,Norway,2,1
+2023-05-24,Argentina,England,1,0
+2023-05-25,Saudi Arabia,Egypt,1,0
+2023-05-25,Algeria,Ghana,1,2
+2023-05-26,Switzerland,Costa Rica,1,1
+2023-05-26,USA,Austria,1,0
+2023-05-26,Mali,Spain,0,1
+2023-05-26,Ghana,Germany,3,2
+2023-05-27,Nigeria,France,0,3
+2023-05-28,Argentina,Iraq,2,1
+2023-05-30,England,Wales,0,1
+2023-05-30,Denmark,Senegal,1,0
+2023-05-30,France,Colombia,2,1
+2023-05-30,Tunisia,France,0,1
+2023-05-31,Ivory Coast,Colombia,3,2
+2023-06-01,Germany,South Korea,2,3
+2023-06-01,Saudi Arabia,Portugal,0,2
+2023-06-01,Iran,Ecuador,2,2
+2023-06-02,Senegal,Norway,2,2
+2023-06-03,Switzerland,England,1,3
+2023-06-03,Denmark,Portugal,0,1
+2023-06-04,Cameroon,Switzerland,0,3
+2023-06-06,Norway,Nigeria,0,1
+2023-06-07,Netherlands,Tunisia,1,0
+2023-06-07,Senegal,Japan,2,1
+2023-06-08,Costa Rica,Serbia,0,2
+2023-06-08,Poland,Mexico,1,3
+2023-06-08,Egypt,USA,0,5
+2023-06-09,Mali,Australia,2,3
+2023-06-09,Switzerland,Belgium,1,3
+2023-06-10,Uruguay,Peru,4,2
+2023-06-10,France,Uruguay,4,0
+2023-06-10,Peru,Ecuador,2,0
+2023-06-10,England,Mexico,0,2
+2023-06-10,Argentina,Tunisia,2,0
+2023-06-10,Netherlands,Croatia,2,1
+2023-06-10,Denmark,Brazil,2,1
+2023-06-10,Spain,Norway,4,0
+2023-06-11,Slovakia,South Korea,1,3
+2023-06-11,Australia,Morocco,2,3
+2023-06-12,Ghana,Denmark,1,2
+2023-06-12,Costa Rica,Wales,4,1
+2023-06-13,Switzerland,Turkey,0,2
+2023-06-13,Poland,USA,0,1
+2023-06-14,Austria,Turkey,0,0
+2023-06-15,Ukraine,Spain,0,2
+2023-06-15,Slovakia,Italy,0,2
+2023-06-15,Tunisia,Ghana,2,3
+2023-06-15,Japan,Croatia,1,0
+2023-06-16,Cameroon,Egypt,1,2
+2023-06-17,Canada,Uruguay,4,0
+2023-06-17,Iraq,Tunisia,3,6
+2023-06-17,Peru,Algeria,0,1
+2023-06-17,Spain,Switzerland,2,1
+2023-06-18,Qatar,Algeria,0,4
+2023-06-18,Norway,Germany,2,0
+2023-06-18,Sweden,USA,1,0
+2023-06-18,Algeria,Ivory Coast,4,2
+2023-06-19,France,Brazil,2,1
+2023-06-20,Portugal,Switzerland,2,0
+2023-06-21,Nigeria,Belgium,1,3
+2023-06-21,Uruguay,Japan,2,1
+2023-06-22,Ukraine,Argentina,0,2
+2023-06-22,Qatar,Austria,0,1
+2023-06-22,Uruguay,Portugal,1,2
+2023-06-23,South Korea,Belgium,1,2
+2023-06-24,USA,South Korea,1,1
+2023-06-25,Belgium,Turkey,2,0
+2023-06-25,Chile,Japan,0,2
+2023-06-26,Canada,Belgium,2,2
+2023-06-26,Saudi Arabia,Ecuador,2,2
+2023-06-26,Norway,Sweden,0,1
+2023-06-27,Qatar,Uruguay,0,2
+2023-06-27,Algeria,Brazil,1,3
+2023-06-27,Germany,Norway,4,3
+2023-06-27,Ecuador,Brazil,0,1
+2023-06-29,Austria,Qatar,1,1
+2023-06-29,Portugal,Norway,1,0
+2023-06-29,Japan,South Korea,2,2
+2023-06-30,France,Saudi Arabia,3,1
+2023-06-30,Portugal,Norway,2,1
+2023-06-30,Spain,Ukraine,1,0
+2023-06-30,Nigeria,Ecuador,2,0
+2023-07-01,Algeria,Austria,0,1
+2023-07-01,Germany,Uruguay,5,4
+2023-07-01,Germany,Norway,2,0
+2023-07-01,England,Norway,5,2
+2023-07-03,Qatar,Croatia,0,2
+2023-07-03,Iran,Norway,0,0
+2023-07-04,Argentina,Mexico,1,1
+2023-07-04,Mali,Norway,1,1
+2023-07-05,Iran,Mexico,0,2
+2023-07-05,France,Australia,3,2
+2023-07-05,Morocco,Mali,1,1
+2023-07-06,Costa Rica,Chile,2,2
+2023-07-07,Austria,Mali,2,0
+2023-07-07,Ecuador,Poland,1,4
+2023-07-08,Qatar,Mali,1,2
+2023-07-08,Wales,Mexico,4,1
+2023-07-09,Egypt,Iraq,1,0
+2023-07-10,Colombia,Croatia,0,2
+2023-07-11,Colombia,Iraq,4,1
+2023-07-11,Portugal,Iran,1,0
+2023-07-13,Portugal,Canada,2,0
+2023-07-13,Morocco,Turkey,2,2
+2023-07-13,Poland,Saudi Arabia,6,1
+2023-07-13,Iraq,Morocco,4,3
+2023-07-14,Peru,Wales,3,3
+2023-07-14,Mali,Denmark,1,2
+2023-07-14,Belgium,Ivory Coast,4,1
+2023-07-15,Wales,Ecuador,0,1
+2023-07-15,Saudi Arabia,England,0,0
+2023-07-15,Turkey,Denmark,0,1
+2023-07-15,Saudi Arabia,Italy,0,2
+2023-07-15,Mali,Saudi Arabia,3,2
+2023-07-16,Slovakia,Tunisia,2,1
+2023-07-17,Italy,Belgium,3,1
+2023-07-18,Switzerland,Ecuador,0,3
+2023-07-18,Switzerland,Tunisia,2,1
+2023-07-18,Japan,Wales,2,2
+2023-07-21,Peru,Uruguay,1,0
+2023-07-22,Qatar,Denmark,1,1
+2023-07-23,Poland,Chile,0,1
+2023-07-23,Cameroon,Egypt,0,4
+2023-07-23,USA,Italy,3,2
+2023-07-24,Serbia,Argentina,1,3
+2023-07-24,Sweden,Saudi Arabia,2,0
+2023-07-25,Saudi Arabia,Brazil,0,1
+2023-07-26,Nigeria,Brazil,0,4
+2023-07-28,Italy,Poland,1,1
+2023-07-28,Germany,Qatar,2,0
+2023-07-28,Austria,Germany,1,1
+2023-07-29,Ecuador,Norway,1,3
+2023-07-29,Algeria,Peru,2,0
+2023-07-29,Australia,Belgium,2,3
+2023-07-29,Brazil,Uruguay,4,0
+2023-07-30,Peru,Germany,1,0
+2023-07-30,Brazil,Poland,2,2
+2023-07-30,Belgium,Norway,2,0
+2023-07-31,USA,Japan,1,2
+2023-07-31,Algeria,Ghana,1,1
+2023-08-01,Sweden,Cameroon,4,0
+2023-08-01,Netherlands,Wales,5,0
+2023-08-02,Netherlands,Sweden,3,0
+2023-08-02,Colombia,Slovakia,0,2
+2023-08-02,Saudi Arabia,Iran,3,1
+2023-08-03,Australia,England,0,0
+2023-08-03,Mexico,Peru,2,2
+2023-08-03,Switzerland,Cameroon,2,1
+2023-08-03,Egypt,Canada,1,1
+2023-08-04,Germany,Serbia,1,0
+2023-08-05,Peru,Spain,1,1
+2023-08-05,Denmark,Portugal,1,1
+2023-08-05,Egypt,Argentina,1,3
+2023-08-05,Iran,Egypt,1,2
+2023-08-05,Morocco,Iraq,0,0
+2023-08-06,Tunisia,Peru,2,2
+2023-08-06,Canada,Poland,2,1
+2023-08-06,South Korea,Peru,1,3
+2023-08-06,Sweden,Tunisia,1,4
+2023-08-07,Saudi Arabia,Chile,3,3
+2023-08-07,Serbia,Costa Rica,3,1
+2023-08-08,Mexico,Algeria,1,1
+2023-08-08,Denmark,Cameroon,4,0
+2023-08-08,Cameroon,Norway,2,2
+2023-08-09,Sweden,Wales,4,0
+2023-08-10,Ghana,Ivory Coast,1,1
+2023-08-11,Ukraine,Wales,0,0
+2023-08-11,Ecuador,Uruguay,1,3
+2023-08-11,Mali,Mexico,2,3
+2023-08-13,Wales,Ecuador,1,3
+2023-08-13,Tunisia,England,1,4
+2023-08-13,Spain,Cameroon,6,1
+2023-08-13,Canada,Egypt,0,1
+2023-08-14,Mali,Turkey,2,3
+2023-08-14,Ivory Coast,Slovakia,0,4
+2023-08-14,Ukraine,Senegal,3,0
+2023-08-14,France,USA,5,2
+2023-08-15,Peru,Mali,1,3
+2023-08-16,Qatar,England,0,3
+2023-08-17,Sweden,South Korea,0,0
+2023-08-17,USA,Spain,1,1
+2023-08-17,Iraq,Chile,3,3
+2023-08-18,Costa Rica,Argentina,1,1
+2023-08-18,Algeria,Mali,3,0
+2023-08-19,South Korea,Iran,1,1
+2023-08-19,Costa Rica,Japan,0,0
+2023-08-19,England,Ivory Coast,5,0
+2023-08-19,Argentina,Japan,2,3
+2023-08-20,Portugal,Wales,0,0
+2023-08-21,Germany,France,0,3
+2023-08-21,Wales,Ghana,3,2
+2023-08-22,Portugal,Japan,2,3
+2023-08-23,Colombia,USA,2,1
+2023-08-23,Qatar,France,1,1
+2023-08-24,Turkey,Portugal,1,1
+2023-08-24,USA,Argentina,0,1
+2023-08-24,Cameroon,Colombia,1,6
+2023-08-24,Egypt,Japan,1,2
+2023-08-25,Canada,Poland,3,4
+2023-08-25,Cameroon,Poland,3,3
+2023-08-25,Peru,Serbia,1,1
+2023-08-26,Ukraine,Ivory Coast,1,2
+2023-08-26,Canada,Cameroon,0,0
+2023-08-27,Nigeria,Colombia,0,3
+2023-08-27,Costa Rica,Qatar,2,0
+2023-08-27,Spain,Wales,4,0
+2023-08-27,Mali,Canada,2,3
+2023-08-29,England,Canada,1,0
+2023-08-30,Slovakia,Cameroon,1,3
+2023-08-30,Ivory Coast,Chile,2,3
+2023-08-31,England,Australia,3,1
+2023-08-31,Peru,Ecuador,2,1
+2023-08-31,Germany,Sweden,2,0
+2023-09-01,Cameroon,Tunisia,1,2
+2023-09-01,Austria,Algeria,1,2
+2023-09-02,Ghana,Costa Rica,2,0
+2023-09-02,Algeria,England,1,1
+2023-09-03,Colombia,Sweden,2,2
+2023-09-03,Slovakia,Australia,1,1
+2023-09-03,Japan,Denmark,0,1
+2023-09-03,Cameroon,Mexico,2,2
+2023-09-04,Turkey,Mexico,3,1
+2023-09-04,Senegal,Brazil,0,1
+2023-09-04,USA,Serbia,2,1
+2023-09-05,Algeria,Ecuador,1,1
+2023-09-05,Switzerland,Japan,1,0
+2023-09-06,South Korea,Iraq,0,2
+2023-09-06,Mali,Australia,4,0
+2023-09-06,Costa Rica,South Korea,0,2
+2023-09-07,Algeria,Ukraine,2,0
+2023-09-07,Ukraine,Cameroon,0,1
+2023-09-08,Uruguay,Peru,1,0
+2023-09-08,Algeria,Argentina,1,5
+2023-09-08,Senegal,Argentina,2,2
+2023-09-08,Serbia,Ukraine,3,1
+2023-09-10,Italy,Senegal,0,0
+2023-09-10,Colombia,Turkey,3,0
+2023-09-11,Germany,Portugal,2,0
+2023-09-11,Mexico,Ecuador,0,3
+2023-09-11,Ghana,South Korea,4,5
+2023-09-12,Spain,Costa Rica,5,1
+2023-09-12,Croatia,Qatar,4,1
+2023-09-13,Austria,Brazil,1,2
+2023-09-14,Qatar,Tunisia,2,2
+2023-09-15,Denmark,USA,1,1
+2023-09-15,Austria,Turkey,4,6
+2023-09-16,Nigeria,Japan,1,2
+2023-09-17,Iraq,Egypt,3,2
+2023-09-17,Costa Rica,Sweden,2,4
+2023-09-18,Costa Rica,Tunisia,1,1
+2023-09-18,Algeria,Spain,2,0
+2023-09-19,Serbia,Ukraine,1,2
+2023-09-19,Algeria,Chile,1,7
+2023-09-20,Serbia,Uruguay,3,1
+2023-09-20,Saudi Arabia,Netherlands,0,1
+2023-09-21,Croatia,Iraq,2,2
+2023-09-22,Mexico,England,1,1
+2023-09-22,Iraq,Mexico,2,0
+2023-09-22,Portugal,Austria,2,0
+2023-09-22,Ukraine,Australia,0,3
+2023-09-23,Chile,France,0,1
+2023-09-24,Costa Rica,Cameroon,3,4
+2023-09-25,Argentina,Germany,1,1
+2023-09-26,Nigeria,Australia,2,1
+2023-09-26,Austria,Denmark,2,2
+2023-09-27,England,Iraq,3,0
+2023-09-27,Netherlands,Chile,2,2
+2023-09-27,Saudi Arabia,Cameroon,4,0
+2023-09-28,Morocco,Sweden,2,1
+2023-09-28,Italy,Tunisia,2,0
+2023-09-28,Iraq,Denmark,2,2
+2023-09-29,Slovakia,Ukraine,2,3
+2023-09-29,Colombia,Japan,2,1
+2023-09-30,Ecuador,Mexico,3,2
+2023-10-01,Australia,Nigeria,2,1
+2023-10-01,Italy,Slovakia,3,1
+2023-10-01,USA,Australia,1,0
+2023-10-01,Wales,Switzerland,0,2
+2023-10-02,Australia,Iraq,2,1
+2023-10-02,Peru,Tunisia,1,2
+2023-10-02,Colombia,Saudi Arabia,4,1
+2023-10-02,Costa Rica,Algeria,1,0
+2023-10-03,Uruguay,Sweden,2,0
+2023-10-03,France,England,2,2
+2023-10-04,Peru,England,1,1
+2023-10-04,Ukraine,Chile,1,1
+2023-10-04,Costa Rica,Denmark,0,3
+2023-10-06,USA,Australia,1,0
+2023-10-06,Saudi Arabia,Canada,0,3
+2023-10-06,Tunisia,Sweden,2,3
+2023-10-06,Belgium,Australia,1,1
+2023-10-06,Spain,Qatar,2,0
+2023-10-07,Tunisia,South Korea,4,3
+2023-10-07,Senegal,Mali,4,0
+2023-10-07,Germany,England,1,1
+2023-10-08,Denmark,Spain,3,0
+2023-10-08,Iran,USA,0,2
+2023-10-08,France,Senegal,3,1
+2023-10-08,Poland,Qatar,2,0
+2023-10-08,Egypt,Iraq,1,1
+2023-10-09,Costa Rica,Denmark,0,0
+2023-10-09,Algeria,Iraq,1,3
+2023-10-09,Spain,Morocco,0,4
+2023-10-09,Chile,Italy,0,2
+2023-10-09,Australia,England,0,1
+2023-10-10,Iran,Austria,0,1
+2023-10-11,South Korea,Algeria,2,1
+2023-10-11,Mali,Uruguay,3,1
+2023-10-11,France,Nigeria,2,0
+2023-10-12,Costa Rica,Peru,1,1
+2023-10-13,Netherlands,Italy,0,4
+2023-10-14,Wales,Austria,3,2
+2023-10-14,Uruguay,Japan,2,1
+2023-10-14,Germany,France,0,1
+2023-10-15,Ecuador,France,2,5
+2023-10-16,England,Peru,3,0
+2023-10-16,Chile,Slovakia,3,0
+2023-10-16,Belgium,South Korea,3,1
+2023-10-17,Ivory Coast,Tunisia,0,0
+2023-10-17,Wales,Australia,3,1
+2023-10-19,Ghana,Croatia,2,2
+2023-10-20,Chile,Qatar,3,0
+2023-10-20,Italy,Ecuador,5,0
+2023-10-20,Morocco,Chile,2,2
+2023-10-21,Netherlands,Australia,2,2
+2023-10-21,Cameroon,Wales,5,2
+2023-10-22,Ghana,Nigeria,1,6
+2023-10-22,Qatar,Ghana,5,4
+2023-10-23,Poland,France,1,0
+2023-10-23,Algeria,Portugal,2,1
+2023-10-23,Poland,Australia,1,0
+2023-10-24,Denmark,Tunisia,3,2
+2023-10-24,Tunisia,Germany,0,3
+2023-10-25,Norway,Egypt,2,0
+2023-10-27,Algeria,South Korea,1,3
+2023-10-27,Ghana,Nigeria,1,1
+2023-10-27,Morocco,Germany,1,1
+2023-10-28,Uruguay,Japan,1,3
+2023-10-28,Switzerland,Algeria,0,2
+2023-10-28,Serbia,Belgium,1,0
+2023-10-28,Australia,Nigeria,1,0
+2023-10-28,Canada,Saudi Arabia,4,2
+2023-10-28,Algeria,Iran,2,3
+2023-10-30,Italy,Ivory Coast,3,2
+2023-10-31,Norway,Croatia,1,1
+2023-11-01,Sweden,Ecuador,2,2
+2023-11-01,Brazil,Portugal,1,1
+2023-11-01,Iraq,Slovakia,2,0
+2023-11-01,Cameroon,Japan,2,1
+2023-11-01,Costa Rica,Belgium,1,1
+2023-11-01,Wales,Uruguay,0,2
+2023-11-02,Chile,Peru,3,1
+2023-11-03,Poland,Switzerland,3,2
+2023-11-04,Norway,Algeria,1,3
+2023-11-06,Germany,Uruguay,1,1
+2023-11-06,Tunisia,Sweden,2,2
+2023-11-06,Austria,Serbia,3,0
+2023-11-06,Poland,South Korea,1,0
+2023-11-07,Brazil,Ecuador,1,0
+2023-11-07,Denmark,Ukraine,1,2
+2023-11-08,France,Poland,4,1
+2023-11-08,Denmark,Ivory Coast,1,0
+2023-11-08,Spain,Italy,0,2
+2023-11-09,France,Croatia,1,4
+2023-11-09,Denmark,Mali,2,3
+2023-11-10,France,Iran,1,1
+2023-11-11,Austria,Australia,1,0
+2023-11-11,Japan,Croatia,2,0
+2023-11-11,Morocco,Ivory Coast,1,2
+2023-11-12,Mali,USA,3,2
+2023-11-12,Spain,Wales,1,2
+2023-11-13,Slovakia,Costa Rica,1,0
+2023-11-13,Slovakia,South Korea,2,3
+2023-11-13,Algeria,Austria,3,4
+2023-11-14,Japan,Algeria,3,2
+2023-11-14,Denmark,Brazil,0,3
+2023-11-14,England,Uruguay,0,0
+2023-11-15,Tunisia,Mexico,2,2
+2023-11-15,Japan,Ukraine,1,0
+2023-11-16,Germany,Uruguay,5,1
+2023-11-16,Norway,England,1,3
+2023-11-16,Qatar,Wales,1,1
+2023-11-16,England,Denmark,2,1
+2023-11-17,Cameroon,Switzerland,0,2
+2023-11-18,USA,Costa Rica,3,2
+2023-11-18,Costa Rica,Turkey,2,4
+2023-11-18,Ivory Coast,Uruguay,0,1
+2023-11-18,Tunisia,Austria,0,1
+2023-11-19,Austria,Saudi Arabia,0,1
+2023-11-19,Algeria,USA,1,2
+2023-11-19,South Korea,Denmark,1,1
+2023-11-19,Ivory Coast,Japan,1,3
+2023-11-20,Canada,Germany,1,1
+2023-11-20,Germany,Denmark,1,0
+2023-11-21,Poland,Ecuador,3,2
+2023-11-21,USA,Saudi Arabia,1,0
+2023-11-21,Norway,Algeria,5,2
+2023-11-21,Australia,France,0,0
+2023-11-22,Sweden,South Korea,3,0
+2023-11-23,Denmark,Colombia,3,1
+2023-11-23,Norway,Iran,5,0
+2023-11-23,Colombia,Peru,3,3
+2023-11-24,Chile,Morocco,0,3
+2023-11-24,Peru,Iran,1,1
+2023-11-24,Turkey,Italy,2,3
+2023-11-25,Austria,Saudi Arabia,1,0
+2023-11-25,England,Germany,0,0
+2023-11-25,Denmark,Wales,0,1
+2023-11-26,Ecuador,Iran,1,3
+2023-11-26,England,Tunisia,4,0
+2023-11-27,Denmark,Turkey,2,1
+2023-11-27,Argentina,Norway,4,0
+2023-11-28,USA,England,1,2
+2023-11-29,Chile,Qatar,1,2
+2023-11-30,Canada,Egypt,3,3
+2023-12-01,Australia,Colombia,1,2
+2023-12-01,Croatia,Senegal,2,2
+2023-12-01,Wales,Australia,0,3
+2023-12-02,Canada,Brazil,0,3
+2023-12-02,France,Peru,3,1
+2023-12-02,South Korea,Wales,4,2
+2023-12-03,Ecuador,Serbia,1,2
+2023-12-03,Ecuador,Austria,0,0
+2023-12-03,Ghana,Switzerland,0,4
+2023-12-03,Denmark,USA,1,2
+2023-12-04,USA,Senegal,2,0
+2023-12-05,South Korea,Ghana,2,1
+2023-12-05,Italy,Nigeria,3,4
+2023-12-06,Saudi Arabia,Qatar,1,0
+2023-12-06,Sweden,Peru,0,2
+2023-12-06,Costa Rica,Colombia,1,1
+2023-12-06,Slovakia,Senegal,0,3
+2023-12-07,Saudi Arabia,Japan,0,1
+2023-12-07,Morocco,Saudi Arabia,1,0
+2023-12-07,Japan,Saudi Arabia,0,1
+2023-12-07,Cameroon,Saudi Arabia,1,1
+2023-12-08,Colombia,Croatia,2,0
+2023-12-08,Saudi Arabia,Colombia,0,3
+2023-12-08,Cameroon,Tunisia,0,1
+2023-12-08,Ecuador,Senegal,0,4
+2023-12-09,France,Croatia,1,0
+2023-12-10,Slovakia,Italy,0,3
+2023-12-10,Norway,Ecuador,3,1
+2023-12-10,Egypt,Saudi Arabia,2,2
+2023-12-11,Slovakia,Japan,1,4
+2023-12-11,Saudi Arabia,Iran,0,2
+2023-12-12,Ghana,Argentina,0,1
+2023-12-12,Poland,USA,3,2
+2023-12-13,Peru,Iraq,0,0
+2023-12-13,Tunisia,Germany,2,1
+2023-12-15,South Korea,Croatia,0,1
+2023-12-16,Saudi Arabia,Egypt,2,1
+2023-12-17,USA,Ecuador,0,0
+2023-12-17,Portugal,Ivory Coast,3,2
+2023-12-18,Qatar,Ukraine,1,3
+2023-12-18,Brazil,France,0,2
+2023-12-19,Brazil,Turkey,3,1
+2023-12-20,Saudi Arabia,Denmark,1,3
+2023-12-20,Austria,Croatia,0,2
+2023-12-20,Mali,Mexico,1,0
+2023-12-21,Australia,Wales,0,1
+2023-12-21,USA,Netherlands,2,4
+2023-12-21,Nigeria,Mexico,4,3
+2023-12-22,Argentina,Peru,1,2
+2023-12-23,Belgium,Austria,1,2
+2023-12-24,Ecuador,Iraq,2,1
+2023-12-26,Belgium,Ivory Coast,2,0
+2023-12-27,Serbia,Mexico,1,1
+2023-12-27,Slovakia,Chile,0,2
+2023-12-28,Ivory Coast,Uruguay,1,0
+2023-12-29,Egypt,Austria,1,0
+2023-12-30,Qatar,Switzerland,0,0
+2023-12-30,Mexico,Portugal,2,2
+2023-12-31,Norway,Australia,2,1
+2024-01-01,Ivory Coast,Ukraine,2,3
+2024-01-02,Slovakia,Mali,1,2
+2024-01-03,Costa Rica,Germany,4,2
+2024-01-03,Denmark,Portugal,5,1
+2024-01-03,Turkey,Uruguay,0,0
+2024-01-03,Serbia,Argentina,1,5
+2024-01-06,Iran,Ecuador,2,3
+2024-01-06,Germany,Poland,1,3
+2024-01-07,Norway,Nigeria,2,1
+2024-01-08,Iran,Iraq,0,0
+2024-01-08,Algeria,Tunisia,0,0
+2024-01-10,Argentina,Mexico,2,3
+2024-01-11,Ghana,Ecuador,0,0
+2024-01-11,Brazil,France,3,1
+2024-01-12,Portugal,England,0,0
+2024-01-12,Canada,Germany,2,3
+2024-01-12,Peru,Norway,3,0
+2024-01-13,Spain,South Korea,2,0
+2024-01-13,Peru,Senegal,2,5
+2024-01-13,Colombia,Italy,1,1
+2024-01-13,Brazil,Colombia,2,3
+2024-01-13,Turkey,USA,4,1
+2024-01-14,Qatar,Germany,2,0
+2024-01-15,Morocco,Japan,0,1
+2024-01-15,Chile,South Korea,1,3
+2024-01-16,England,Turkey,2,1
+2024-01-16,Belgium,Sweden,1,3
+2024-01-17,Saudi Arabia,Ecuador,2,3
+2024-01-18,Brazil,Austria,2,0
+2024-01-19,Peru,Colombia,1,3
+2024-01-19,Qatar,Saudi Arabia,2,2
+2024-01-21,South Korea,Wales,4,2
+2024-01-21,Sweden,Mali,1,1
+2024-01-22,Egypt,South Korea,2,0
+2024-01-22,Uruguay,Japan,1,0
+2024-01-22,Colombia,Algeria,2,0
+2024-01-23,South Korea,France,1,3
+2024-01-23,Ivory Coast,Switzerland,0,3
+2024-01-25,Peru,Italy,0,2
+2024-01-25,Ghana,Serbia,2,1
+2024-01-26,Uruguay,Costa Rica,1,3
+2024-01-27,Croatia,Ghana,2,1
+2024-01-28,Cameroon,Peru,1,3
+2024-01-28,Peru,Sweden,0,1
+2024-01-29,Sweden,Australia,2,4
+2024-01-30,Portugal,Nigeria,1,0
+2024-01-30,England,Saudi Arabia,1,0
+2024-01-30,Poland,Chile,5,2
+2024-01-31,Nigeria,Argentina,0,6
+2024-01-31,France,Uruguay,2,1
+2024-02-01,Sweden,Mexico,5,0
+2024-02-02,Sweden,Poland,3,0
+2024-02-03,Cameroon,Peru,2,4
+2024-02-03,Croatia,Iran,0,2
+2024-02-04,Netherlands,Spain,0,2
+2024-02-04,Nigeria,Australia,1,2
+2024-02-04,Norway,Egypt,1,2
+2024-02-05,Japan,Nigeria,2,2
+2024-02-05,Italy,Ghana,1,1
+2024-02-07,Saudi Arabia,Germany,2,2
+2024-02-07,Serbia,Nigeria,4,0
+2024-02-07,Cameroon,Saudi Arabia,5,2
+2024-02-08,South Korea,Portugal,1,1
+2024-02-09,Belgium,France,0,0
+2024-02-10,Turkey,Croatia,1,3
+2024-02-10,Ivory Coast,Serbia,2,4
+2024-02-11,Belgium,Croatia,4,2
+2024-02-12,USA,Norway,1,1
+2024-02-12,Saudi Arabia,Morocco,2,2
+2024-02-12,Ivory Coast,Colombia,1,1
+2024-02-12,Germany,Brazil,5,3
+2024-02-13,Nigeria,Cameroon,1,0
+2024-02-13,Austria,Germany,0,0
+2024-02-13,Chile,Portugal,2,2
+2024-02-14,Ghana,Japan,2,3
+2024-02-14,Portugal,Brazil,3,0
+2024-02-14,Canada,Austria,3,2
+2024-02-15,Uruguay,Germany,2,2
+2024-02-16,Iraq,Germany,0,2
+2024-02-16,France,Poland,3,0
+2024-02-16,Serbia,Chile,1,3
+2024-02-16,Portugal,Spain,2,1
+2024-02-17,Spain,Germany,3,1
+2024-02-18,Serbia,South Korea,1,3
+2024-02-19,Spain,Ecuador,2,0
+2024-02-19,Qatar,Senegal,1,1
+2024-02-19,Egypt,Iraq,0,1
+2024-02-20,Sweden,Uruguay,2,1
+2024-02-20,Australia,Algeria,2,1
+2024-02-21,Iran,Nigeria,0,3
+2024-02-21,Portugal,Croatia,4,3
+2024-02-21,Serbia,Senegal,2,2
+2024-02-22,Mali,Norway,1,4
+2024-02-22,Qatar,Slovakia,1,1
+2024-02-22,France,Poland,2,2
+2024-02-23,England,Belgium,1,2
+2024-02-24,Italy,Morocco,3,1
+2024-02-24,Iraq,Nigeria,2,2
+2024-02-25,Croatia,Egypt,0,0
+2024-02-25,Italy,England,2,3
+2024-02-27,Peru,Chile,0,2
+2024-02-28,Morocco,Mexico,5,4
+2024-02-29,France,Poland,0,0
+2024-02-29,Norway,USA,3,1
+2024-02-29,Slovakia,Italy,1,3
+2024-03-01,Ivory Coast,Portugal,1,1
+2024-03-01,Algeria,Nigeria,2,2
+2024-03-03,Saudi Arabia,Japan,0,2
+2024-03-04,Uruguay,Italy,2,2
+2024-03-04,Wales,Ecuador,0,1
+2024-03-04,Canada,Serbia,1,1
+2024-03-05,Tunisia,Netherlands,0,3
+2024-03-05,Egypt,Cameroon,3,1
+2024-03-05,Chile,Serbia,0,1
+2024-03-06,Algeria,Wales,2,2
+2024-03-07,Switzerland,Senegal,2,1
+2024-03-07,England,Ivory Coast,3,0
+2024-03-08,France,Denmark,5,2
+2024-03-08,Serbia,Uruguay,1,1
+2024-03-09,Poland,Saudi Arabia,5,0
+2024-03-09,Iran,Belgium,0,1
+2024-03-10,Austria,Ukraine,3,0
+2024-03-10,Japan,Mali,3,3
+2024-03-11,Nigeria,Turkey,0,2
+2024-03-11,Mali,Costa Rica,4,2
+2024-03-12,England,USA,2,1
+2024-03-13,Costa Rica,Iraq,2,1
+2024-03-13,Egypt,Algeria,1,3
+2024-03-13,Mali,Denmark,1,1
+2024-03-14,Slovakia,Cameroon,3,2
+2024-03-14,Australia,Colombia,1,3
+2024-03-16,Algeria,Cameroon,0,3
+2024-03-16,Saudi Arabia,Qatar,0,6
+2024-03-16,Argentina,France,1,1
+2024-03-16,Tunisia,France,1,2
+2024-03-17,Argentina,Iran,5,2
+2024-03-17,USA,Germany,0,5
+2024-03-18,Colombia,Ukraine,3,1
+2024-03-18,Mali,Germany,1,1
+2024-03-19,Ukraine,England,0,1
+2024-03-19,Costa Rica,Portugal,3,4
+2024-03-20,Qatar,Iraq,0,3
+2024-03-20,Austria,Egypt,1,0
+2024-03-22,Peru,Ecuador,1,3
+2024-03-22,Morocco,Colombia,2,0
+2024-03-22,Cameroon,Sweden,3,1
+2024-03-23,Belgium,Iraq,4,1
+2024-03-23,Austria,Portugal,3,4
+2024-03-23,USA,Senegal,1,1
+2024-03-23,Spain,England,1,0
+2024-03-24,Ghana,Costa Rica,0,4
+2024-03-24,Ecuador,Uruguay,1,2
+2024-03-26,Senegal,Qatar,1,1
+2024-03-26,Ukraine,Denmark,0,1
+2024-03-28,Iran,Slovakia,2,2
+2024-03-29,Belgium,Uruguay,3,2
+2024-03-29,Colombia,Tunisia,2,1
+2024-03-29,Uruguay,Iran,4,1
+2024-03-29,Italy,Ivory Coast,4,1
+2024-03-30,Belgium,Argentina,2,1
+2024-03-30,Cameroon,Germany,2,1
+2024-03-31,Canada,Iraq,1,0
+2024-03-31,Japan,Colombia,2,0
+2024-04-01,Uruguay,Costa Rica,2,0
+2024-04-02,Egypt,Mali,2,2
+2024-04-02,Portugal,Ghana,4,3
+2024-04-03,Serbia,Argentina,0,1
+2024-04-05,Senegal,Portugal,1,3
+2024-04-05,Senegal,Tunisia,1,1
+2024-04-06,Italy,Ghana,2,1
+2024-04-07,Turkey,Austria,0,1
+2024-04-07,Senegal,Japan,2,2
+2024-04-08,Portugal,Ivory Coast,3,0
+2024-04-09,Qatar,Australia,1,2
+2024-04-09,Norway,Algeria,1,2
+2024-04-09,Switzerland,Turkey,4,0
+2024-04-10,Egypt,Japan,2,0
+2024-04-12,Iran,Cameroon,5,1
+2024-04-13,Sweden,Cameroon,3,2
+2024-04-13,Denmark,Iran,5,1
+2024-04-13,Tunisia,Japan,0,3
+2024-04-14,Netherlands,Norway,0,2
+2024-04-14,Algeria,Wales,2,2
+2024-04-15,Egypt,Cameroon,1,2
+2024-04-15,Ghana,Belgium,0,0
+2024-04-16,Italy,Qatar,4,0
+2024-04-16,Spain,Australia,4,2
+2024-04-16,Netherlands,Argentina,0,1
+2024-04-16,Denmark,Japan,2,1
+2024-04-17,England,Costa Rica,2,4
+2024-04-17,Ecuador,Ghana,0,1
+2024-04-17,Morocco,Switzerland,2,2
+2024-04-18,Cameroon,Chile,1,2
+2024-04-18,Mexico,Australia,3,0
+2024-04-19,Canada,Slovakia,2,0
+2024-04-19,England,Qatar,3,0
+2024-04-20,Serbia,Iran,3,2
+2024-04-20,Peru,Saudi Arabia,1,2
+2024-04-20,Costa Rica,Colombia,1,2
+2024-04-21,Mali,Japan,0,0
+2024-04-21,Slovakia,Portugal,1,4
+2024-04-21,Mali,Croatia,1,1
+2024-04-21,Spain,Mexico,5,1
+2024-04-23,Turkey,Tunisia,1,2
+2024-04-23,Australia,Brazil,0,4
+2024-04-24,Colombia,Mexico,2,2
+2024-04-25,Ecuador,Poland,3,1
+2024-04-25,Egypt,Croatia,2,2
+2024-04-26,Morocco,Belgium,4,4
+2024-04-26,Sweden,Algeria,3,2
+2024-04-26,Switzerland,Brazil,1,1
+2024-04-27,Serbia,Ivory Coast,2,0
+2024-04-27,Norway,Uruguay,1,0
+2024-04-28,Slovakia,Tunisia,3,0
+2024-04-29,England,Denmark,5,2
+2024-04-30,Cameroon,Algeria,2,0
+2024-04-30,Ecuador,Egypt,1,2
+2024-05-01,Slovakia,Chile,1,1
+2024-05-01,Senegal,Peru,1,1
+2024-05-01,Chile,Netherlands,1,2
+2024-05-02,Chile,Algeria,6,5
+2024-05-03,Australia,Belgium,2,3
+2024-05-03,Mali,Croatia,0,1
+2024-05-04,Wales,Egypt,4,2
+2024-05-05,Switzerland,Nigeria,5,3
+2024-05-05,Chile,Slovakia,1,3
+2024-05-09,Ukraine,Netherlands,0,2
+2024-05-09,Tunisia,Qatar,1,3
+2024-05-09,Saudi Arabia,Switzerland,2,3
+2024-05-10,Slovakia,Saudi Arabia,1,0
+2024-05-10,Germany,Sweden,3,0
+2024-05-10,Slovakia,Norway,0,2
+2024-05-10,Netherlands,Peru,2,1
+2024-05-11,Senegal,Belgium,0,2
+2024-05-12,Tunisia,South Korea,2,1
+2024-05-13,Ecuador,Netherlands,0,2
+2024-05-13,Japan,Belgium,1,2
+2024-05-13,Serbia,Australia,0,1
+2024-05-14,Netherlands,Costa Rica,2,0
+2024-05-14,Australia,Italy,0,1
+2024-05-15,Ghana,Tunisia,0,2
+2024-05-15,Slovakia,Italy,0,1
+2024-05-16,Ecuador,Switzerland,1,1
+2024-05-16,Egypt,Wales,3,0
+2024-05-16,Tunisia,Portugal,0,4
+2024-05-16,Italy,Poland,1,0
+2024-05-18,Belgium,Canada,0,2
+2024-05-18,Tunisia,Turkey,2,2
+2024-05-18,Chile,Saudi Arabia,2,0
+2024-05-18,Nigeria,Croatia,0,4
+2024-05-19,Serbia,Nigeria,1,3
+2024-05-19,Denmark,Austria,0,0
+2024-05-20,Poland,Norway,1,0
+2024-05-21,Senegal,Serbia,3,1
+2024-05-21,England,Ukraine,2,2
+2024-05-22,Nigeria,Saudi Arabia,3,1
+2024-05-25,Tunisia,England,1,2
+2024-05-26,Nigeria,Peru,2,1
+2024-05-26,Morocco,Slovakia,1,0
+2024-05-27,Spain,South Korea,1,1
+2024-05-28,Ukraine,Nigeria,0,3
+2024-05-29,Japan,Belgium,1,2
+2024-05-29,Qatar,Slovakia,0,2
+2024-05-29,Wales,Canada,2,2
+2024-05-29,Uruguay,Netherlands,3,0
+2024-05-29,South Korea,Ivory Coast,3,1
+2024-05-29,Croatia,Chile,0,1
+2024-05-29,Ukraine,Nigeria,2,0
+2024-05-30,Ghana,Wales,2,4
+2024-05-30,Turkey,Morocco,0,1
+2024-05-31,Egypt,Portugal,1,1
+2024-06-01,Iraq,England,0,4
+2024-06-01,Ivory Coast,Chile,1,1
+2024-06-01,Denmark,Croatia,4,2
+2024-06-02,England,Argentina,1,2
+2024-06-03,France,Australia,2,1
+2024-06-03,Switzerland,Morocco,1,3
+2024-06-03,Saudi Arabia,Croatia,2,4
+2024-06-03,Egypt,Italy,0,4
+2024-06-04,Germany,Australia,2,2
+2024-06-04,Poland,Egypt,1,3
+2024-06-05,South Korea,Mali,2,1
+2024-06-05,Spain,USA,2,0
+2024-06-06,Belgium,Spain,2,1
+2024-06-08,Chile,Ivory Coast,1,2
+2024-06-08,Algeria,Switzerland,2,1
+2024-06-08,Nigeria,Iran,2,2
+2024-06-09,South Korea,Switzerland,1,5
+2024-06-10,USA,Peru,1,1
+2024-06-10,Ivory Coast,Netherlands,0,0
+2024-06-10,Italy,Mali,2,1
+2024-06-10,Cameroon,Costa Rica,0,1
+2024-06-11,Australia,Costa Rica,2,0
+2024-06-12,Portugal,Serbia,2,1
+2024-06-12,Portugal,Slovakia,4,3
+2024-06-13,South Korea,Slovakia,1,2
+2024-06-14,Norway,Canada,0,2
+2024-06-14,Mali,Iraq,1,2
+2024-06-15,Portugal,Sweden,3,1
+2024-06-16,Slovakia,Portugal,0,2
+2024-06-17,Australia,Norway,1,1
+2024-06-17,Croatia,Ecuador,1,2
+2024-06-18,Croatia,Costa Rica,2,0
+2024-06-18,Uruguay,Argentina,0,1
+2024-06-19,Italy,Argentina,3,0
+2024-06-21,Ghana,Switzerland,1,2
+2024-06-21,Australia,England,0,1
+2024-06-22,South Korea,Colombia,2,1
+2024-06-22,Slovakia,Brazil,0,3
+2024-06-22,Ecuador,Ukraine,3,1
+2024-06-22,Argentina,Algeria,3,1
+2024-06-23,Colombia,Belgium,1,2
+2024-06-23,Egypt,France,1,1
+2024-06-24,Poland,Cameroon,3,2
+2024-06-24,Japan,Saudi Arabia,3,1
+2024-06-25,Costa Rica,Brazil,1,3
+2024-06-25,Saudi Arabia,Mexico,0,4
+2024-06-25,Mexico,Canada,0,2
+2024-06-25,Italy,Canada,1,2
+2024-06-25,Netherlands,Saudi Arabia,4,1
+2024-06-26,Australia,Qatar,2,3
+2024-06-27,Spain,Ecuador,3,1
+2024-06-28,USA,Poland,3,3
+2024-06-28,Mali,Peru,5,2
+2024-06-28,Saudi Arabia,Ecuador,2,4
+2024-06-28,Belgium,Denmark,1,3
+2024-06-28,Germany,Poland,1,1
+2024-06-28,Nigeria,Ivory Coast,1,1
+2024-06-29,Serbia,England,0,2
+2024-06-30,Iraq,Mali,1,4
+2024-06-30,Ivory Coast,Colombia,2,1
+2024-06-30,Serbia,Nigeria,0,2
+2024-06-30,Tunisia,Senegal,0,1
+2024-07-02,England,Ivory Coast,3,0
+2024-07-02,Turkey,Switzerland,3,1
+2024-07-02,Cameroon,USA,1,1
+2024-07-03,Spain,Algeria,2,0
+2024-07-03,Norway,Mali,4,0
+2024-07-03,Algeria,Morocco,3,1
+2024-07-04,Norway,Chile,2,3
+2024-07-05,England,Belgium,2,0
+2024-07-05,Ecuador,Sweden,0,2
+2024-07-05,Nigeria,England,1,1
+2024-07-06,Ivory Coast,Saudi Arabia,2,1
+2024-07-06,Algeria,Netherlands,1,2
+2024-07-07,Uruguay,Germany,0,1
+2024-07-09,Senegal,Slovakia,1,5
+2024-07-09,Senegal,Chile,0,1
+2024-07-09,Slovakia,Iraq,1,2
+2024-07-10,Nigeria,Japan,0,2
+2024-07-11,Colombia,Chile,2,0
+2024-07-11,Turkey,Peru,2,0
+2024-07-11,Iraq,Algeria,0,1
+2024-07-11,South Korea,Brazil,0,0
+2024-07-13,Saudi Arabia,Iran,0,0
+2024-07-14,Saudi Arabia,Italy,0,1
+2024-07-14,Ecuador,Canada,1,0
+2024-07-14,Australia,Mexico,1,0
+2024-07-14,Serbia,Ghana,1,1
+2024-07-17,Slovakia,Peru,2,1
+2024-07-17,Uruguay,Ecuador,2,3
+2024-07-18,Senegal,Switzerland,2,1
+2024-07-18,Denmark,Chile,0,1
+2024-07-18,Peru,Chile,1,1
+2024-07-19,Serbia,Switzerland,2,1
+2024-07-19,Norway,Austria,1,0
+2024-07-19,Uruguay,Germany,1,1
+2024-07-20,Iraq,Australia,2,1
+2024-07-20,Ghana,Morocco,1,1
+2024-07-22,Netherlands,Iran,2,3
+2024-07-22,Colombia,Uruguay,0,0
+2024-07-22,Egypt,England,0,1
+2024-07-24,Canada,Senegal,0,3
+2024-07-24,Saudi Arabia,Ivory Coast,2,0
+2024-07-25,Canada,Colombia,0,1
+2024-07-25,Ivory Coast,Morocco,1,4
+2024-07-25,USA,England,0,1
+2024-07-25,Cameroon,Norway,1,2
+2024-07-25,Egypt,Senegal,0,1
+2024-07-25,Spain,Saudi Arabia,4,1
+2024-07-26,Iraq,Poland,1,1
+2024-07-28,Colombia,Ukraine,1,2
+2024-07-28,Switzerland,Peru,2,1
+2024-07-29,Switzerland,Iraq,2,0
+2024-07-29,Ivory Coast,USA,0,4
+2024-07-31,Denmark,Morocco,2,1
+2024-08-01,Denmark,Mexico,2,2
+2024-08-01,Cameroon,Australia,1,0
+2024-08-01,Mali,Canada,0,2
+2024-08-01,Switzerland,Algeria,4,1
+2024-08-01,Mali,Uruguay,1,2
+2024-08-02,Mexico,Uruguay,1,1
+2024-08-02,Mali,Algeria,3,1
+2024-08-02,Netherlands,Ivory Coast,2,0
+2024-08-03,Poland,Australia,0,0
+2024-08-04,Denmark,Chile,2,2
+2024-08-05,Australia,Ecuador,2,0
+2024-08-05,Argentina,Mali,2,0
+2024-08-06,Tunisia,Portugal,1,3
+2024-08-06,Ghana,Ukraine,0,1
+2024-08-06,Iraq,France,1,1
+2024-08-06,Qatar,Netherlands,2,4
+2024-08-06,Canada,Poland,3,3
+2024-08-07,Australia,Denmark,0,2
+2024-08-07,Morocco,Qatar,1,1
+2024-08-08,Algeria,Peru,1,3
+2024-08-09,Ecuador,Colombia,0,4
+2024-08-09,Argentina,USA,3,0
+2024-08-10,Portugal,Norway,2,0
+2024-08-11,Japan,Tunisia,1,2
+2024-08-12,Peru,Turkey,2,1
+2024-08-12,Germany,Japan,2,0
+2024-08-13,Norway,England,0,3
+2024-08-13,Mexico,Norway,2,2
+2024-08-15,Algeria,USA,0,0
+2024-08-15,Ukraine,Uruguay,0,4
+2024-08-15,Ecuador,Ukraine,2,0
+2024-08-15,Peru,Ghana,1,3
+2024-08-17,Mexico,Poland,1,2
+2024-08-17,Iran,Brazil,2,1
+2024-08-18,Japan,Italy,1,1
+2024-08-19,Turkey,Australia,3,2
+2024-08-19,Mexico,Nigeria,1,1
+2024-08-19,Algeria,USA,1,1
+2024-08-19,Saudi Arabia,Peru,1,2
+2024-08-20,Peru,France,0,4
+2024-08-20,Denmark,Belgium,0,1
+2024-08-20,Saudi Arabia,Sweden,1,2
+2024-08-21,Costa Rica,Australia,1,0
+2024-08-21,Iraq,Colombia,0,1
+2024-08-21,Egypt,Belgium,0,2
+2024-08-21,Saudi Arabia,Peru,0,4
+2024-08-22,Peru,France,1,2
+2024-08-22,Croatia,Peru,5,1
+2024-08-23,South Korea,Turkey,3,1
+2024-08-23,Nigeria,Ivory Coast,1,0
+2024-08-24,Sweden,Ghana,0,2
+2024-08-25,Sweden,Algeria,3,1
+2024-08-25,Mexico,Slovakia,4,1
+2024-08-25,Serbia,Peru,2,3
+2024-08-25,Algeria,Ghana,2,1
+2024-08-26,Mali,Qatar,2,3
+2024-08-26,Poland,South Korea,2,0
+2024-08-26,Algeria,Nigeria,0,3
+2024-08-26,Serbia,Morocco,2,2
+2024-08-27,Italy,South Korea,2,1
+2024-08-28,Argentina,Ecuador,1,0
+2024-08-28,Portugal,Poland,2,0
+2024-08-28,Algeria,Spain,1,4
+2024-08-28,Iran,Algeria,1,1
+2024-08-28,Senegal,Chile,2,2
+2024-08-30,Brazil,Ukraine,0,5
+2024-08-30,Austria,Saudi Arabia,1,1
+2024-08-30,Ghana,Colombia,2,2
+2024-08-31,Portugal,Switzerland,3,1
+2024-08-31,Slovakia,Turkey,1,0
+2024-09-01,Tunisia,Japan,2,0
+2024-09-01,Italy,Switzerland,3,1
+2024-09-02,Wales,Costa Rica,3,1
+2024-09-02,France,South Korea,3,0
+2024-09-03,Portugal,Mali,2,0
+2024-09-03,Morocco,Turkey,1,2
+2024-09-04,Australia,Germany,0,3
+2024-09-05,Turkey,Netherlands,2,5
+2024-09-05,Poland,Netherlands,1,1
+2024-09-05,Japan,Colombia,1,4
+2024-09-06,Austria,France,0,2
+2024-09-06,Ghana,Croatia,3,2
+2024-09-06,Colombia,Serbia,2,1
+2024-09-07,Morocco,Wales,2,2
+2024-09-08,Germany,Ecuador,2,4
+2024-09-08,Australia,Serbia,3,3
+2024-09-08,Netherlands,Egypt,0,1
+2024-09-09,England,Argentina,0,1
+2024-09-10,Costa Rica,Iraq,2,5
+2024-09-10,Cameroon,Senegal,3,1
+2024-09-11,Australia,Ecuador,3,4
+2024-09-12,France,Australia,1,0
+2024-09-12,Slovakia,Spain,1,3
+2024-09-12,Peru,Croatia,0,1
+2024-09-12,Switzerland,Tunisia,0,1
+2024-09-12,Colombia,England,3,4
+2024-09-13,Algeria,Portugal,2,1
+2024-09-13,Egypt,Cameroon,1,0
+2024-09-13,Mexico,Denmark,3,3
+2024-09-14,Slovakia,Iran,2,2
+2024-09-14,Canada,Poland,0,2
+2024-09-15,Ecuador,Slovakia,1,2
+2024-09-17,Senegal,Switzerland,3,3
+2024-09-18,France,Sweden,0,0
+2024-09-18,Canada,Austria,2,2
+2024-09-18,Chile,Tunisia,2,2
+2024-09-19,Denmark,Wales,2,0
+2024-09-20,Spain,Serbia,3,1
+2024-09-20,Serbia,Mexico,0,1
+2024-09-21,France,Wales,1,3
+2024-09-23,Denmark,Germany,4,3
+2024-09-23,Egypt,Nigeria,2,1
+2024-09-24,Switzerland,Tunisia,1,1
+2024-09-24,Portugal,Belgium,3,3
+2024-09-26,Senegal,Austria,0,2
+2024-09-27,Costa Rica,France,1,2
+2024-09-27,Belgium,France,1,2
+2024-09-27,Ukraine,Australia,3,2
+2024-09-28,Germany,Morocco,1,1
+2024-09-28,Tunisia,Colombia,2,0
+2024-09-30,Mali,Australia,4,2
+2024-10-01,Australia,Germany,0,1
+2024-10-02,Peru,Netherlands,0,2
+2024-10-02,USA,South Korea,2,2
+2024-10-03,USA,Ukraine,4,2
+2024-10-03,Ukraine,Iran,0,1
+2024-10-03,Ecuador,Mali,0,1
+2024-10-03,South Korea,Belgium,1,3
+2024-10-03,Algeria,Serbia,3,1
+2024-10-04,Norway,Iran,2,0
+2024-10-04,England,Mexico,1,1
+2024-10-05,Tunisia,Austria,1,1
+2024-10-05,USA,Poland,2,1
+2024-10-06,Ivory Coast,Ghana,2,1
+2024-10-06,Austria,Ivory Coast,2,2
+2024-10-06,Tunisia,Chile,0,5
+2024-10-06,Australia,Switzerland,2,4
+2024-10-06,Mexico,Slovakia,5,1
+2024-10-07,France,Morocco,3,1
+2024-10-07,Tunisia,Austria,0,0
+2024-10-07,Iran,Ivory Coast,0,1
+2024-10-07,Sweden,Switzerland,2,1
+2024-10-08,Portugal,Ghana,3,1
+2024-10-08,South Korea,Egypt,2,0
+2024-10-08,Spain,Norway,6,0
+2024-10-10,Chile,Japan,3,1
+2024-10-10,Peru,Croatia,1,1
+2024-10-10,Ecuador,Belgium,2,1
+2024-10-10,Poland,Nigeria,3,0
+2024-10-11,USA,Ghana,1,0
+2024-10-11,Chile,Poland,4,1
+2024-10-12,Cameroon,Australia,3,1
+2024-10-12,France,Peru,3,1
+2024-10-12,South Korea,Netherlands,1,8
+2024-10-12,Ghana,South Korea,0,3
+2024-10-13,Italy,Costa Rica,4,2
+2024-10-13,England,Qatar,2,0
+2024-10-14,Iran,Denmark,1,2
+2024-10-14,Serbia,Switzerland,0,1
+2024-10-15,Cameroon,Sweden,2,2
+2024-10-16,Belgium,Qatar,2,0
+2024-10-17,Tunisia,Ecuador,1,2
+2024-10-17,Nigeria,Morocco,3,1
+2024-10-18,Turkey,Ukraine,1,1
+2024-10-18,Egypt,Ghana,1,0
+2024-10-19,Nigeria,Cameroon,2,2
+2024-10-19,Austria,England,2,5
+2024-10-19,Cameroon,Tunisia,0,4
+2024-10-19,Belgium,Canada,3,0
+2024-10-19,Egypt,USA,3,0
+2024-10-21,Norway,Tunisia,5,1
+2024-10-21,Poland,Qatar,1,1
+2024-10-21,Austria,Switzerland,2,1
+2024-10-23,Croatia,Italy,0,3
+2024-10-23,Austria,Algeria,0,1
+2024-10-24,Spain,USA,3,2
+2024-10-24,Chile,Tunisia,0,1
+2024-10-24,Ghana,Denmark,0,2
+2024-10-24,Mali,Australia,0,2
+2024-10-24,USA,Mali,3,0
+2024-10-25,Colombia,Brazil,1,7
+2024-10-25,Australia,Serbia,1,2
+2024-10-27,Uruguay,Senegal,0,0
+2024-10-27,Colombia,Japan,2,1
+2024-10-28,Costa Rica,Uruguay,1,4
+2024-10-29,South Korea,Cameroon,2,1
+2024-10-29,Norway,Turkey,1,2
+2024-10-29,Serbia,Australia,5,2
+2024-10-29,Mexico,Japan,4,2
+2024-10-30,Japan,Colombia,0,1
+2024-10-30,Tunisia,Denmark,1,0
+2024-10-30,Tunisia,Argentina,0,2
+2024-10-31,Croatia,Germany,4,4
+2024-10-31,Germany,Italy,2,2
+2024-11-01,Poland,Italy,1,2
+2024-11-02,South Korea,Croatia,0,2
+2024-11-02,Colombia,Italy,4,2
+2024-11-03,Argentina,Mexico,4,0
+2024-11-03,Ecuador,Wales,0,2
+2024-11-04,South Korea,Australia,2,0
